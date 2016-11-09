@@ -9,4 +9,4 @@ La diffusion et la réutilisation des données publiques sont au coeur des enjeu
 * [Gallica] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-GALLICA)
 * [Data] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-DATA)
 * [Couverture Service] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-COUVERTURE-SERVICE)
-* [Z39.50] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-Z3950)
+* [Z39.50] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-Z39.50)
