@@ -22,9 +22,32 @@ Les restrictions à la BnF sont les suivantes :
 
 
 ### API Images
-L'API images est une API Restfull. Pour l'utiliser, il est nécessaire d'utiliser le format suivant : 
+L'API images est une API Restfull. Pour l'utiliser, il est nécessaire d'utiliser la syntax d'accès suivante : 
 `{scheme}://{server}{/prefix}/{identifier}/{region}/{size}/{rotation}/{quality}.{format}
-`
+`.
+
+* Le `scheme` est le protocole utilisé ("http" à la BnF) 
+* Le `server ` correspond au nom de l'hôte ("gallica" à la BnF)
+* Le `prefix ` à la localisation du service ("iiif" à la BnF)
+* L'`identifier `est l'dentifiant ark du document ou d'une page du document (par exemple ark:/12148/btv1b7711259g)
+* La `region`est la zone sélectionnée (rectangle) dans l'image source (par exemple "3976,3143,870,618" pour un rectangle de 870 pixels de largeur, pour 618 de hauteur et ayant comme coordonnées, en pixels 3976 et 3143.
+* La `size`est la taille de l'image générée en pixels
+* La `rotation` correspond à un angle de rotation pour l'image cible (en degrés, par exemple "90")
+* La `quality` correspond à une transformation possible de l'image (par exemple "native" pour le même format que l'original niveaux de gris, noir et blanc, couleur)
+* Le `format`correspond au format de l'image cible souhaité (par exemple PNG ou JPG).
+
+Voici quelques exemples qui permettent d'illustrer ce qu'il est possible de faire avec cet API de transformation.
+
+_Sélection d'une partie du document._
+
+A partir du document suivant, accessible sur Gallica, [http://gallica.bnf.fr/ark:/12148/btv1b90017179](http://gallica.bnf.fr/ark:/12148/btv1b90017179), il est possible de n'obtenir qu'une partie de l'image à travers l'API: [http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg)
+
+
+
+
+ 
+
+
 
 ## Difficultés
 ## Clients de l'API
