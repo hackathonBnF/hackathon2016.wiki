@@ -46,19 +46,29 @@ A partir du document suivant, accessible sur Gallica, présentant un [récital d
 Il est également possible en jouant sur le paramètre `size`de jouer sur le rendu de l'image en sortie. Par exemple, en revoyant un peu la géomètrie de cette image de la Tour Eiffel : [http://gallica.bnf.fr/iiif/ark:/12148/btv1b9055204k/f1/full/1500,750/0/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b9055204k/f1/full/1500,750/0/native.jpg).
 
 ####Rotation d'une image
-En utilisant le paramètre `rotation`présenté plus haut, il est également possible de faire "tourner" certaines images du fonds de Gallica... Comme des disques... 
+En utilisant le paramètre `rotation`présenté plus haut, il est également possible de faire "tourner" certaines images du fonds de Gallica... Comme des disques... [http://gallica.bnf.fr/iiif/ark:/12148/bpt6k8801260t/f1/full/full/135/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/bpt6k8801260t/f1/full/full/135/native.jpg)
+
+####Transformation des images (couleur, noir et blanc, gris)
+Le paramètre `quality`permet de transformer les images (espace colorimétrique). Par exemple, de transformer cette lumineuse [affiche](http://gallica.bnf.fr/ark:/12148/btv1b52504148b) en noir et blanc : [http://gallica.bnf.fr/iiif/ark:/12148/btv1b52504148b/f1/full/full/0/grey.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b52504148b/f1/full/full/0/grey.jpg)
+
+####Format en sortie
+Actuellement les images de Gallica peuvent être récupérées en png ou en jpg à partir de l'API IIIF en le précisant dans le paramètre `format`. 
 
 
-![Rotation d'un disque](http://gallica.bnf.fr/iiif/ark:/12148/bpt6k8801260t/f1/full/full/135/native.jpg)
+####Combinaison des effets
+Bien entendu, les effets sont facilement combinables, les uns avec les autres. Par exemple cette retouche d'une image de la chanteurse de jazz précédemment citée : [http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f3/full/750,500/30/bitonal.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f3/full/750,500/30/bitonal.jpg)
 
-
-
-
-
-
- 
-
-
+### API Présentation
+Pour l'obtention des métadonnées d'un document particulier, l'API de présentation est disponible. Il s'agit d'une API en REST qui permet d'obtenir des métadonnées bibliographiques, techniques, de structure, de droits sur un document à partir de son identifiant. 
+Les métadonnées sont obtenues dans une capsule json.
+Pour obtenir toutes les métadonnées liées à l'ensemble de clichés photographiés lors du festival d'Aretha Franklin, l'appel à une simple URL est suffisant : [http://gallica.bnf.fr/iiif/ark:/12148/btv1b550076223/manifest.json](http://gallica.bnf.fr/iiif/ark:/12148/btv1b550076223/manifest.json). 
 
 ## Difficultés
+API restfull, cette API est très simple à utiliser et ne nécessite pas de pré-requis en développement particulier.
+
 ## Clients de l'API
+Plusieurs outils OpenSource permettent d'utiliser l'API IIIF et donc celle de la BnF. Les outils principaux (une liste plus large est présente sur le site [iiif.io](http://www.iiif.io) sont présentés ci-dessous.
+
+* [OpenSeaDragon](https://openseadragon.github.io/) (visualiseur javascript)
+* [Mirador](https://github.com/ProjectMirador) (visualiseur javascript spécialisé dans la comparaison de documents)
+* [IIPMooviewer](http://iipimage.sourceforge.net/documentation/iipmooviewer/) (HTML 5 ajax viewer)
