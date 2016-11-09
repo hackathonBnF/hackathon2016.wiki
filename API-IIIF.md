@@ -38,9 +38,20 @@ L'API images est une API Restfull. Pour l'utiliser, il est nécessaire d'utilise
 
 Voici quelques exemples qui permettent d'illustrer ce qu'il est possible de faire avec cet API de transformation.
 
-_Sélection d'une partie du document._
+####Sélection d'une partie du document
 
 A partir du document suivant, accessible sur Gallica, présentant un [récital d'Artha Franklin](http://gallica.bnf.fr/ark:/12148/btv1b90017179/f15.item) , il est possible de n'obtenir qu'une partie de l'image à travers l'API: [http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg)
+
+####Déformation d'une image
+Il est également possible en jouant sur le paramètre `size`de jouer sur le rendu de l'image en sortie. Par exemple, en revoyant un peu la géomètrie de cette image de la Tour Eiffel : [http://gallica.bnf.fr/iiif/ark:/12148/btv1b9055204k/f1/full/1500,750/0/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b9055204k/f1/full/1500,750/0/native.jpg).
+
+####Rotation d'une image
+En utilisant le paramètre `rotation`présenté plus haut, il est également possible de faire "tourner" certaines images du fonds de Gallica... Comme des disques... 
+
+
+![Rotation d'un disque](http://gallica.bnf.fr/iiif/ark:/12148/bpt6k8801260t/f1/full/full/135/native.jpg)
+
+
 
 
 
