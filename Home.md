@@ -5,8 +5,8 @@ La diffusion et la réutilisation des données publiques sont au coeur des enjeu
 
 **Documentation des API**
 * [IIIF](https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-IIIF)
-* OAI-PMH
-* Gallica
-* Data
-* Couverture Service
-* Z39.50
+* [OAI-PMH] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-OAI-PMH)
+* [Gallica] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-GALLICA)
+* [Data] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-DATA)
+* [Couverture Service] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-SERVICE-COUVERTURE)
+* [Z39.50] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-Z3950)
