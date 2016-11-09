@@ -40,7 +40,7 @@ Voici quelques exemples qui permettent d'illustrer ce qu'il est possible de fair
 
 _Sélection d'une partie du document._
 
-A partir du document suivant, accessible sur Gallica, présentant [un récital d'Artha Franklin] (http://gallica.bnf.fr/ark:/12148/btv1b90017179/f15.item), il est possible de n'obtenir qu'une partie de l'image à travers l'API: [http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg)
+A partir du document suivant, accessible sur Gallica, présentant <a href="http://gallica.bnf.fr/ark:/12148/btv1b90017179/f15.item" target="_blank">un récital d'Artha Franklin</a>, il est possible de n'obtenir qu'une partie de l'image à travers l'API: [http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg](http://gallica.bnf.fr/iiif/ark:/12148/btv1b90017179/f15/0,1900,2400,1200/full/0/native.jpg)
 
 
 
