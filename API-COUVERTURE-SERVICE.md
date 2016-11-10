@@ -5,16 +5,16 @@ L'api couverture service permet d'afficher la première et la quatrième page de
 ## Documentation
 L'API couverture service est une API "URL" en mode GET qui donne l'image (de la première ou de la quatrième de couverture) du document au format jpeg ou png.
 
-**URL** : http://catalogue.bnf.fr/couverture
+**URL :** http://catalogue.bnf.fr/couverture
 
-**Paramètres de l'url**
+**Paramètres de l'url :**
 
 | Paramètre  | Obligatoire | Format |Valeur | Libellé  |
 | ---------  | ------------| ------ | ------| -------- |
 | appName    | Oui | String | NE | L'application appelante. La valeur à utiliser est "NE" |
 | idArk      | Oui | String | - | L' identifiant ARK du document (requis si idImage non utilisé) |
 | couverture | Oui | Numérique | 1 ou 4 |1 pour la première de couverture , 4 pour la quatrième de couverture |
-| largeur    | Non |  Numérique | La largeur de l'image |
+| largeur    | Non |  Numérique | - | La largeur de l'image |
 | hauteur    | Non |  Numérique | - | La hauteur de l'image |
 | idImage    | Oui |  Numérique | - | L'identifiant de l'image du document (requis si idArk non utilisé)|
 
@@ -55,22 +55,23 @@ La difficulté est d'identifier les documents qui ont une première et de quatri
 **Comment identifier les documents avec première page et quatrième page de couverture ?**
 * L'identification est visuelle depuis la bibliographie nationale (http://bibliographienationale.bnf.fr/).
 
-    Par exemple en feuilletant le numéro 20/2016 (24 oct 2016) sur le cadre de classement 004 informatique (http://bibliographienationale.bnf.fr/Livres/M20_16.h/cadre004-1.html), les vignettes de première page de couverture s'affichent. Un Livre blanc représente une absence de page de couverture.
+    Par exemple en feuilletant le numéro 20/2016 (24 oct 2016) sur le cadre de classement 004 informatique (http://bibliographienationale.bnf.fr/Livres/M20_16.h/cadre004-1.html), une liste de titres s'affiche avec des vignettes de première page de couverture. Un livre blanc représente une absence de page de couverture.
 
 
-    Sur le titre "Joomal!5 le livre pour tous V.6" , cliquer sur FRBNF45098993. Ce lien pointe sur le catalogue http://catalogue.bnf.fr/ark:/12148/cb450989938.  Ici ark:/12148/cb450989938 représente l'idArk.
+    Cliquer sur FRBNF45098993 du titre "Joomal! 3 le livre pour tous V.6". Ce lien pointe sur http://catalogue.bnf.fr/ark:/12148/cb450989938.  Ici ark:/12148/cb450989938 représente l'idArk.
 
 
-    La bibliographie nationale a appelé l'API couverture service avec l'url suivante :
+    La bibliographie nationale a appelé l'API couverture service avec l'url suivante :<BR>
 http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1 :+1:
+<BR><BR>
 
+* L'identification depuis le catalogue (http://catalogue.bnf.fr/) est réalisée sur la présence de la zone 950 de la notice au format Intermac.
 
-* L'identification depuis le catalogue (http://catalogue.bnf.fr/) est réalisée sur la présence de la zone 950 de la notice au format Intermac:<BR>
     Par exemple, depuis le catalogue (http://catalogue.bnf.fr/), faire une recherche : "joomla".
 
-    Une liste de résultat de notice est affichée avec des vignettes si la zone 950 est présente dans la notice.
+    Une liste de résultat de notices est affichée avec des vignettes si la zone 950 est présente dans la notice.
 
-    Cliquer sur la vignette bleue correspondant au titre "Joomla!3, le livre pour touts V.6".
+    Cliquer sur la vignette bleue correspondant au titre "Joomla! 3, le livre pour touts V.6".
 
     Afficher le format Intermarc :
 <pre>950 .. $a 210832 $b C1
