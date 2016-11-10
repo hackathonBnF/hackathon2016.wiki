@@ -71,7 +71,7 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couv
 
     Une liste de résultat de notices est affichée avec des vignettes si la zone 950 est présente dans la notice.
 
-    Cliquer sur la vignette bleue correspondant au titre "Joomla! 3, le livre pour touts V.6".
+    Cliquer sur la vignette bleue correspondant au titre "Joomla! 3, le livre pour tous V.6".
 
     Afficher le format Intermarc :
 <pre>950 .. $a 210832 $b C1
