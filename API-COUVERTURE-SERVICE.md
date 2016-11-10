@@ -21,28 +21,23 @@ L'API couverture service est une API "URL" en mode GET qui donne l'image (de la 
 **Exemple :**
 
 Récupération de la première page de couverture avec idArk:<BR>
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1</pre> 
-
-Récupération de la quatrième page de couverture avecidArk
-<pre> http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=4 </pre>
-
-
-Récupération de la première page de couverture en mode vignette avec idArk
-<pre> http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1&largeur=100&hauteur=250 </pre>
-
-
-
-Récupération de la première page de couverture avec idImage:
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1 </pre>
-
-
-Récupération de la quatrième page de couverture avec idImage
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4 </pre>
-
-
-Récupération de la première page de couverture en mode vignette avec idImage
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1&largeur=100&hauteur=250 </pre>
-
+http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1
+<BR>
+Récupération de la quatrième page de couverture avecidArk:<BR>
+http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=4
+<BR>
+Récupération de la première page de couverture en mode vignette avec idArk:<BR>
+http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1&largeur=100&hauteur=250
+<BR>
+Récupération de la première page de couverture avec idImage:<BR>
+http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1
+<BR>
+Récupération de la quatrième page de couverture avec idImage:<BR>
+http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4
+<BR>
+Récupération de la première page de couverture en mode vignette avec idImage:<BR>
+http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1&largeur=100&hauteur=250
+<BR>
 ## Difficultés
 L' API est une API "URL" en mode GET. Cette API est très simple à utiliser. 
 La difficulté est d'identifié  les documents qui ont une première et de quatrième page de couverture.
