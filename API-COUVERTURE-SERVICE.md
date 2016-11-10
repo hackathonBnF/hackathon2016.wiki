@@ -65,18 +65,18 @@ La difficulté est d'identifier les documents qui ont une première et de quatri
 http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1 :+1:
 <BR><BR>
 
-* L'identification depuis le catalogue (http://catalogue.bnf.fr/) est réalisée sur la présence de la zone 950 de la notice au format Intermac.
+* L'identification depuis le catalogue (http://catalogue.bnf.fr/) est réalisée sur la présence de la zone 950 de la notice au format Intermarc.
 
     Par exemple, depuis le catalogue (http://catalogue.bnf.fr/), faire une recherche : "joomla".
 
-    Une liste de résultat de notices est affichée avec des vignettes si la zone 950 est présente dans la notice.
+    Une liste de résultat de notices s'affiche. Des vignettes s'affichent si la zone 950 est présente dans la notice.
 
     Cliquer sur la vignette bleue correspondant au titre "Joomla! 3, le livre pour tous V.6".
 
     Afficher le format Intermarc :
 <pre>950 .. $a 210832 $b C1
 950 .. $a 210833 $b C4 </pre> 
-    En fin de notices, 2 zones 950 sont présentent. Une pour la première page de couverture , une pour la quatrième   page de couverture. Le §a représente l'idImage, le $b le numéro de la page de couverture sans le "C".
+    En fin de notice, 2 zones "950" sont présentes. Une pour la première page de couverture , une pour la quatrième   page de couverture. Le §a représente l'idImage, le $b le numéro de la page de couverture sans le "C".
 
     Le catalogue a appelé l'API couverture service avec les 2 urls suivantes:<BR>
     http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1 :+1:<BR>
