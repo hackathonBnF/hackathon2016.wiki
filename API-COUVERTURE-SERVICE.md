@@ -50,14 +50,15 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1&large
 
 ## Difficultés
 L' API est une API "URL" en mode GET. Cette API est très simple à utiliser.
-http://nouveautes-editeurs.bnf.fr/ offre l'accès aux documents qui sont parus il y a moins de 6 mois ou qui vont paraître dans les 6 prochains mois. La majorité de ces documents ont des images de page de couverture.
+
+Les documents qui possèdent des pages de couverture sont visibles dans http://nouveautes-editeurs.bnf.fr/.
+http://nouveautes-editeurs.bnf.fr/ offre l'accès aux documents qui sont parus il y a moins de 6 mois ou qui vont paraître dans les 6 prochains mois.
 
 ## Clients de l'API à la BnF
 http://bibliographienationale.bnf.fr/ (utilisation avec idArk).<BR>
 http://catalogue.bnf.fr/ (utilisation avec idImage).
 
-
-* Utilisation par bibliographie nationale (http://bibliographienationale.bnf.fr/).
+* Utilisation par la Bibliographie nationale (http://bibliographienationale.bnf.fr/).
 
     Par exemple en feuilletant le numéro 20/2016 (24 oct 2016) sur le cadre de classement 004 informatique (http://bibliographienationale.bnf.fr/Livres/M20_16.h/cadre004-1.html), une liste de titres s'affiche avec des vignettes de première page de couverture. Un livre blanc représente une absence de page de couverture.
 
@@ -65,11 +66,11 @@ http://catalogue.bnf.fr/ (utilisation avec idImage).
     Cliquer sur FRBNF45098993 du titre "Joomla! 3 le livre pour tous V.6". Ce lien pointe sur http://catalogue.bnf.fr/ark:/12148/cb450989938.  Ici ark:/12148/cb450989938 représente l'idArk.
 
 
-    La bibliographie nationale a appelé l'API couverture service avec l'URL suivante :<BR>
+    La Bibliographie nationale a appelé l'API couverture service avec l'URL suivante :<BR>
 http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1 :+1:
 <BR><BR>
 
-* Utilisation par http://catalogue.bnf.fr/. L'affichage de page de couverture d'un document est réalisé à partir de la présence de la zone 950 de la notice au format Intermarc.
+* Utilisation par le catalogue (http://catalogue.bnf.fr/). L'affichage de page de couverture d'un document est réalisé à partir de la présence de la zone 950 de la notice au format Intermarc.
 
     Par exemple, depuis le catalogue (http://catalogue.bnf.fr/), faire une recherche : "joomla".
 
