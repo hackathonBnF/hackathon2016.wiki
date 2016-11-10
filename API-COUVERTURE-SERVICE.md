@@ -58,11 +58,11 @@ La difficulté est d'identifier les documents qui ont une première et de quatri
     Par exemple en feuilletant le numéro 20/2016 (24 oct 2016) sur le cadre de classement 004 informatique (http://bibliographienationale.bnf.fr/Livres/M20_16.h/cadre004-1.html), les vignettes de première page de couverture s'affichent. Un Livre blanc représente une absence de page de couverture.
 
 
-    Sur le livre "Joomal!5 le livre pour tous V.6 " , cliquer sur FRBNF45098993. Ce lien pointe sur le catalogue http://catalogue.bnf.fr/ark:/12148/cb450989938.  Ici ark:/12148/cb450989938 représente l'idArk.
+    Sur le titre "Joomal!5 le livre pour tous V.6" , cliquer sur FRBNF45098993. Ce lien pointe sur le catalogue http://catalogue.bnf.fr/ark:/12148/cb450989938.  Ici ark:/12148/cb450989938 représente l'idArk.
 
 
     La bibliographie nationale a appelé l'API couverture service avec l'url suivante :
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1 </pre>
+http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1
 
 
 * L'identification depuis le catalogue (http://catalogue.bnf.fr/) est réalisée sur la présence de la zone 950 de la notice au format Intermac:<BR>
@@ -78,10 +78,12 @@ La difficulté est d'identifier les documents qui ont une première et de quatri
     En fin de notices, 2 zones 950 sont présentent. Une pour la première page de couverture , une pour la quatrième   page de couverture. Le §a représente l'idImage, le $b le numéro de la page de couverture dans le "C".
 
     Le catalogue a appelé l'API couverture service avec les 2 urls suivantes: 
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1
-http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4 </pre>
+
+http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1
+
+http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4
 
 ## Client de l'API:
-http://bibliographienationale.bnf.fr/ (utilisation avec idArk)
+http://bibliographienationale.bnf.fr/ (utilisation avec idArk).
 
-http://catalogue.bnf.fr/ (utilisation avec idImage)
+http://catalogue.bnf.fr/ (utilisation avec idImage).
