@@ -77,11 +77,9 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couv
 950 .. $a 210833 $b C4 </pre> 
     En fin de notices, 2 zones 950 sont présentent. Une pour la première page de couverture , une pour la quatrième   page de couverture. Le §a représente l'idImage, le $b le numéro de la page de couverture dans le "C".
 
-    Le catalogue a appelé l'API couverture service avec les 2 urls suivantes: 
-
-http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1
-
-http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4
+    Le catalogue a appelé l'API couverture service avec les 2 urls suivantes:
+    http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1
+    http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4
 
 ## Client de l'API:
 http://bibliographienationale.bnf.fr/ (utilisation avec idArk).
