@@ -72,16 +72,15 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couv
 
     Cliquer sur la vignette bleue correspondant au titre "Joomla!3, le livre pour touts V.6".
 
-    Afficher le format Intermarc :+1: 
+    Afficher le format Intermarc :
 <pre>950 .. $a 210832 $b C1
 950 .. $a 210833 $b C4 </pre> 
     En fin de notices, 2 zones 950 sont présentent. Une pour la première page de couverture , une pour la quatrième   page de couverture. Le §a représente l'idImage, le $b le numéro de la page de couverture dans le "C".
 
-    Le catalogue a appelé l'API couverture service avec les 2 urls suivantes:
-    http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1
-    http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4
+    Le catalogue a appelé l'API couverture service avec les 2 urls suivantes:<BR>
+    http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1<BR>
+    http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4<BR>
 
-## Client de l'API:
-http://bibliographienationale.bnf.fr/ (utilisation avec idArk).
-
+## Client de l'API :
+http://bibliographienationale.bnf.fr/ (utilisation avec idArk).<BR>
 http://catalogue.bnf.fr/ (utilisation avec idImage).
