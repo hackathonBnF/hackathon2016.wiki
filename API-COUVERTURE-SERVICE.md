@@ -50,8 +50,7 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1&large
 
 ## Difficultés
 L' API est une API "URL" en mode GET. Cette API est très simple à utiliser.
- 
-Les documents, avec des pages de couverture dont la date de parution est de moins de 6 mois, sont accessibles dans http://nouveautes-editeurs.bnf.fr/
+http://nouveautes-editeurs.bnf.fr/ offre l'accès aux documents qui sont parus il y a moins de 6 mois ou qui vont paraître dans les 6 prochains mois. La majorité de ces documents ont des images de page de couverture.
 
 ## Clients de l'API à la BnF
 http://bibliographienationale.bnf.fr/ (utilisation avec idArk).<BR>
