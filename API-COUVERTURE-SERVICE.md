@@ -7,7 +7,7 @@ L'API couverture service est une API "URL" en mode GET qui donne l'image (de la 
 
 **URL** : http://catalogue.bnf.fr/couverture
 
-**Paramètres**
+**Paramètres de l'url**
 
 | Paramètre  | Obligatoire | Format |Valeur | Libellé  |
 | ---------  | ------------| ------ | ------| -------- |
