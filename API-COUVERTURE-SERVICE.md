@@ -50,9 +50,13 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1&large
 
 ## Difficultés
 L' API est une API "URL" en mode GET. Cette API est très simple à utiliser. 
-La difficulté est d'identifier les documents qui ont une première et de quatrième page de couverture.
+L'ensemble des documents avec pages de couverture sont accessibles dans http://nouveautes-editeurs.bnf.fr/
 
-**Comment identifier les documents avec première page et quatrième page de couverture ?**
+## Client de l'API :
+http://bibliographienationale.bnf.fr/ (utilisation avec idArk).<BR>
+http://catalogue.bnf.fr/ (utilisation avec idImage).
+
+
 * L'identification est visuelle depuis la bibliographie nationale (http://bibliographienationale.bnf.fr/).
 
     Par exemple en feuilletant le numéro 20/2016 (24 oct 2016) sur le cadre de classement 004 informatique (http://bibliographienationale.bnf.fr/Livres/M20_16.h/cadre004-1.html), une liste de titres s'affiche avec des vignettes de première page de couverture. Un livre blanc représente une absence de page de couverture.
@@ -82,6 +86,3 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couv
     http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1 :+1:<BR>
     http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210833&couverture=4 :+1:<BR>
 
-## Client de l'API :
-http://bibliographienationale.bnf.fr/ (utilisation avec idArk).<BR>
-http://catalogue.bnf.fr/ (utilisation avec idImage).
