@@ -20,8 +20,8 @@ L'API couverture service est une API "URL" en mode GET qui donne l'image (de la 
 
 **Exemple :**
 
-Récupération de la première page de couverture avec idArk:
-<pre>http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1 </pre>
+Récupération de la première page de couverture avec idArk:<BR>
+http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1
 
 Récupération de la quatrième page de couverture avecidArk
 <pre> http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=4 </pre>
