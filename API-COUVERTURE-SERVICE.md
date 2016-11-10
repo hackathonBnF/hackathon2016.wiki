@@ -50,14 +50,14 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idImage=210832&couverture=1&large
 
 ## Difficultés
 L' API est une API "URL" en mode GET. Cette API est très simple à utiliser. 
-L'ensemble des documents avec pages de couverture sont accessibles dans http://nouveautes-editeurs.bnf.fr/
+L'ensemble des documents avec pages de couverture est accessible dans http://nouveautes-editeurs.bnf.fr/
 
 ## Client de l'API :
 http://bibliographienationale.bnf.fr/ (utilisation avec idArk).<BR>
 http://catalogue.bnf.fr/ (utilisation avec idImage).
 
 
-* L'identification est visuelle depuis la bibliographie nationale (http://bibliographienationale.bnf.fr/).
+* Utilisation par bibliographie nationale (http://bibliographienationale.bnf.fr/).
 
     Par exemple en feuilletant le numéro 20/2016 (24 oct 2016) sur le cadre de classement 004 informatique (http://bibliographienationale.bnf.fr/Livres/M20_16.h/cadre004-1.html), une liste de titres s'affiche avec des vignettes de première page de couverture. Un livre blanc représente une absence de page de couverture.
 
@@ -69,7 +69,7 @@ http://catalogue.bnf.fr/ (utilisation avec idImage).
 http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1 :+1:
 <BR><BR>
 
-* L'identification depuis le catalogue (http://catalogue.bnf.fr/) est réalisée sur la présence de la zone 950 de la notice au format Intermarc.
+* Utilisation par http://catalogue.bnf.fr/. L'affichage de page de couverture d'un document est réalisée sur la présence de la zone 950 de la notice au format Intermarc.
 
     Par exemple, depuis le catalogue (http://catalogue.bnf.fr/), faire une recherche : "joomla".
 
