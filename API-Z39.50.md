@@ -2,7 +2,9 @@
 
 ## Contexte
 
-L'api Z3950 est un protocole d'interroger des métadonnées. Il permet de faire des requêtes catalogue sur certains champs des notices
+L'api Z3950 est un protocole d'interroger des métadonnées défini dans les années 80.
+A la Bnf, il permet d'interroger le [catalogue général](catalogue.bnf.fr) qui regroupe la description  bibliographique des documents conservés à la bibliothèque. 
+Il permet de faire des requêtes sur certains champs des notices (ISBN, titre) et de récupérer la description bibliographique des documents répondant à ces critères.
 
 ## Documentation
 
