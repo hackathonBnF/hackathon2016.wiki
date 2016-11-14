@@ -2,7 +2,7 @@
 
 ## Contexte
 
-Le projet _**data.bnf.fr**_ a pour but de rendre les données de la BnF plus utiles sur le Web. Il permet de rassembler autour de ses pages auteur, œuvre, thème, lieu, date, spectacle et périodique des ressources de la Bibliothèque nationale de France, ainsi que des ressources extérieures. Ces pages articulent les différents contenus, liens et services que la BnF fournit sur Internet. Mis en ligne en juillet 2011, _**data.bnf.fr**_ continue d’évoluer et de s’accroître.
+Le projet _**[data.bnf.fr](data.bnf.fr)**_ a pour but de rendre les données de la BnF plus utiles sur le Web. Il permet de rassembler autour de ses pages auteur, œuvre, thème, lieu, date, spectacle et périodique des ressources de la Bibliothèque nationale de France, ainsi que des ressources extérieures. Ces pages articulent les différents contenus, liens et services que la BnF fournit sur Internet. Mis en ligne en juillet 2011, _**data.bnf.fr**_ continue d’évoluer et de s’accroître.
 
 _**data.bnf.fr**_ permet :
 * d’accéder aux ressources de la BnF directement depuis une page Web, sans connaître préalablement les services de la BnF ;
