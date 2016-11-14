@@ -14,22 +14,22 @@ L’objectif est donc de valoriser la richesse des fonds de la BnF sur le Web et
 
 Elle permet de récupérer les informations des différentes unités documentaires au format [RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework).
 
-Il est à noter que les données présentes dans _**_**[data.bnf.fr](data.bnf.fr)**_ peuvent en intégralité être importées sous forme de dumps. 
+Il est à noter que les données présentes dans _**[data.bnf.fr](data.bnf.fr)**_ peuvent en intégralité être importées sous forme de dumps. 
 
 La page _**[data.bnf.fr/semanticweb](http://data.bnf.fr/semanticweb) fournit les liens correspondants ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies).
 
 
 ### Point d’accès
 
-(http://data.bnf.fr)
+http://data.bnf.fr
 
 ### Exemples
 
-* rdf en xml : (http://data.bnf.fr/11916418/moliere/rdf.xml)
-* rdf en xml : (http://data.bnf.fr/11916418/moliere/rdf.nt)
-* rdf en xml : (http://data.bnf.fr/11916418/moliere/rdf.n3)
-* rdf en json-ld : (http://data.bnf.fr/11916418/moliere/rdf.xml)
-* données en json : (http://data.bnf.fr/11916418/moliere/rdf.xml)
+* rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.xml
+* rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.nt
+* rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.n3
+* rdf en json-ld : http://data.bnf.fr/11916418/moliere/rdf.xml
+* données en json : (http://data.bnf.fr/11916418/moliere/rdf.xml
 
 ## SparQL EndPoint
 
