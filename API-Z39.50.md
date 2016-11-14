@@ -12,7 +12,7 @@ Il permet de faire des requêtes sur certains champs des notices (ISBN, titre) e
 
 [Page Profil Z3950 BnF](http://www.bnf.fr/fr/professionnels/recuperation_donnees_bnf_boite_outils/a.profil_z3950_bnf.html)
 
-### Point d'acces
+### Point d'accès
 
 **z3950.bnf.fr:2211 Z3950/Z3950_BNF**
 Pour la nouvelle version (bascule le 21 novembre)
@@ -70,13 +70,13 @@ nextResultSetPosition = 2
 
 ## Difficultés
 
-Ce n'est pas une interface interrogeable en http, mais à plus bas niveau, en TCP.
+Ce n'est pas une interface interrogeable en HTTP, mais à plus bas niveau, en TCP.
 Il existe des clients, comme yaz qui emplémentent le protocole d'interrogation.
 
 
 ## Clients de l'API à la BnF
 
-Indexdata fournit [yaz](http://www.indexdata.com/yaz), outil d'interrogation : <br/>
+Index Data fournit [yaz](http://www.indexdata.com/yaz), outil d'interrogation : <br/>
 
 Il existe des versions pour différents langages [java](http://www.indexdata.com/yaz4j), [C++](http://www.indexdata.com/yazpp)
 ...
