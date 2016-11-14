@@ -8,6 +8,12 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 * [Gallica] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-GALLICA)
 * [OAI-PMH] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-OAI-PMH)
 * [Z39.50] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-Z39.50)
-* [Data] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-DATA)
+* [Data.bnf.fr] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-DATA)
 * [Couverture Service] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-COUVERTURE-SERVICE)
 
+**Documentation des formats de données**
+* [Dublin Core] (Gallica)
+* [Formats bibliographiques : Intermarc, Unimarc]
+* Modèle de données de [data.bnf.fr]
+* [TEI] (Reliures)
+* [Identifiants] (ark, ISSN, ISNI)
