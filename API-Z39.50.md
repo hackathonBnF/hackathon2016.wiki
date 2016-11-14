@@ -164,10 +164,81 @@ Pour faire simple demander UTF-8
 * Unimarc: Format d'échanges
 * Intermarc: Format natif de la BnF
 
+Plus d'info sur [[Formats-bibliographiques-(Intermarc,-Unimarc)]]
+
 #### Avec ou sans analytiques
 Là ça dépend du corpus auquel vous vous intéressez. Demandez à votre référent format.
 
 
-####  Exemple de connexion
+####  Exemple de connexion pour votre survie
+ **yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z350/Z3950_BNF**
+
+Une fois dans la console yaz:
+**elements F**   Ca c'est indspensable.
+**format Intermarc** pour choisir le format
+**find @and @attr 1=4 "feroe" @attr 1=1031 "e"** la recherche
+**show 3+2** Je montre 2 résultats à partir du 3ème
+<pre>
+C:\Program Files (x86)\YAZ\bin>yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z39
+50/Z3950_BNF
+Authentication set to Open (Z3950/Z3950_BNF)
+Connecting...OK.
+Sent initrequest.
+Connection accepted by v3 target.
+ID     : 81
+Name   : Metaproxy/YAZ
+Version: 1.11.3/5.16.0 e3fd23ffc6ce9cc4d06177cb4c083d27dc69cc26
+Options: search present scan namedResultSets
+Z> elements F
+Z> format Intermarc
+Z> find @and @attr 1=4 "feroe" @attr 1=1031 "e"
+Sent searchRequest.
+Received SearchResponse.
+Search was a success.
+Number of hits: 17, setno 1
+records returned: 0
+Z> show 3+2
+Sent presentRequest (3+2).
+Records: 2
+[TOUT-UTF8]Record type: Intermarc
+00957n04c 2200229   450
+001 FRBNF422442170000004
+003 http://catalogue.bnf.fr/ark:/12148/cb422442175
+008 100726m 16.. 17..            zzmul     b  006
+009 em
+040    $a fr $a nl $a de
+041 0  $a fre $a dut $a ger
+072    $a cxaj
+245 1  $a [Division 2 du portefeuille 18 du Service hydrographique de la marine
+...
+647    $a Carte
+937 1  $a 42244217001001 $d BNF $e CPL $f M $g P $p GE SH 18 PF 18 DIV 2 $z DEP
+$4 0 $5 O $m A $s 98
+938 1  $a 42244217001001 $d 20100726 $e POYAU MORGAN $h 98
+
+[TOUT-UTF8]Record type: Intermarc
+01618n0 m 2200349   450
+001 FRBNF40800492000000X
+003 http://catalogue.bnf.fr/ark:/12148/cb40800492f
+008 910513s 1988                 frfre1    b  001
+009 e  aa1
+015    $a 49200009
+042 0  $a a $u hj $b 140000 $d W0074845 $e W0060445 $f N0622900 $g N0611700
+043    $a a $a k $a g $a c $a e $b bd $c aa
+072    $a cxaj
+245 1  $a Iles F├®ro├® : oc├®an Atlantique Nord $d Document cartographique $f Se
+rvice hydrographique et oc├®anographique de la marine
+250    $u 3 $a Ed. n┬░ 3
+...
+raphique de la marine $4 0150
+730    $3 11876223 $w 20..b..... $a France $b Service hydrographique et oc├®anog
+raphique de la marine $4 3250
+917    $o OPA $a 000477610
+937 1  $a 40800492001001 $d BNF $e CPL $f M $g P $p GE AA-3545 (5157-1988) $z DL
+CE $1 |DL 8900010 (04/01/1989) $4 0 $5 O $m A $s 97
+938 1  $a 40800492001001 $d 20070312 $e MIGV3 $h 97
+
+nextResultSetPosition = 5
+</pre>
 
 
