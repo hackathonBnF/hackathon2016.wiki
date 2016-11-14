@@ -170,14 +170,21 @@ Plus d'info sur [[Formats-bibliographiques-(Intermarc,-Unimarc)]]
 Là ça dépend du corpus auquel vous vous intéressez. Demandez à votre référent format.
 
 
-####  Exemple de connexion pour votre survie
- **yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z350/Z3950_BNF**
+##  En résumé
+
+**yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z350/Z3950_BNF**
 
 Une fois dans la console yaz:
 **elements F**   Ca c'est indspensable.
+
 **format Intermarc** pour choisir le format
+
 **find @and @attr 1=4 "feroe" @attr 1=1031 "e"** la recherche
+
 **show 3+2** Je montre 2 résultats à partir du 3ème
+
+Et ça doit donnner ça:
+
 <pre>
 C:\Program Files (x86)\YAZ\bin>yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z39
 50/Z3950_BNF
