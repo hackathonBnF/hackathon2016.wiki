@@ -85,19 +85,19 @@ Il existe des versions pour différents langages [java](http://www.indexdata.com
 
 ### Les clauses de recherche
 
-Recherche simple:
+#### Recherche simple:
 * **find @attr 1=4 "toto"**
 * **@attr 1 **veut dire "recherche usage" (c'est celle là qu'on interroge en général.)
 * **= 4** champ interrogé. Ici le 4 signifie un titre
 * et puis on met la valeur recherchée.
 La liste des attributs possible est [là](http://www.bnf.fr/documents/profilZ3950_attributs.pdf)
 
-Autres champs:
+####  Autres champs:
 
 Recherche ISBN:
 * **find @attr 1=7 "2-267-00326-0"**
 
-Mieux, recherche par ark<br/>
+Mieux, recherche par numéro de notice<br/>
 mais **UNIQUEMENT ** sur z3950labs
 <pre>
 Z> find @attr 1=12 "44409265"
@@ -114,9 +114,24 @@ Records: 1
 001 FRBNF444092650000009
 </pre>
 
-Recherche sur plusieurs champs, en style notation polonaise inversée:
+#### Recherche sur plusieurs champs
+
+Pour les nostalgiques de la notation polonaise inversée
+
 Recherche titre Feroe, uniquement les documents de type cartographique : 
 <pre>
+C:\Program Files (x86)\YAZ\bin>yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z39
+50/Z3950_BNF
+Authentication set to Open (Z3950/Z3950_BNF)
+Connecting...OK.
+Sent initrequest.
+Connection accepted by v3 target.
+ID     : 81
+Name   : Metaproxy/YAZ
+Version: 1.11.3/5.16.0 e3fd23ffc6ce9cc4d06177cb4c083d27dc69cc26
+Options: search present scan namedResultSets
+Z> elements F
+Z> format Intermarc
 Z> find @and @attr 1=4 "feroe" @attr 1=1031 "e"
 Sent searchRequest.
 Received SearchResponse.
@@ -138,4 +153,21 @@ Records: 1
  1941
 ...
 </pre>
+
+### Autres paramètres
+
+#### Jeux de caractères
+On peut demander différents jeux de caractères. 
+Pour faire simple demander UTF-8
+
+#### formats
+* Unimarc: Format d'échanges
+* Intermarc: Format natif de la BnF
+
+#### Avec ou sans analytiques
+Là ça dépend du corpus auquel vous vous intéressez. Demandez à votre référent format.
+
+
+####  Exemple de connexion
+
 
