@@ -72,7 +72,7 @@ nextResultSetPosition = 2
 
 Ce n'est pas une interface interrogeable en HTTP, mais à plus bas niveau, en TCP.
 Il existe des clients, comme yaz qui implémentent le protocole d'interrogation.
-
+Par ailleurs, le langage d'interrogation est peu intuitif
 
 ## Clients de l'API à la BnF
 
