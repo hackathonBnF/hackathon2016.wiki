@@ -4,7 +4,7 @@
 
 Le projet _**[data.bnf.fr](data.bnf.fr)**_ a pour but de rendre les données de la BnF plus utiles sur le Web. Il permet de rassembler autour de ses pages auteur, œuvre, thème, lieu, date, spectacle et périodique des ressources de la Bibliothèque nationale de France, ainsi que des ressources extérieures. Ces pages articulent les différents contenus, liens et services que la BnF fournit sur Internet. Mis en ligne en juillet 2011, _**data.bnf.fr**_ continue d’évoluer et de s’accroître.
 
-_**data.bnf.fr**_ permet :
+_**[data.bnf.fr](data.bnf.fr)**_ permet :
 * d’accéder aux ressources de la BnF directement depuis une page Web, sans connaître préalablement les services de la BnF ;
 * de s’orienter dans les ressources de la BnF et de trouver éventuellement des ressources extérieures.
 
@@ -14,22 +14,22 @@ L’objectif est donc de valoriser la richesse des fonds de la BnF sur le Web et
 
 Elle permet de récupérer les informations des différentes unités documentaires au format [RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework).
 
-Il est à noter que les données présentes dans _**data.bnf.fr**_ peuvent en intégralité être importées sous forme de dumps. 
+Il est à noter que les données présentes dans _**_**[data.bnf.fr](data.bnf.fr)**_ peuvent en intégralité être importées sous forme de dumps. 
 
-La page http://data.bnf.fr/semanticweb fournit les liens correspondants ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies).
+La page _**[data.bnf.fr/semanticweb](http://data.bnf.fr/semanticweb) fournit les liens correspondants ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies).
 
 
 ### Point d’accès
 
-http://data.bnf.fr
+(http://data.bnf.fr)
 
 ### Exemples
 
-* rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.xml
-* rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.nt
-* rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.n3
-* rdf en json-ld : http://data.bnf.fr/11916418/moliere/rdf.xml
-* données en json : http://data.bnf.fr/11916418/moliere/rdf.xml
+* rdf en xml : (http://data.bnf.fr/11916418/moliere/rdf.xml)
+* rdf en xml : (http://data.bnf.fr/11916418/moliere/rdf.nt)
+* rdf en xml : (http://data.bnf.fr/11916418/moliere/rdf.n3)
+* rdf en json-ld : (http://data.bnf.fr/11916418/moliere/rdf.xml)
+* données en json : (http://data.bnf.fr/11916418/moliere/rdf.xml)
 
 ## SparQL EndPoint
 
@@ -37,7 +37,7 @@ En plus du site web statique, _**data.bnf.fr**_ met à disposition sa base de do
 
 ### Point d’accès
 
-http://data.bnf.fr/sparql
+(http://data.bnf.fr/sparql)
 
 ### Exemples
 
