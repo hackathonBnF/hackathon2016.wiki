@@ -2,8 +2,8 @@
 
 ## Contexte
 
-L'api Z3950 est un protocole d'interroger des métadonnées défini dans les années 80.
-A la Bnf, il permet d'interroger le [catalogue général](catalogue.bnf.fr) qui regroupe la description  bibliographique des documents conservés à la bibliothèque. 
+L'api Z3950 est un protocole défini dans les années 80, permettant de chercher des informations dans une base de données.
+A la Bnf, il permet d'interroger le [catalogue général](catalogue.bnf.fr) qui regroupe la description bibliographique des documents conservés à la bibliothèque. 
 Il permet de faire des requêtes sur certains champs des notices (ISBN, titre) et de récupérer la description bibliographique des documents répondant à ces critères.
 
 ## Documentation
@@ -71,7 +71,7 @@ nextResultSetPosition = 2
 ## Difficultés
 
 Ce n'est pas une interface interrogeable en HTTP, mais à plus bas niveau, en TCP.
-Il existe des clients, comme yaz qui emplémentent le protocole d'interrogation.
+Il existe des clients, comme yaz qui implémentent le protocole d'interrogation.
 
 
 ## Clients de l'API à la BnF
