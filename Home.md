@@ -12,8 +12,8 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 * [Couverture Service] (https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-COUVERTURE-SERVICE)
 
 **Documentation des formats de données**
-* [Dublin Core] (Gallica)
-* [Formats bibliographiques : Intermarc, Unimarc]
-* Modèle de données de [data.bnf.fr]
-* [TEI] (Reliures)
-* [Identifiants] (ark, ISSN, ISNI)
+* Dublin Core (Gallica)
+* Formats bibliographiques : Intermarc, Unimarc
+* Modèle de données de data.bnf.fr
+* TEI (Reliures)
+* Identifiants (ark, ISSN, ISNI)
