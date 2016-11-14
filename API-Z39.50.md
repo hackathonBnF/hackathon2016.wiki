@@ -86,16 +86,56 @@ Il existe des versions pour différents langages [java](http://www.indexdata.com
 ### Les clauses de recherche
 
 Recherche simple:
-* **find @attr 1 = 4 "toto"**
+* **find @attr 1=4 "toto"**
 * **@attr 1 **veut dire "recherche usage" (c'est celle là qu'on interroge en général.)
 * **= 4** champ interrogé. Ici le 4 signifie un titre
 * et puis on met la valeur recherchée.
 La liste des attributs possible est [là](http://www.bnf.fr/documents/profilZ3950_attributs.pdf)
 
 Autres champs:
+
 Recherche ISBN:
-* find @attr 1=7 "2-267-00326-0"**
+* **find @attr 1=7 "2-267-00326-0"**
 
-Mieux, mais UNIGUMENT sur z3950labs
+Mieux, recherche par ark<br/>
+mais **UNIQUEMENT ** sur z3950labs
+<pre>
+Z> find @attr 1=12 "44409265"
+Sent searchRequest.
+Received SearchResponse.
+Search was a success.
+Number of hits: 1, setno 1
+records returned: 0
+Z> show 1+1
+Sent presentRequest (1+1).
+Records: 1
+[TOUT-UTF8]Record type: Intermarc
+01774n0 m 22003251  450
+001 FRBNF444092650000009
+</pre>
 
+Recherche sur plusieurs champs, en style notation polonaise inversée:
+Recherche titre Feroe, uniquement les documents de type cartographique : 
+<pre>
+Z> find @and @attr 1=4 "feroe" @attr 1=1031 "e"
+Sent searchRequest.
+Received SearchResponse.
+Search was a success.
+Number of hits: 17, setno 1
+records returned: 0
+Z> show 1
+Sent presentRequest (1+1).
+Records: 1
+[TOUT-UTF8]Record type: Intermarc
+00944c63m02200241   450
+001 FRBNF406450430000005
+003 http://catalogue.bnf.fr/ark:/12148/cb40645043t
+008 970416m 1941 1941            dkdut     b  001
+009 e  aa1
+042 0  $a a $u hf $b 20000
+072    $a cxaj
+217    $o S├®rie cartographique $a F├®ro├® (├Äles) $b Topographie $e 1:20
+ 1941
+...
+</pre>
 
