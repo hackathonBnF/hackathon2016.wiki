@@ -15,5 +15,4 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 * Dublin Core (Gallica)
 * Formats bibliographiques : Intermarc, Unimarc
 * Modèle de données de data.bnf.fr
-* TEI (Reliures)
 * Identifiants (ark, ISSN, ISNI)
