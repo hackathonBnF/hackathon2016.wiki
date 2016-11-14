@@ -14,9 +14,11 @@ Il permet de faire des requêtes sur certains champs des notices (ISBN, titre) e
 
 ### Point d'accès
 
-**z3950.bnf.fr:2211 Z3950/Z3950_BNF**
+**z3950.bnf.fr:2211 Z3950/Z3950_BNF** : c'est la version officielle et historique
+
 Pour la nouvelle version (bascule le 21 novembre)
-**z3950labs.bnf.fr:2211 Z3950/Z3950_BNF**
+
+**z3950labs.bnf.fr:2211 Z3950/Z3950_BNF** : Version nouvelle, plus stable, avec la recherche par numéro de notice
 
 ### Exemple d'utilisation
 
