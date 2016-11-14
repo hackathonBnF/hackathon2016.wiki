@@ -81,5 +81,21 @@ Index Data fournit [yaz](http://www.indexdata.com/yaz), outil d'interrogation : 
 Il existe des versions pour différents langages [java](http://www.indexdata.com/yaz4j), [C++](http://www.indexdata.com/yazpp)
 ...
 
+## Allons un peu plus loin 
+
+### Les clauses de recherche
+
+Recherche simple:
+* **find @attr 1 = 4 "toto"**
+* **@attr 1 **veut dire "recherche usage" (c'est celle là qu'on interroge en général.)
+* **= 4** champ interrogé. Ici le 4 signifie un titre
+* et puis on met la valeur recherchée.
+La liste des attributs possible est [là](http://www.bnf.fr/documents/profilZ3950_attributs.pdf)
+
+Autres champs:
+Recherche ISBN:
+* find @attr 1=7 "2-267-00326-0"**
+
+Mieux, mais UNIGUMENT sur z3950labs
 
 
