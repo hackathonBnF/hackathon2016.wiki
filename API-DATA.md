@@ -37,7 +37,7 @@ En plus du site web statique, _**data.bnf.fr**_ met à disposition sa base de do
 
 ### Point d’accès
 
-(http://data.bnf.fr/sparql)
+http://data.bnf.fr/sparql
 
 ### Exemples
 
