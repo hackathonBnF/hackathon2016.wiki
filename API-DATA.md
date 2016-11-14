@@ -16,7 +16,7 @@ Elle permet de récupérer les informations des différentes unités documentair
 
 Il est à noter que les données présentes dans _**[data.bnf.fr](data.bnf.fr)**_ peuvent en intégralité être importées sous forme de dumps. 
 
-La page _**[data.bnf.fr/semanticweb](http://data.bnf.fr/semanticweb) fournit les liens correspondants ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies).
+La page _**[data.bnf.fr/semanticweb](http://data.bnf.fr/semanticweb)**_ fournit les liens correspondants ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies).
 
 
 ### Point d’accès
