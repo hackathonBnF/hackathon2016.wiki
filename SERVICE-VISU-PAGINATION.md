@@ -69,4 +69,4 @@ Note: dans le cas des documents contenants des légendes (et/ou cartes, images, 
       </page>
       
 
-* <legend>: il s'agit donc de la légende à afficher pour cette page.
+* legend: il s'agit donc de la légende à afficher pour cette page.
