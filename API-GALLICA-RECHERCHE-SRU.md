@@ -98,8 +98,7 @@ dc.source : il s'agit d'un champ texte libre permettant la recherche dans l'inde
 dc.subject : il s'agit d'un champ texte libre permettant la recherche dans l'index des sujets. Il s'agit du contenu des balises dc:subject des notices
 dc.format : il s'agit d'un champ texte libre permettant la recherche dans l'index des format. Il s'agit du contenu des balises dc:format des notices
 dc.language : il s'agit d'un champ texte libre permettant la recherche dans l'index des langues dans laquelle le documents original a été édité. Cela correspond à l'indexation de la balise dc:language des notices
-			la normalisation bnf est la suivante
-			code langue sur 3 caractères : 
+la normalisation bnf est la suivante avec un code langue sur 3 caractères : 
 
 
 			ale = Aléoute
