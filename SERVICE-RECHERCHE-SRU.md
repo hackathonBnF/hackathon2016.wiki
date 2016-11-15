@@ -257,3 +257,8 @@ Voici les possibilités :
 		*   Liste des documents dont le titre contient le mot “balzac” ou “hugo” et la description contient “sorbonne” triée par title :
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending)
 	
+
+
+##Difficulté
+## Difficulté
+Parsing classique d'un flux xml, pas de difficulté, si ce n'est la connaissance du format [dublin core](https://github.com/hackathonBnF/hackathon2016/wiki/Format-Dublin-Core-(Gallica))
