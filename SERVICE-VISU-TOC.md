@@ -10,6 +10,7 @@ Ce service renvoie la tables des matières
 2 cas peuvent alors se présenter.
 *Soit la numérisation est ancienne : dans ce cas une flux html est renvoyé
 exemple :http://gallica.bnf.fr/services/Toc?ark=bpt6k83037p
+
         <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"    "http://www.w3.org/TR/xhtml1/DTD/xhtml1- transitional.dtd">
         <html xmlns="http://www.w3.org/1999/xhtml">  
 	<head>    
