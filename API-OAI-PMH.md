@@ -26,7 +26,7 @@ Les deux entrepôts proposés fournissent au minimum des notices au format OAI_D
 Les notices Dublin Core de l’OAICAT et celles de l’OAINUM, bien que toutes conformes au Dublin Core, contiennent des informations différentes : plus riches pour ce qui concernent OAICAT. Par ailleurs l’ensemble des sets proposés sont bien différents.
 
 
-Le contenu des 
+Le contenu des entrepôts :
 * OAI-NUM
 oai.bnf.fr/oai2//OAIHandler?verb=ListIdentifiers&metadataPrefix=oai_dc
 
@@ -75,7 +75,7 @@ Il existe 6 requêtes et des paramètres
 * ListMetadataFormats ; Pour obtenir la liste des formats présents dans l’entrepôt
 * ListSets ; 		Pour obtenir la liste des sets (ensembles prédéfinis) de l’entrepôt
 * ListRecords ; 		Pour obtenir la liste des enregistrements/notices de l’entrepôt. Il faut préciser le format attendu
-* GetRecord		Pour obtenir la liste un enregistrement/notice de l’entrepôt. Il faut préciser le format attendu et l’identifiant du document.
+* GetRecord		Pour obtenir  un enregistrement/notice de l’entrepôt. Il faut préciser le format attendu et l’identifiant du document.
 
 Les requêtes sont précédées de « ?verb= »
 
@@ -95,7 +95,7 @@ Plus de précisions sur le langage d’interrogation : http://www.openarchives.o
 
 Les sets sont de 3 types différents :
 * type de documents (monographies, images, manuscrits, cartes et plans ... )
-* corpus (dossiers, Voyage en France, Voyages en Italie, Japon ... 
+* corpus (dossiers, Voyage en France, Voyages en Italie, Japon ... )
 * par classes de la Dewey
 
 Tous les documents consultables dans  Gallica ont leur notice Dublin Core dans l’entrepôt OAINUM. Ils appartiennent tous au moins à un set dont le nom est préfixé par *gallica:typedoc*  qui correspond au type de documents.
@@ -104,13 +104,13 @@ Exemple :
 ```
 <setSpec>gallica:typedoc:monographies</setSpec>
 ```
- correspond aux livres dans Gallica)
+ correspond aux livres dans Gallica
 
 #### Les sets dans OAICAT
 Les sets sont de 3 types différents :
 * type de documents
 * Fonds 
-* Collections/département d’appartenace d’un exemplaire 
+* Collections/département d’appartenance d’un exemplaire 
 
 Toutes les notice d’OAICAT  appartiennent au moins à un set « type de document » 
 
