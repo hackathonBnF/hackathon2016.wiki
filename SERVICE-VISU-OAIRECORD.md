@@ -1,6 +1,6 @@
 #Service de données bibliographique d'un document numérique
 ## contexte 
-J'ai un document numérique et je souhaite pouvoir récupérer certaine information pour ensuite en déduire un certain nombre d'information
+J'ai un document numérique et je souhaite pouvoir récupérer certaines informations pour ensuite en déduire des actions possible (notemment l'utilisation d'autre services de l'API document)
 * Verbe OAIRecord : http://gallica.bnf.fr/services/OAIRecord
 
 Ce service renvoie la notice OAI du document ainsi que d’autres informations techniques, telles que le type de document, ou si la recherche plein texte est disponible ou pas.
