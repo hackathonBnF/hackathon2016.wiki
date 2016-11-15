@@ -1,5 +1,6 @@
 #Service d'appel des images
-## contexte j'ai un document numérique avec un certain nombre d'information, dont la pagination (cf [service de pagination](https://github.com/hackathonBnF/hackathon2016/wiki/SERVICE-VISU-PAGINATION)
+## contexte 
+J'ai un document numérique avec un certain nombre d'information, dont la pagination (cf [service de pagination](https://github.com/hackathonBnF/hackathon2016/wiki/SERVICE-VISU-PAGINATION))
 Je souhaite visualiser l'image numérique d'une page.
 
 * Sur une page physique spécifique du document
