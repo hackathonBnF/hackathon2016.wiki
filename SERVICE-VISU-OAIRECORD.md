@@ -57,3 +57,9 @@ http://gallica.bnf.fr/services/OAIRecord?ark=bpt6k5738219s
      </results>
 
 Ici par exmple dans le balise nqamoyen, on voir une valeur de 092.57, ce qui nous permet de pouvoir utiliser le service d'[occurence de recherche](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-CONTENTSEARCH). En effet si cette valeur est égale ou supérieur à 060.00, nous indexons le contenu des pages.
+
+
+## Difficulté
+Parsing classique d'un flux xml, pas de difficulté, si ce n'est la connaissance du format [dublin core](https://github.com/hackathonBnF/hackathon2016/wiki/Format-Dublin-Core-(Gallica))
+
+
