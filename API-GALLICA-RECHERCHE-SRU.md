@@ -6,8 +6,8 @@ Nous avons implémenté le protocole de recherche SRU dans sa version 1.2 et don
 Nous avons décidé d'implémenter la partie recherche, ce qui se traduit par l'appel à un web service dont la syntaxe minimale est la suivante.
 http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=
 
-* version : LA version de la norme SRU implémntée
-* operation : L'opération que nous désirons effectuer 
+* version : la version de la norme SRU implémentée
+* operation : l'opération que nous désirons effectuer 
 * query : la requête pour laquelle j'aimerai que l'API me renvois des résultats
 La valeur du paramètre query est écrit en langage CQL (Contextual Query Language) dont la norme est décrite ici : [Norme CQL](https://www.loc.gov/standards/sru/cql/)
 
@@ -27,7 +27,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
  
  En ce qui le paramètre query en CQL voici la spécification liée à notre implémentation.
  
-## Les mot clé implémentés en CQL
+## Les mots clé implémentés en CQL
  
 ###Liste des indexes de recherches
  
