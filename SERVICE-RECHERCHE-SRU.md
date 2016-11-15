@@ -86,7 +86,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 * indexationdate :il s'agit d'un champ texte libre permettant la recherche dans l'index des dates de première indexation du document numérique. Le format de date possible est YYYYMMJJ
 				exemple sur une date : tout les documents indexés le  20/10/2014
 				[http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20any%2020141020](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20any%2020141020)
-				ou un interval de date entre le 20/10/2014 et le 20/10/2015
+				ou un intervalle de dates entre le 20/10/2014 et le 20/10/2015
 				[http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20%3E%2020141020%20and%20indexationdate%20%3C%2020151020](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20%3E%2020141020%20and%20indexationdate%20%3C%2020151020)
 
 * dc.relation : il s'agit d'un champ texte libre permettant la recherche par mots dans l'index relation et qui correspond à l'indexation de la balise dc:relation des notices
