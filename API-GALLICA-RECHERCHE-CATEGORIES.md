@@ -33,7 +33,7 @@ le nombre d'éléments par critère est de 20 au maximum, ainsi des critère com
 les informations pour chaque enregitrement du flux json ont ce format 
 "howMany":xxx,"value":"valeur du critère","cleanValue":"la valeur pour la requete","libelleValue":"le libellé d'affichge"
 
-* howmany : c'est le nombre de document repondant à ce critère
+* howmany : c'est le nombre de document repondant à ce critère(cette valeur est une approximation calculée par le moteur ainsi le nombvre de résultat après affinage de la requête pour sensiblement varier)
 * valeur : c'est le critère
 * cleanValue : c'est la valeur nécessaire pour générér une sous requête pour le critère en question
 * libelleValue : il s'agit du libellé d'affiche pour garder une cohérence sur les valeur du site web et les consommateur de cet API. Si cette information n'est pas remplie c'est que la valeur de cleanValue est suffisante pour l'affichage
