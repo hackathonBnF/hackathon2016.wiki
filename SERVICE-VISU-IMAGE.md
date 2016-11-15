@@ -15,10 +15,10 @@ http://gallica.bnf.fr/ark:/12148/bpt6k96352b/f7.lowres pour la page 7
 
 Par ailleurs :
 
-Le qualifier thumbnail correspond à une image dont un coté correspond aux dimensions 128*192 px
-Le qualifier lowres correspond à une image dont un coté correspond aux dimensions 256*384 px
-Le qualifier medres correspond à une image dont un coté correspond aux dimensions 512*768 px
-Le qualifier highres correspond à une image dont un coté correspond aux dimensions 1024*1536 px
+* Le qualifier `thumbnail `correspond à une image dont un coté correspond aux dimensions 128*192 px
+* Le qualifier `lowres `correspond à une image dont un coté correspond aux dimensions 256*384 px
+* Le qualifier `medres `correspond à une image dont un coté correspond aux dimensions 512*768 px
+* Le qualifier `highres `correspond à une image dont un coté correspond aux dimensions 1024*1536 px
 
 
 * Sur la page affichée par défaut du document 
