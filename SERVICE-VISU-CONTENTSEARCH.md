@@ -101,11 +101,11 @@ Ces informations ont été générées par le logiciel de reconnaissance de cara
 
 On renvoie systématiquement une version réduite de l’image (png ou jpeg) par rapport au master original (généralement tif), les valeurs de positions affichées doivent donc être calculées par rapport à des coordonnées correspondant aux dimensions du fichier original.
 
-o	<indexation_date>: Date d'indexation du fichier ALTO. Non exploité dans l'IHM.
+* <indexation_date>: Date d'indexation du fichier ALTO.
 
-o	<events>: Information redondante avec l'attribut countResults de la balise <altoid>.
+* <events>: Information redondante avec l'attribut countResults de la balise <altoid>.
 
-o	<content>: Flux HTML contenant un extrait pour cette page. Le visualiseur image/mosaïque pour les documents de type image, cartes, manuscrits exploite cette donnée pour afficher la légende surlignée.
+* <content>: Flux HTML contenant un extrait pour cette page avec un taggage de la partie qui correspond à la recherche (contenu de la balise <span class="highlight">) . Le visualiseur image/mosaïque pour les documents de type image, cartes, manuscrits exploite cette donnée pour afficher la légende surlignée.
 
 
 
