@@ -44,18 +44,18 @@ http://gallica.bnf.fr/services/Pagination?ark=bpt6k5738219s
 
 * Si le qualifier f n'est pas spécifié dans l'url, l'information de <firstDisplayedPage> sera utilisé pour afficher l'image correspondante au chargement du visualiseur. Si la valeur est < 1, on affiche la première page du document.
 
-* <hasToc>: true ou false, si le document contient une table des matières (et donc affichage du module de TDM ou pas). Il permet également de pouvoir faire appel au service restituant la table des matières si la valeur est à true.
+* hasToc: true ou false, si le document contient une table des matières (et donc affichage du module de TDM ou pas). Il permet également de pouvoir faire appel au service restituant la table des matières si la valeur est à true.
 
-* <hasContent>: true ou false, si le document contient du texte indexé. Préférer la balise <mode_indexation> d'OAIRecord.
+* hasContent: true ou false, si le document contient du texte indexé. Préférer la balise <mode_indexation> d'OAIRecord.
 
-* <idUPN>: Identifiant numérique du document. Ca tombe bien, pas la peine de le calculer en live.
+* idUPN: Identifiant numérique du document. Ca tombe bien, pas la peine de le calculer en live.
 Chaque information de page est contenue dans une balise <page>, elles mêmes contenues dans une balise <pages>.
 
-* <numero>: String à afficher dans le module de pagination.
+* numero: String à afficher dans le module de pagination.
 
-* <ordre>: numéro de l'image correspondante. Il s'agit de la valeur à rajouter dans le qualifier f lorsqu’on souhaite afficher la page correspondante.(cf [service d'affichage des images](https://github.com/hackathonBnF/hackathon2016/wiki/SERVICE-VISU-IMAGE)
+* ordre: numéro de l'image correspondante. Il s'agit de la valeur à rajouter dans le qualifier f lorsqu’on souhaite afficher la page correspondante.(cf [service d'affichage des images](https://github.com/hackathonBnF/hackathon2016/wiki/SERVICE-VISU-IMAGE)
 
-* <pagination_type>: Informe le module du type de pagination (N comme non paginé, ou A comme Arabe par exemple).
+* pagination_type: Informe le module du type de pagination (N comme non paginé, ou A comme Arabe par exemple).
 
  
 Note: dans le cas des documents contenants des légendes (et/ou cartes, images, manuscrits), une balise supplémentaire est rajoutée pour chaque balise <page>:
