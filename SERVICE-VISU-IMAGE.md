@@ -24,7 +24,7 @@ Sur la page affichée par défaut du document , on n’utilise pas de qualifier 
 
 Exemples :
 
-* [http://gallica.bnf.fr/ark:/12148/btv1b6930733g/thumbail](http://gallica.bnf.fr/ark:/12148/btv1b6930733g/thumbail)
+* [http://gallica.bnf.fr/ark:/12148/btv1b6930733g/thumbnail](http://gallica.bnf.fr/ark:/12148/btv1b6930733g/thumbnail)
 * [http://gallica.bnf.fr/ark:/12148/btv1b6930733g/lowres](http://gallica.bnf.fr/ark:/12148/btv1b6930733g/lowres)
 * [http://gallica.bnf.fr/ark:/12148/btv1b6930733g/medres](http://gallica.bnf.fr/ark:/12148/btv1b6930733g/medres)
 * [http://gallica.bnf.fr/ark:/12148/btv1b6930733g/highres](http://gallica.bnf.fr/ark:/12148/btv1b6930733g/highres)
