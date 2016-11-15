@@ -1,4 +1,4 @@
-# API GALLICA de Recherche CATEGORIES
+# Le service d'affinage CATEGORIES
 ## Contexte
 
 J'ai effectué une recherche via l'API SRU et je veux pouvoir affiner ma recherche en fonction de critères prédéfinis.
