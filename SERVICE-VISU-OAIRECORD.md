@@ -55,3 +55,5 @@ http://gallica.bnf.fr/services/OAIRecord?ark=bpt6k5738219s
      <title>La plage d'Etretat par l'auteur de "Monsieur X et Mme ***"</title> 
      <sdewey>84</sdewey> 
      </results>
+
+Ici par exmple dans le balise nqamoyen, on voir une valeur de 092.57, ce qui nous permet de pouvoir utiliser le service d'[occurence de recherche](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-CONTENTSEARCH). En effet si cette valeur est égale ou supérieur à 060.00, nous indexons le contenu des pages.
