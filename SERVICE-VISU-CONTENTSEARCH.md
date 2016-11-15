@@ -110,3 +110,5 @@ On renvoie systématiquement une version réduite de l’image (png ou jpeg) par
 
 
 
+##Difficulté
+Parsinf classique d'une flux xml, pas de difficultés
