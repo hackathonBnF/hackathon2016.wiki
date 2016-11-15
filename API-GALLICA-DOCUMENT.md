@@ -35,3 +35,12 @@ Le dénominateur commun de ces service est l'ark du document numérique située 
     <dc:type>monographie imprimée</dc:type>
     <dc:type>printed monograph</dc:type>
     </oai_dc:dc>
+
+
+Les services de cette API sont les suivants : 
+* [Recherche pour périodique](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-ISSUES)
+* [Information bibliographique par notice OAI](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-OAIRECORD)
+* [Pagination](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-PAGINATION)
+* [Affichage d’une image](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-IMAGE)
+* [Occurrences de recherche](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-CONTENTSEARCH)
+* [Table des matières](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-TOC)
