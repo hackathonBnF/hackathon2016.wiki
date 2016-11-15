@@ -98,7 +98,13 @@ Les sets sont de 3 types différents :
 * corpus (dossiers, Voyage en France, Voyages en Italie, Japon ... 
 * par classes de la Dewey
 
-Tous les documents consultables dans  Gallica ont leur notice Dublin Core dans l’entrepôt oai.bnf.fr/oai2. Ils appartiennent tous au moins à un set dont le nom est préfixé par gallica:typedoc  qui correspond au type de documents (exemple : <setSpec>gallica:typedoc:monographies</setSpec> correspond aux livres dans Gallica)
+Tous les documents consultables dans  Gallica ont leur notice Dublin Core dans l’entrepôt OAINUM. Ils appartiennent tous au moins à un set dont le nom est préfixé par *gallica:typedoc*  qui correspond au type de documents.
+
+Exemple :
+```
+<setSpec>gallica:typedoc:monographies</setSpec>
+```
+ correspond aux livres dans Gallica)
 
 #### Les sets dans OAICAT
 Les sets sont de 3 types différents :
