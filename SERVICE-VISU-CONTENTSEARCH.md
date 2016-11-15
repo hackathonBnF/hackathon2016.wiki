@@ -16,8 +16,8 @@ Paramètres:
 * Exemple :
  http://gallica.bnf.fr/services/ContentSearch?ark=bpt6k5460422k&query=hugo
 
-     <?xml version="1.0" encoding="UTF-8" ?> 
-     <results countResults="4" searchTime="0:00:00.090">
+      <?xml version="1.0" encoding="UTF-8" ?> 
+      <results countResults="4" searchTime="0:00:00.090">
      <items>
      <item score="11.103291">
      <alto_id>alto.5460422</alto_id> 
@@ -43,7 +43,7 @@ Paramètres:
      <p_height>2138</p_height> 
      <p_width>1153</p_width> 
      <events>1</events> 
-     <content>1870) ; quelque chose comme si on envoyait à <span class="highlight">Hugo</span> une petite grammaire de Lhomond : « la grammaire est l'art d'écrire et de parler correctement; pour écrire, on se sert de mots, etc. » Il faut lire -r- je- ne parle toujours que des pièces authentiques — une dépêche de Me Gambetta à laquelle il fait</content> 
+     <content>1870) ; quelque chose comme si on envoyait à <span class="highlight">Hugo</span> une petite grammaire de      Lhomond : « la grammaire est l'art d'écrire et de parler correctement; pour écrire, on se sert de mots, etc. » Il faut  lire -r- je- ne parle toujours que des pièces authentiques — une dépêche de Me Gambetta à laquelle il fait</content> 
      </item>
      <item score="11.103291">
      <alto_id>alto.5460422</alto_id> 
@@ -69,7 +69,7 @@ Paramètres:
      <p_height>2132</p_height> 
      <p_width>1214</p_width> 
      <events>1</events> 
-     <content>l'une et empêcher l'autre. » e V. <span class="highlight">HUGO</span>. » Ce pauvre grand poëte, par quelle aber-</content> 
+     <content>l'une et empêcher l'autre. » e V. <span class="highlight">HUGO</span>. » Ce pauvre grand poëte, par quelle  aber-</content> 
      </item>
      </items>
      </results>
