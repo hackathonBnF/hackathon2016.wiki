@@ -231,23 +231,23 @@ Voici les possibilités :
 
 	* des recherche combinant des indexes de recherche
 		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and gallica any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and gallica any "Hugo")
 
 		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and dc.title any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.title any "Hugo")
 
 		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and dc.creator any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.creator any "Hugo")
 
 	* des recherches permettant la pagination 
 		*	Recherche des  images de 11 à 20 dans l’ensemble des images de Gallica contenant le mot « Hugo »
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj images and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj images and gallica any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and gallica any "Hugo")
 
 		*	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj images and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj images and dc.title any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.title any "Hugo")
 
 		*	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj images and dc.creator any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.creator any "Hugo")
 	
 	* exemple de tri 
 
