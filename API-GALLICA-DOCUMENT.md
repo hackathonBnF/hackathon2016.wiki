@@ -39,9 +39,9 @@ Une particularité pour la recherche pour périodique, elle n'est utilisable que
 
 
 Les services de cette API sont les suivants : 
-* [Recherche pour périodique](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-ISSUES)
+* [Recherche dans le cas d'un périodique](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-ISSUES)
 * [Information bibliographique par notice OAI](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-OAIRECORD)
-* [Pagination](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-PAGINATION)
-* [Affichage d’une image](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-IMAGE)
+* [Pagination du document](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-PAGINATION)
+* [Affichage d’une image du document](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-IMAGE)
 * [Occurrences de recherche](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-CONTENTSEARCH)
 * [Table des matières](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-TOC)
