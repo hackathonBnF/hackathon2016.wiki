@@ -59,6 +59,7 @@ Chaque information de page est contenue dans une balise <page>, elles mêmes con
 
  
 Note: dans le cas des documents contenants des légendes (et/ou cartes, images, manuscrits), une balise supplémentaire est rajoutée pour chaque balise page :
+        
          <page>
          <numero>1</numero>
           <ordre>1</ordre>
