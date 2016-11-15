@@ -4,4 +4,4 @@ En plus de l'API standardisée [IIIF](https://github.com/hackathonBnF/hackathon2
 
 Les API Gallica se répartissent en principaux deux types d'API.</BR>
 * [l'API de recherche](https://github.com:/hackathonBnF2016/hackathonBnF/wiki/API-GALLICA-RECHERCHE)
-* [l'API au document](https://github.com/hackathonBnF2016/hackathonBnF/wiki/API-GALLICA-DOCUMENT)
+* [l'API au document](https://github.com/hackathonBnF/hackathon2016/wiki/API-Gallica---Document)
