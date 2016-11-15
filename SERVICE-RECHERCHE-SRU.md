@@ -1,4 +1,4 @@
-# API GALLICA de Recherche SRU
+# Service de Recherche SRU
 ## Contexte
 Cette API est une interface de recherche avec le moteur de recherche de Gallica. Il s'agit d'un web services rendant de l'XML, représentant les documents liés à une requête.
 Nous avons implémenté le protocole de recherche SRU dans sa version 1.2 et dont la norme est disponible ici : 
