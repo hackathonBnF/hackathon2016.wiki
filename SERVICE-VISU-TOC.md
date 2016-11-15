@@ -76,3 +76,8 @@ exemple : http://gallica.bnf.fr/services/Toc?ark=bpt6k97540464
         ...
 
 Chaque entrée est contenu dans une balise row. Pour faire le lien entre le texte de l'entrée de la table des matières, contenu dans la balise seg, et la page du document numérique, il faut exploiter les attributs de la balise xref et notamment l'attribut from, exemple from="FOREIGN(9754046/000059.jp2), dans ce cas ce qui nous interessent est 000059, qu'il faut parser. Et ainsi on peut créer le lien vers la page: http://gallica.bnf.fr/ark:/12148/bpt6k97540464/f59
+
+
+
+##Difficulté
+Le parsing aussi bien des table html, que celle au format TEI peut s'avérer complexe compte tenu des niveau d'imbrication et des spécificté documentaire
