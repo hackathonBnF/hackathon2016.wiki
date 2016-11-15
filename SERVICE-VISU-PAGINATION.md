@@ -59,14 +59,13 @@ Chaque information de page est contenue dans une balise <page>, elles mêmes con
 
  
 Note: dans le cas des documents contenants des légendes (et/ou cartes, images, manuscrits), une balise supplémentaire est rajoutée pour chaque balise <page>:
-      <page>
-      <numero>1</numero>
-      <ordre>1</ordre>
-      <pagination_type>A</pagination_type>
-      <legend>
-      Le Louvre. N ° Atget : 5169. 1905-1906. Photographie positive sur papier aristotype d'après négatif sur verre au gélatinobromure ; 21,6 x 17 cm (épr.). [Cote : BNF - Est. Eo 109b bte 1 ; n ° micr. T039204] \ Opaline 047313
-      </legend>
-      </page>
+       <page>
+       <numero>1</numero>
+       <ordre>1</ordre>
+       <pagination_type>A</pagination_type>
+       <legend>Le Louvre. N ° Atget : 5169. 1905-1906. Photographie positive sur papier aristotype d'après négatif sur verre au gélatinobromure ; 21,6 x 17 cm (épr.). [Cote : BNF - Est. Eo 109b bte 1 ; n ° micr. T039204] \ Opaline 047313
+       </legend>
+       </page>
       
 
 * legend: il s'agit donc de la légende à afficher pour cette page.
