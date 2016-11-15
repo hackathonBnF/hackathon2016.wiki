@@ -30,8 +30,8 @@ http://data.bnf.fr
 * rdf en xml : http://data.bnf.fr/11916418/moliere/rdf.xml
 * rdf en nt : http://data.bnf.fr/11916418/moliere/rdf.nt
 * rdf en n3 : http://data.bnf.fr/11916418/moliere/rdf.n3
-* rdf en json-ld : http://data.bnf.fr/11916418/moliere/rdf.xml
-* données en json : http://data.bnf.fr/11916418/moliere/rdf.xml
+* rdf en json-ld : http://data.bnf.fr/11916418/moliere/rdf.jsonld
+* données en json : http://data.bnf.fr/11916418/moliere.json
 
 ## SparQL EndPoint
 
