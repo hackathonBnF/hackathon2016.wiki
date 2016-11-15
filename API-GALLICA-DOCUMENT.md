@@ -6,7 +6,7 @@ J'ai trouvé un document pour lequel j'aimerai récupérer un certain nombre d'i
 
 Le dénominateur commun de ces service est l'ark du document numérique située dans la balise dc:identifier du retour du service SRU dont le contenu débute par http://gallica.bnf.fr/ark:/12148/
 
-exemple:
+####exemple:
     <oai_dc:dc>
     <dc:contributor>Kauffmann, P.. Illustrateur</dc:contributor>
     <dc:creator>Haurigot, Georges. Auteur du texte</dc:creator>
