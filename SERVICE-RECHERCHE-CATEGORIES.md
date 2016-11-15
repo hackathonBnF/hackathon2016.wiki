@@ -12,15 +12,15 @@ le paramètre SRU est en fait une requête écrite en CQL (cf [API GALLICA DE RE
 
 Si ma requête SRU était la suivante : [http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22)
 
-Alors je vais appelé mon service Catgeories de la sorte : 
+Alors je vais appeler mon service Categories de la sorte : 
 [http://gallica.bnf.fr/services/Categories?SRU=%28gallica%20all%20%22toto%22%29](http://gallica.bnf.fr/services/Categories?SRU=%28gallica%20all%20%22toto%22%29)
 
 Ce service va alors renvoyer un flux au format JSON
 
 les informations sont regroupées selon les critères suivants : 
 * provenance : information sur la provenance numérique du document
-* language : information sur les langue trouvée pour une requête
-* sdewey : il s'agit ici des sous catégories thématique dewey. Le sujet principale du livre
+* language : information sur les langues trouvées pour une requête
+* sdewey : il s'agit ici des sous catégories thématique dewey. Le domaine thématique  du livre
 * century : la répartition par siècle d'édition 
 * typedoc : la répartition par type de doc
 * date : la répartition par années d'édition 
@@ -28,12 +28,12 @@ les informations sont regroupées selon les critères suivants :
 * creator : la répartition par auteurs
 * nqamoyen : le nombre de document disposant d'un mode texte
 
-le nombre d'éléments par critère est de 20 au maximum, ainsi des critère comme language, provenance, date et creator peuvent ne pas être exhaustive contrairement à typedoc, free_access et nqamoyen qui ne peuvent ramener plus de 20 entrées.
+le nombre d'éléments rendus par critère est de 20 au maximum, ainsi des critères comme language, provenance, date et creator peuvent ne pas être exhaustifs contrairement à typedoc, free_access et nqamoyen qui ne peuvent ramener plus de 20 entrées.
 
-les informations pour chaque enregitrement du flux json ont ce format 
+les informations pour chaque enregistrement du flux json ont ce format 
 "howMany":xxx,"value":"valeur du critère","cleanValue":"la valeur pour la requete","libelleValue":"le libellé d'affichge"
 
-* howmany : c'est le nombre de document repondant à ce critère(cette valeur est une approximation calculée par le moteur ainsi le nombvre de résultat après affinage de la requête pour sensiblement varier)
+* howmany : c'est le nombre de documents repondant à ce critère(cette valeur est une approximation calculée par le moteur ainsi le nombre de résultats après affinage de la requête peut être différent)
 * valeur : c'est le critère
 * cleanValue : c'est la valeur nécessaire pour générér une sous requête pour le critère en question
 * libelleValue : il s'agit du libellé d'affiche pour garder une cohérence sur les valeur du site web et les consommateur de cet API. Si cette information n'est pas remplie c'est que la valeur de cleanValue est suffisante pour l'affichage
@@ -56,17 +56,17 @@ ainsi si je reprend mon exemple précédent le flux json en sortie du service Ca
 
 
 
-je pourrais alors affiner ma requête SRU initiale en fabriquant des bout de requête CQL suplémentaire à ajouter à la requête initiale
+je pourrai alors affiner ma requête SRU initiale en fabriquant des bouts de requête CQL supplémentaire à ajouter à la requête initiale
 
-exemple dans le flux ci-dessus j'ai une entrée comme suis  : 
+exemple dans le flux ci-dessus j'ai une entrée comme suit  : 
 
 {"howMany":57,"value":"typedoc","cleanValue":"manuscrits","libelleValue":""}
 
 cela veut dire que dans ma requête initale j'ai 57 documents qui sont des manuscrits. Si je veux pouvoir affiner ma requête initiale pour ne récupérer que ces manuscrits, la requête cql à écrire est la suivante:
-Je reprend ma requête du service SRU : gallica all "toto"
+Je reprends ma requête du service SRU : gallica all "toto"
 En appliquant le mapping critère Categories vers cql
 j'écrit dc.type adj "manuscrits"
-Je concatène les deux avec l'opérateur "and" et je fait une requête SRU
+Je concatène les deux avec l'opérateur "and" et je fais une requête SRU
 [http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto" and  dc.type adj "manuscrits"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22%20and%20dc.type%20adj%20%22manuscrits%22)
 Je n'ai alors plus que les document de type manuscrits pour la requête initiale.
 
