@@ -59,3 +59,5 @@ Chaque fascicule de périodique est identifié par une balise issue. Parmi les a
 
 Le contenu texte de la balise est ce que l’on appelle la ‘précision’ du fascicule. Il s’agit de contenu texte contenant en général le jour de parution (sous la forme année/mois/jour), mais peut contenir d’autres informations textuelles complémentaires. Il ne faut pas se baser sur le texte pour en déduire année/mois/jour, on peut avoir n’importe quoi (juste le char ‘.’ par ex).
 
+##Difficulté
+Parsinf classique d'une flux xml, pas de difficultés
