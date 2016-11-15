@@ -36,6 +36,8 @@ Le dénominateur commun de ces service est l'ark du document numérique située 
     <dc:type>printed monograph</dc:type>
     </oai_dc:dc>
 
+Une particularité pour la recherche pour périodique, elle n'est utilisable que si l'ark de la balise identificer ci-dessus se fini par "/date"
+
 
 Les services de cette API sont les suivants : 
 * [Recherche pour périodique](https://github.com/hackathonBnF2016/hackathonBnF/wiki/SERVICE-VISU-ISSUES)
