@@ -7,8 +7,8 @@ Il s'agit de définir, pour des grands entrepôts de documents numériques des i
 La Bibliothèque nationale de France, en tant que participant à cette communauté IIIF, propose l'accès à l'intégralité des images qui composent sa bibliothèque numérique [Gallica](http://gallica.bnf.fr), ce qui représente plus de 3,5 millions de documents et plus de 100 millions d'images.
 
 L'API IIIF contient plusieurs ensembles de spécifications : 
-* L'API Image 
-* L'API Présentation 
+* [L'API Image](#api-images)
+* [L'API Présentation](#api-présentation)
 * L'API de recherche
 * L'API d'authentification (_draft_)
 
