@@ -27,7 +27,7 @@ exemple :http://gallica.bnf.fr/services/Toc?ark=bpt6k83037p
 dans ce cas il faut parser le code source du flux et récupérer les informations contenus dans les balise a
 exemple :
 <a href="javascript:allerA('0083037', '143')">111</a>
-
+Le texte à afficher pour l'entrée est comprit entre la balise div et a, dans notre exemple "      ABBEVILLE. Naud&eacute; y meurt, "
 Ici on peut retrouver la page en utilisant la qualifier f de l'api image associer au deuxiéme paramètre de la fonction javascript "allerA"
 exemple :http://gallica.bnf.fr/ark:/12148/bpt6k83037p/f143
 143 étant le numéro d'ordre et 111 la pagination dans le document original.
@@ -74,3 +74,5 @@ exemple : http://gallica.bnf.fr/services/Toc?ark=bpt6k97540464
         </cell>
         </row>
         ...
+
+Chaque entrée est contenu dans une balise row. Pour faire le lien entre le texte de l'entrée de la table des matières, contenu dans la balise seg, et la page du document numérique, il faut exploiter les attributs de la balise xref et notamment l'attribut from, exemple from="FOREIGN(9754046/000059.jp2), dans ce cas ce qui nous interessent est 000059, qu'il faut parser. Et ainsi on peut créer le lien vers la page: http://gallica.bnf.fr/ark:/12148/bpt6k97540464/f59
