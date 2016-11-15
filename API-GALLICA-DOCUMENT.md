@@ -1,8 +1,7 @@
 #API AU DOCUMENT
 ##Contexte
 
-j'ai effectué une recherche par les services de l'API de recherche.
-J'ai trouvé un document pour lequel j'aimerai récupérer un certain nombre d'information pour pouvoir exploiter la ressource numérique.
+A partir d'un document, trouvé, via l'API de recherche ou de l'interface Gallica, l'API Document (non standardisée) permet de récupérer un certain nombre d'informations (métadonnées) pour pouvoir exploiter la ressource numérique.
 
 Le dénominateur commun de ces service est l'ark du document numérique située dans la balise dc:identifier du retour du service SRU dont le contenu débute par http://gallica.bnf.fr/ark:/12148/
 
