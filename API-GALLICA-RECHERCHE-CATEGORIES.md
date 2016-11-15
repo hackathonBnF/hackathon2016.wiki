@@ -10,7 +10,7 @@ http://gallica.bnf.fr/services/Categories?SRU=
 
 le paramètre SRU est en fait une requête écrite en CQL (cf [API GALLICA DE RECHERCHE SRU](https://github.com/hackathonBnF/hackathon2016/wiki/API-GALLICA-RECHERCHE-SRU) dans la section "Les mots clé implémentés en CQL"
 
-Si ma requête SRU était la suivante : [http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto")
+Si ma requête SRU était la suivante : [http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22)
 
 Alors je vais appelé mon service Catgeories de la sorte : 
 [http://gallica.bnf.fr/services/Categories?SRU=%28gallica%20all%20%22toto%22%29](http://gallica.bnf.fr/services/Categories?SRU=%28gallica%20all%20%22toto%22%29)
@@ -67,5 +67,5 @@ Je reprend ma requête du service SRU : gallica all "toto"
 En appliquant le mapping critère Categories vers cql
 j'écrit dc.type adj "manuscrits"
 Je concatène les deux avec l'opérateur "and" et je fait une requête SRU
-[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto" and  dc.type adj "manuscrits"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto" and  dc.type adj "manuscrits")
+[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto" and  dc.type adj "manuscrits"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22%20and%20dc.type%20adj%20%22manuscrits%22)
 Je n'ai alors plus que les document de type manuscrits pour la requête initiale.
