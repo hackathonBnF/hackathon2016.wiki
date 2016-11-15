@@ -24,4 +24,53 @@ exemple :http://gallica.bnf.fr/services/Toc?ark=bpt6k83037p
 	<div class="Texte" style="font-size: 80%">      ABBEVILLE. Naud&eacute; y meurt, <a href="javascript:allerA('0083037', '140')">108</a>. = <a href="javascript:allerA('0083037', '143')">111</a>.    </div>
         <div class="Texte" style="font-size: 80%">      ACAD&Eacute;MIE fond&eacute;e par Mazarin. Comment devait &ecirc;tre organis&eacute;e, ...
 
-dans ce cas il faut parser le code source du flux et récupérer les informations contenus dans les éléments de ce type  
+dans ce cas il faut parser le code source du flux et récupérer les informations contenus dans les balise a
+exemple :
+<a href="javascript:allerA('0083037', '143')">111</a>
+
+Ici on peut retrouver la page en utilisant la qualifier f de l'api image associer au deuxiéme paramètre de la fonction javascript "allerA"
+exemple :http://gallica.bnf.fr/ark:/12148/bpt6k83037p/f143
+143 étant le numéro d'ordre et 111 la pagination dans le document original.
+
+
+* Soit le document à été numérisé plus récemment, et dans ce cas un flux xml au format TEI
+exemple : http://gallica.bnf.fr/services/Toc?ark=bpt6k97540464
+
+      <TEI.2 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/TR/xlink" xsi:noNamespaceSchemaLocation="http://bibnum.bnf.fr/ns/tdmNum.xsd">
+      <text id="tdm.9754046">
+      <body>
+      <div0 type="TdM">
+      <head>TABLE</head>
+      <div1>
+      <table>
+      <row>
+      <cell/>
+      <cell>Pages</cell>
+      </row>
+      <row>
+      <cell>
+      <seg n="int.000001">AVANT-PROPOS</seg>
+      </cell>
+      <cell>
+      <xref n="lie.000001" type="image" from="FOREIGN(9754046/000011.jp2)">V</xref>
+      </cell>
+      </row>
+      <row>
+      <cell>
+      <seg n="int.000002">NOTICE SUR J.-J. ROUSSEAU, par M. Rodolphe Rey</seg>
+      </cell>
+      <cell>
+      <xref n="lie.000002" type="image" from="FOREIGN(9754046/000013.jp2)">VII</xref>
+      </cell>
+      </row>
+      <row>
+      <cell>
+      <seg n="int.000003">
+      J.-J. ROUSSEAU PATRIOTE GENEVOIS, par M. AmÃ©dÃ©e Roget
+      </seg>
+      </cell>
+      <cell>
+      <xref n="lie.000003" type="image" from="FOREIGN(9754046/000059.jp2)">LIII</xref>
+      </cell>
+      </row>
+      ...
