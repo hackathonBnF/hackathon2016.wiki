@@ -14,6 +14,49 @@ https://tools.ietf.org/id/draft-kunze-ark-15.txt
 
 ## Contexte d'utilisation
 
+### L'ISSN, un numéro identifiant
+L’ISSN (International Standard Serial Number) est un code international normalisé régi par la norme ISO 3297 : 2007.
+
+Il permet d’identifier de manière univoque toute publication en série, indépendamment du pays d’édition, de la langue de publication, de l’alphabet, de la fréquence de parution, et du support (imprimé, ressource en ligne, cédérom, DVD-ROM, DVD vidéo, CD audio...).
+
+Toujours précédé du sigle ISSN, ce numéro se présente sous la forme de 2 séquences de 4 chiffres séparées par un tiret (exemple : ISSN 1292-8399).
+
+En cas d’homonymie avec une publication déjà numérotée, on construit une forme de titre unique (ou titre-clé) en ajoutant entre parenthèses des éléments qui qualifient le titre à numéroter. C’est le couple constitué de l’ISSN et du titre clé qui garantit l’identification de la publication.
+
+### Domaine d’application de l'ISSN
+L’ISSN s’applique aux titres mis à disposition du public et dont la fin de parution n’est pas programmée à l’avance dans le plan de publication (ressources continues).
+
+Il concerne les ressources publiées sous forme d’une succession de livraisons, numéros ou volumes distincts (publications en série) et celles qui intègrent des mises à jour sans les distinguer formellement du reste de la publication (ressources intégratrices permanentes).
+
+L’ISSN concerne les publications gratuites ou payantes, en cours ou ayant cessé de paraître, en ligne ou diffusées sur supports physiques (imprimé, DVD-ROM, DVD vidéo, CD audio).
+
+Il s’applique aux types de publication suivants :
+
+    journaux, magazines, bulletins, lettres d’information, revues et autres périodiques
+    collections éditoriales (de livres, de DVD vidéo, de cédéroms)
+    rapports, annuaires, répertoires, mémoires, actes de colloque et de congrès dont le titre est récurrent
+    publications à feuillets mobiles à mise à jour
+    bases de données à mise à jour
+    sites web
+    bloc-notes (blogs)
+    wikis
+
+Les reproductions numériques de périodiques imprimés ayant cessé de paraître peuvent également recevoir un ISSN distinct de celui de l'édition originale.
+
+### Relations entre l’ISSN et d’autres identifiants
+ISSN-L
+Lorsqu’une publication est éditée sur plusieurs supports, l’attribution d’un ISSN de liaison permet de les regrouper facilement et de faciliter la gestion de contenu.
+
+ISBN
+ISSN et ISBN peuvent coexister pour :
+
+    les collections : chaque volume d’une collection de livres porte à la fois son propre ISBN et l’ISSN correspondant au titre de la collection à laquelle il appartient
+    les publications à feuillets mobiles à mise à jour : les publications à reliure mobile sont identifiées à la fois par un ISBN qui correspond au seul volume de base et par un ISSN qui correspond à l’ensemble de la publication
+    les annuaires : chaque nouvelle édition d’un annuaire porte un ISBN mais aussi l’ISSN correspondant au titre de l’annuaire
+
+DOI
+Le DOI qui permet d’identifier toute ressource numérique peut intégrer l’ISSN. L’ISSN d’une revue scientifique en ligne peut figurer dans le DOI des articles qui le composent.
+
 ## Documentation
 
 [Manuel de l'ISSN](http://www.issn.org/wp-content/uploads/2015/01/ISSNManual_FRA2014_23-01-2015-21.pdf)
