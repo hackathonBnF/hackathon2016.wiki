@@ -250,4 +250,15 @@ CE $1 |DL 8900010 (04/01/1989) $4 0 $5 O $m A $s 97
 nextResultSetPosition = 5
 </pre>
 
+## Interrogation programmatique
 
+### yaz + bash
+
+<pre><code class="php">
+yaz-client z3950labs.bnf.hr:2211/TOUT-ANA1 -u Z3950/Z3950_BNF  > ${fichierSortie} << EOF
+elements F
+format Unimarc
+find @attr 1=4 "destin " 
+show 1+1
+EOF
+</code></pre>
