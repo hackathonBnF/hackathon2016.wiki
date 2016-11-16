@@ -260,4 +260,4 @@ Voici les possibilités :
 
 
 ## Difficulté
-Parsing classique d'un flux xml, pas de difficulté, si ce n'est la connaissance du format [dublin core](https://github.com/hackathonBnF/hackathon2016/wiki/Format-Dublin-Core-(Gallica))
+Parsing classique d'un flux xml, pas de difficulté, si ce n'est la connaissance du format [dublin core](https://github.com/hackathonBnF/hackathon2016/wiki/Format-Dublin-Core-(Gallica)) pour savoir quel indexe interroger en fonction de ce qu'lon souhaite rechercher.
