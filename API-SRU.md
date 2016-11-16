@@ -229,32 +229,32 @@ Voici les possibilités :
 
 ##Exemples
 
-	* des recherche combinant des indexes de recherche
-		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
+* des recherche combinant des indexes de recherche
+**	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20gallica%20any%20"Hugo")
 
-		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
+**	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20dc.title%20any%20"Hugo")
 
-		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
+**	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20dc.creator%20any%20"Hugo")
 
-	* des recherches permettant la pagination 
-		*	Recherche des  images de 11 à 20 dans l’ensemble des images de Gallica contenant le mot « Hugo »
+* des recherches permettant la pagination 
+**	Recherche des  images de 11 à 20 dans l’ensemble des images de Gallica contenant le mot « Hugo »
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type any image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20any%20image%20and%20gallica%20any%20"Hugo")
 
-		*	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
+**	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type any image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20any%20image%20and%20dc.title%20any%20"Hugo")
 
-		*	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
+**	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type any images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20any%20images%20and%20dc.creator%20any%20"Hugo")
 	
-	* exemple de tri 
+* exemple de tri 
 
- 		*	Liste des documents dont la date de mise en ligne est le 01/12/2007, triée par titre : 
+**	Liste des documents dont la date de mise en ligne est le 01/12/2007, triée par titre : 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= indexationdate adj "20071201" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=indexationdate%20adj%20"20071201"%20sortby%20dc.title/sort.ascending)
 
-		*   Liste des documents dont le titre contient le mot “balzac” ou “hugo” et la description contient “sorbonne” triée par title :
+**   Liste des documents dont le titre contient le mot “balzac” ou “hugo” et la description contient “sorbonne” triée par title :
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=dc.title%20any%20"balzac%20hugo"%20and%20dc.description%20adj%20"sorbonne"%20sortby%20dc.title/sort.ascending)
 	
 
