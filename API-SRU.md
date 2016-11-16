@@ -51,7 +51,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 
 * dc.date	: il s'agit d'un champ texte libre permettant la recherche dans l'index des dates d'édition (correspond à l’indexation de la balise dc:date, qui peut comporter différents types de formats d’années)
 
-* dc.type : il s'agit d'un champ texte libre permettant la recherche dans l'index des type de documents de la bibliothèque numérique. Les valeurs possibles sont monographies, cartes, images, periodiquestitres, manuscrits, partitions, audio. Cela correspond au type de document proposé dans la recherche avancée. exemple : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any periodiques](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type%20any%20periodiques)
+* dc.type : il s'agit d'un champ texte libre permettant la recherche dans l'index des type de documents de la bibliothèque numérique. Les valeurs possibles sont monographies, cartes, images, periodiquestitres, manuscrits, partitions, audio. Cela correspond au type de document proposé dans la recherche avancée. exemple : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any periodiques](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type%20any%20periodiques).
 
 * ocrquality	: il s'agit d'un champ texte libre permettant la recherche dans l'index de qualité de la numérisation. La valeur est comprise entre 0 et 100. exemple  ocrquality any "099.99". Les guillements sont important et le fomat xxx.xx aussi
 				Ceci permet de récupérer une valeur de qualité de numérisation, 100.00 étant un ocr sans faute. Une fois traduit en nombre, cela nous permet cette règle métier, 
@@ -199,7 +199,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 
 * all	: correspond à tous les mots. Il faut mettre des guillemets autour du/des terme(s) recherché(s) si plus d’un.
 * any	: L’un des mots au moins. Il faut mettre des guillemets autour du/des terme(s) recherché(s) si plus d’un.
-* adj	 : Il s'agit de l'expression exacte/ égal.Il faut mettre des guillemets autour autour du/des terme(s) recherché(s)
+* adj	 : Il s'agit de l'expression exacte/ égal.Il faut mettre des guillemets autour autour du/des terme(s) recherché(s). Attention l'utilisation de ce critère entraîne automatiquement la recherche sans expansion( contrairement aux autre opérateur qui laisse le moteur effectuer certains élargissements pour les mots de la requête). S'il est présent une fois dans une des requêtes unitaire, les expansion sont désactivées pour toutes les champs de la requête.
 
 Sur les indexes dates (dc.date, indexationdate) on peut aussi utilisé les éléments classique suivant : < , <= , > , >=
 
