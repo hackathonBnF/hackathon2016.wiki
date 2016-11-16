@@ -76,22 +76,22 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 				[http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dewey%20all%201](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dewey%20all%201)
 				
 * provenance : il s'agit d'un champ texte libre permettant la recherche dans l'index des provenances. Les valeurs possibles sont repérées dans les balises id_provenance des notices des documents. 
-				ainsi que la provenance "bnf.fr" pour les documents numérisés par la bnf et appartenant à la bnf.
+				Ainsi la provenance "bnf.fr" est le code pour les documents numérisés par la bnf et appartenant à la bnf.
 
 * access : il s'agit d'un champ texte libre permettant la recherche dans l'index des droits. Les valeurs possibles sont : 
 			fayes : document libre de droits
 			fano : documents sous conditions de ré-utilisation
 
 
-* indexationdate :il s'agit d'un champ texte libre permettant la recherche dans l'index des dates de première indexation du document numérique. Le format de date possible est YYYYMMJJ
+* indexationdate :il s'agit d'un champ texte permettant la recherche dans l'index des dates de première indexation du document numérique. Le format de date possible est YYYYMMJJ
 				exemple sur une date : tout les documents indexés le  20/10/2014
 				[http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20any%2020141020](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20any%2020141020)
 				ou un intervalle de dates entre le 20/10/2014 et le 20/10/2015
 				[http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20%3E%2020141020%20and%20indexationdate%20%3C%2020151020](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=indexationdate%20%3E%2020141020%20and%20indexationdate%20%3C%2020151020)
 
 * dc.relation : il s'agit d'un champ texte libre permettant la recherche par mots dans l'index relation et qui correspond à l'indexation de la balise dc:relation des notices
-				ce champ d'index est tokenizé ce qui signifie que chaque mot de l'url précédente peut répondre 
-				exemple les relations des documents numériques avec une notice du catalogue général
+				ce champ d'index est tokenizé ce qui signifie que chaque mot contenu dans la balise peut répondre 
+				Exemple : les relations des documents numériques avec une notice du catalogue général
 				[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecods=10&startRecord=1&query=dc.relation%20any%20%22catalogue.bnf.fr%22](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecods=10&startRecord=1&query=dc.relation%20any%20%22catalogue.bnf.fr%22)
 
 * dc.rights : il s'agit d'un champ texte libre permettant la recherche par mots dans l'index des droits. Il s'agit du contenu des balises dc:rights des notices
@@ -183,7 +183,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 			yid = Yiddish
 			yor = Yoruba
 
-			exemple : 
+			Exemple : 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecods=10&startRecord=1&query=dc.language%20any%20yor](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecods=10&startRecord=1&query=dc.language%20any%20yor)
 
 			Ceci est vrai pour les documents de provenance bnf.fr, mais chez nos partenaires, l'attribut langue n'est pas toujours conforme à cette  normalisation 
@@ -194,7 +194,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 
  
  
-###Liste des opérateurs possibles pour intéroger un champ d'index :
+###Liste des opérateurs possibles pour interroger un champ d'index :
 	
 
 * all	: correspond à tous les mots. Il faut mettre des guillemets autour du / des termes recherchés si plus d’un.
