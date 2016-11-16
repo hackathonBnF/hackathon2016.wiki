@@ -8,7 +8,7 @@ Le services s'interroge de la sorte :
 
 http://gallica.bnf.fr/services/Categories?SRU=
 
-le paramètre SRU est en fait une requête écrite en CQL (cf [API GALLICA DE RECHERCHE SRU](https://github.com/hackathonBnF/hackathon2016/wiki/API-GALLICA-RECHERCHE-SRU) dans la section "Les mots clé implémentés en CQL"
+le paramètre SRU est en fait une requête écrite en CQL (cf [API GALLICA DE RECHERCHE SRU](https://github.com/hackathonBnF/hackathon2016/wiki/API-GALLICA-RECHERCHE-SRU) dans la section "Les mots clé implémentés en CQL")
 
 Si ma requête SRU était la suivante : [http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22)
 
@@ -31,7 +31,7 @@ les informations sont regroupées selon les critères suivants :
 le nombre d'éléments rendus par critère est de 20 au maximum, ainsi des critères comme language, provenance, date et creator peuvent ne pas être exhaustifs contrairement à typedoc, free_access et nqamoyen qui ne peuvent ramener plus de 20 entrées.
 
 les informations pour chaque enregistrement du flux json ont ce format 
-"howMany":xxx,"value":"valeur du critère","cleanValue":"la valeur pour la requete","libelleValue":"le libellé d'affichge"
+"howMany":xxx,"value":"valeur du critère","cleanValue":"la valeur pour la requête","libelleValue":"le libellé d'affichge"
 
 * howmany : c'est le nombre de documents repondant à ce critère(cette valeur est une approximation calculée par le moteur ainsi le nombre de résultats après affinage de la requête peut être différent)
 * valeur : c'est le critère
