@@ -13,8 +13,8 @@ La valeur du paramètre query est écrit en langage CQL (Contextual Query Langua
 
 En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionnels
 
-* startRecord : il s'agit d'un chiffre compris entre 1 et le nombre maximal de résultats renvoyés par la requête (vous pouvez récupérer cette information dans le flux xml rendu dans l'élément srw:numberOfRecords
-* maximumRecords : il s'agit du nombre de résultats retournés par le service SRU. Ce chiffre est compris entre 0 et 50 (au delà de 50 nous surchargeons la valeur du paramètre côteé back-office par 50). Par défaut si ce paramètre est absent, la valeur est de 15
+* startRecord : il s'agit d'un chiffre compris entre 1 et le nombre maximal de résultats renvoyés par la requête (vous pouvez récupérer cette information dans le flux xml rendu dans l'élément srw:numberOfRecords)
+* maximumRecords : il s'agit du nombre de résultats retournés par le service SRU. Ce chiffre est compris entre 0 et 50 (au delà de 50 nous surchargeons la valeur du paramètre côté back-office par 50). Par défaut si ce paramètre est absent, la valeur est de 15
  Ces deux derniers paramètres permettent de paginer une liste de documents liés à une requête.
  
  J'ai ma requête initiale :  
@@ -35,31 +35,31 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 
 * dc.creator : il s'agit d'un champ texte libre permettant la recherche par mots dans l'index des auteurs
 
-* dc.publisher : il s'agit d'un champ texte libre permettant la recherche par mots dans l'index editeur
+* dc.publisher : il s'agit d'un champ texte libre permettant la recherche par mots dans l'index éditeur
 
 * text : il s'agit d'un champ texte libre permettant la recherche par mots dans le texte des documents OCRisés
 
-* toc : il s'agit d'un champ texte libre permettant la recherche par mots dans le contenu d'un table des matières indexée
+* toc : il s'agit d'un champ texte libre permettant la recherche par mots dans le contenu d'une table des matières indexée
 
 * légendes : il s'agit d'un champ texte libre permettant la recherche par mots dans le contenu des légendes associées au document de type image, carte, ou objet
 
-* metadata : permet la recherche dans toutes les métadonnées de la notice du document numérique (titre,auteurs,editeur etc...)
+* metadata : permet la recherche dans toutes les métadonnées de la notice du document numérique (titre,auteurs,éditeur etc...)
 
 * ISBN : il s'agit d'un champ texte libre permettant la recherche dans l'index ISBN
 
-* gallica : il s'agit d'un champ texte libre permettant la recherche par mots dans tout (métadonnés, texte tdm etc ....)
+* gallica : il s'agit d'un champ texte libre permettant la recherche par mots dans tout (métadonnés, texte, tdm etc ....)
 
-* dc.date	: il s'agit d'un champ texte libre permettant la recherche dans l'index des dates d'édition (correspond à l’indexation de la balise dc :date, qui peut comporter différents types de formats d’années)
+* dc.date	: il s'agit d'un champ texte libre permettant la recherche dans l'index des dates d'édition (correspond à l’indexation de la balise dc:date, qui peut comporter différents types de formats d’années)
 
-* dc.type : il s'agit d'un champ texte libre permettant la recherche dans l'index des type de documents de la bibliothèque numérique. Les valeurs possibles sont monographies, cartes, images, periodiquestitres, manuscrits, partitions, audio. Cela correspond au type de document proposé dans la recherche avancée. exemple : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any periodiques](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any periodiques)
+* dc.type : il s'agit d'un champ texte libre permettant la recherche dans l'index des type de documents de la bibliothèque numérique. Les valeurs possibles sont monographies, cartes, images, periodiquestitres, manuscrits, partitions, audio. Cela correspond au type de document proposé dans la recherche avancée. exemple : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any periodiques](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type%20any%20periodiques)
 
 * ocrquality	: il s'agit d'un champ texte libre permettant la recherche dans l'index de qualité de la numérisation. La valeur est comprise entre 0 et 100. exemple  ocrquality any "099.99". Les guillements sont important et le fomat xxx.xx aussi
-				Ceci permet de récupérer une valeur de quality de numérisation 100.00 étant un ocr sans faute. Une fois traduit en nombre, cela nous permet cette chose là, 
+				Ceci permet de récupérer une valeur de qualité de numérisation, 100.00 étant un ocr sans faute. Une fois traduit en nombre, cela nous permet cette règle métier, 
 				si ocr >= 60 mode texte disponible, 
 				si ocr<60 pas de mode texte
 				Cet index n'est pas interrogeable sur un range.
 
-* dewey : il s'agit d'un champ texte libre permettant la recherche dans l'index  de classification dewey. La requete se fait sur l'indice dewey  
+* dewey : il s'agit d'un champ texte libre permettant la recherche dans l'index  de classification dewey. La requête se fait sur l'indice dewey dont la spécification à la BnF est disponible [ici](http://www.bnf.fr/fr/professionnels/anx_catalogage_indexation/a.referentiels_sujet.html#SHDC__Attribute_BlocArticle6BnF) 
 				exemple: dewey any 1 =>les documents dont le "thème" Philosophie et psychologie
 				voici la liste des indices et leur signification
 				0 = Généralités
