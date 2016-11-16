@@ -44,17 +44,18 @@ Il s’applique aux types de publication suivants :
 Les reproductions numériques de périodiques imprimés ayant cessé de paraître peuvent également recevoir un ISSN distinct de celui de l'édition originale.
 
 ### Relations entre l’ISSN et d’autres identifiants
-ISSN-L
+
+* ISSN-L
 Lorsqu’une publication est éditée sur plusieurs supports, l’attribution d’un ISSN de liaison permet de les regrouper facilement et de faciliter la gestion de contenu.
 
-ISBN
+* ISBN
 ISSN et ISBN peuvent coexister pour :
 
     les collections : chaque volume d’une collection de livres porte à la fois son propre ISBN et l’ISSN correspondant au titre de la collection à laquelle il appartient
     les publications à feuillets mobiles à mise à jour : les publications à reliure mobile sont identifiées à la fois par un ISBN qui correspond au seul volume de base et par un ISSN qui correspond à l’ensemble de la publication
     les annuaires : chaque nouvelle édition d’un annuaire porte un ISBN mais aussi l’ISSN correspondant au titre de l’annuaire
 
-DOI
+* DOI
 Le DOI qui permet d’identifier toute ressource numérique peut intégrer l’ISSN. L’ISSN d’une revue scientifique en ligne peut figurer dans le DOI des articles qui le composent.
 
 ## Documentation
