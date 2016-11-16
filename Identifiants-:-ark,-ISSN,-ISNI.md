@@ -2,11 +2,13 @@
 
 ## Contexte d'utilisation
 
-http://www.bnf.fr/fr/professionnels/issn_isbn_autres_numeros/a.ark.html
+Pour identifier les objets de manière pérenne, la BnF utilise le système d'identifiants ARK (Archival Resource Key) mis en place par la California Digital Library (CDL). Il peut s'agir d'objets de tous types, physiques (table, livre), numériques (livre numérisé…) ou même immatériels (concepts, …).
+
+Pour comprendre la structure et l'utilisation des ARK à la BnF : http://www.bnf.fr/fr/professionnels/issn_isbn_autres_numeros/a.ark.html
 
 ## Documentation
 
-https://tools.ietf.org/id/draft-kunze-ark-15.txt
+[Spécification ARK] (https://tools.ietf.org/id/draft-kunze-ark-15.txt)
 
 ## Exemples
 
