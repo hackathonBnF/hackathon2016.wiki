@@ -197,15 +197,16 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 ###Liste des opérateurs possibles pour interroger un champ d'index :
 	
 
-* all	: correspond à tous les mots. Il faut mettre des guillemets autour du / des termes recherchés si plus d’un.
-* any	: L’un des mots au moins. Il faut mettre des guillemets autour du / des termes recherchés si plus d’un.
-* adj	 : Il s'agit de l'expression exacte/ égal.Il faut mettre des guillemets autour autour du / des termes recherchés
+* all	: correspond à tous les mots. Il faut mettre des guillemets autour du/des terme(s) recherché(s) si plus d’un.
+* any	: L’un des mots au moins. Il faut mettre des guillemets autour du/des terme(s) recherché(s) si plus d’un.
+* adj	 : Il s'agit de l'expression exacte/ égal.Il faut mettre des guillemets autour autour du/des terme(s) recherché(s)
 
 Sur les indexes dates (dc.date, indexationdate) on peut aussi utilisé les éléments classique suivant : < , <= , > , >=
-Ceci nous permet de générer des éléments de requête unitaire exemple : dc.language any "yor"
+
+Les mots clé de recherche sur les champs d'index et les opérateurs ci dessus, nous permettent de générer des éléments de requête unitaire exemple : dc.language any "yor"
 
 
-On peut ensuite utiliser l'algèbre de bool avec les éléments suivant pour combiner le tout.
+On peut ensuite utiliser l'algèbre de bool avec les éléments suivants pour combiner le tout.
 * and signifie et 
 * or signifie ou 
 * not signifie sauf
@@ -219,7 +220,7 @@ Voici les possibilités :
 
 * dc.creator/sort.ascending : tri par ordre croissant des auteurs
 * dc.title/sort.ascending : tri par ordre croissant des titres 
-* dc.date/sort.ascending : tri par ordre croissant des dates d'edition 
+* dc.date/sort.ascending : tri par ordre croissant des dates d'édition 
 * dc.date/sort.descending : tri par ordre décroissant des dates d'édition
 * ocr.quality/sort.descending : tri par ordre décroissant de la qualité de l'ocr
 * indexationdate/sort.descending : tri par ordre décroissant des dates de mise en ligne
@@ -231,20 +232,20 @@ Voici les possibilités :
 
 	* des recherche combinant des indexes de recherche
 		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and gallica any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20adj%20image%20and%20gallica%20any%20"Hugo")
 
 		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.title any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20adj%20image%20and%20dc.title%20any%20"Hugo")
 
 		*	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.creator any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type adj image and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20adj%20image%20and%20dc.creator%20any%20"Hugo")
 
 	* des recherches permettant la pagination 
 		*	Recherche des  images de 11 à 20 dans l’ensemble des images de Gallica contenant le mot « Hugo »
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and gallica any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20adj%20image%20and%20gallica%20any%20"Hugo")
 
 		*	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.title any "Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20adj%20image%20and%20dc.title%20any%20"Hugo")
 
 		*	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type adj image and dc.creator any "Hugo")
@@ -255,7 +256,7 @@ Voici les possibilités :
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= indexationdate adj "20071201" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= indexationdate adj "20071201" sortby dc.title/sort.ascending)
 
 		*   Liste des documents dont le titre contient le mot “balzac” ou “hugo” et la description contient “sorbonne” triée par title :
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending)
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=dc.title%20any%20"balzac%20hugo"%20and%20dc.description%20adj%20"sorbonne"%20sortby%20dc.title/sort.ascending)
 	
 
 
