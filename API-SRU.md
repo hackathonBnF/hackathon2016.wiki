@@ -230,13 +230,13 @@ Voici les possibilités :
 ##Exemples
 
 * des recherche combinant des indexes de recherche
-**	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
+    *	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20gallica%20any%20"Hugo")
 
-**	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
+    *	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20dc.title%20any%20"Hugo")
 
-**	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » 
+    *	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » 
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20dc.creator%20any%20"Hugo")
 
 * des recherches permettant la pagination 
