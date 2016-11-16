@@ -15,12 +15,13 @@ La BnF offre deux entrepôts OAI exposant deux ensembles de notices bien  diffé
 
  * On appellera cet entrepôt OAINUM. L’interrogation de cet entrepôt permet d’obtenir simplement les métadonnées d’un document numérique dont l’identifiant ark a par exemple été trouvé dans Gallica ; il est également possible entre autres possibilités d’obtenir une liste d’identifiants de documents appartenant à un ensemble prédéfini dans l’entrepôt (appelé « set » dans OAI).
 
-  Adresse de l’entrepôt OAINUM (requête à compléter): http://oai.bnf.fr/oai2//OAIHandler?verb=….
+ * Adresse de l’entrepôt OAINUM (requête à compléter): http://oai.bnf.fr/oai2//OAIHandler?verb=...
 
 
- * Le deuxième ensemble correspond aux notices du Catalogue BnF Catalogue général. La granularité de cet entrepôt est la notice bibliographique. On appellera cet entrepôt OAICAT . L’interrogation de cet entrepôt permet d’obtenir simplement les métadonnées « simplifiées » issues de la notice bibliographique. Il est possible entre autres d’obtenir une liste d’identifiants de documents appartenant à un ensemble prédéfini dans l’entrepôt (appelé « set » dans OAI), à partir de laquelle on peut obtenir les notices Dublin Core associées .
+* Le deuxième ensemble correspond aux notices du Catalogue, BnF Catalogue général.
+ * La granularité de cet entrepôt est la notice bibliographique. On appellera cet entrepôt OAICAT. L’interrogation de cet entrepôt permet d’obtenir simplement les métadonnées « simplifiées » issues de la notice bibliographique. Il est possible entre autres d’obtenir une liste d’identifiants de documents appartenant à un ensemble prédéfini dans l’entrepôt (appelé « set » dans OAI), à partir de laquelle on peut obtenir les notices Dublin Core associées .
 	
-  Adresse de l’entrepôt OAICAT (requête à compléter): catoai.bnf.fr/oai2/OAIHandler?verb= …
+ * Adresse de l’entrepôt OAICAT (requête à compléter): http://catoai.bnf.fr/oai2/OAIHandler?verb=...
 
 Les deux entrepôts proposés fournissent au minimum des notices au format OAI_DC, Dublin Core non qualifié (15 types d’attribut différents) (http://dublincore.org/documents/dces/)
 Les notices Dublin Core de l’OAICAT et celles de l’OAINUM, bien que toutes conformes au Dublin Core, contiennent des informations différentes : plus riches pour ce qui concernent OAICAT. Par ailleurs l’ensemble des sets proposés sont bien différents.
@@ -28,14 +29,14 @@ Les notices Dublin Core de l’OAICAT et celles de l’OAINUM, bien que toutes c
 
 Le contenu des entrepôts :
 * OAI-NUM
-oai.bnf.fr/oai2//OAIHandler?verb=ListIdentifiers&metadataPrefix=oai_dc
+http://oai.bnf.fr/oai2/OAIHandler?verb=ListIdentifiers&metadataPrefix=oai_dc
 
 * OAI-CAT
-catoai.bnf.fr/oai2/OAIHandler?verb=ListIdentifiers&metadataPrefix=oai_dc
+http://catoai.bnf.fr/oai2/OAIHandler?verb=ListIdentifiers&metadataPrefix=oai_dc
 
 ## Documentation
 Présentation générale : http://www.bnf.fr/fr/professionnels/protocoles_echange_donnees/a.proto_oai.html
-Présentation BnF de l’OAI :  http://www.bnf.fr/documents/oai_presentation.pdf 
+Présentation BnF de l’OAI : http://www.bnf.fr/documents/oai_presentation.pdf 
 Site comportant la présentation complète du protocole OAI :  http://www.openarchives.org/
 Site présentant le Dublin Core, en particulier les différents attributs :  http://dublincore.org/documents/dces/  
 Présentation BnF du Dublin Core : http://www.bnf.fr/documents/oai_dublincore.pdf  et http://www.bnf.fr/documents/oai_traitement_donnees.pdf
@@ -65,7 +66,6 @@ Le Dublin Core simple : 15 attributs, facultatifs et répétables, que l’on pe
  * Type 
  * Format
  * Identifier 
-
 		
 #### Le langage d’interrogation
 
