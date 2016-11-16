@@ -18,12 +18,12 @@ Il est à noter que les données présentes dans _**data.bnf.fr**_ peuvent en in
 * ensemble des auteurs : http://echanges.bnf.fr/PIVOT/databnf_person_authors_n3.tar.gz?user=databnf&password=databnf
 * ensemble des manifestations : http://echanges.bnf.fr/PIVOT/databnf_editions_n3.tar.gz?user=databnf&password=databnf
 
-La page [Web sémantique et modèle de données](http://data.bnf.fr/semanticweb) fournit la liste exhaustive des dumps disponibles ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies).
+La page [Web sémantique et modèle de données](http://data.bnf.fr/semanticweb) fournit la liste exhaustive des dumps disponibles ainsi que toutes toutes les informations sur les données exposées et les formats utilisés (ontologies). On pourra aussi consulter le [modèle de données sous-jacent](https://github.com/hackathonBnF/hackathon2016/wiki/Mod%C3%A8le-de-donn%C3%A9es-de-data.bnf.fr).
 
 
 ### Point d’accès
 
-http://data.bnf.fr
+Tout simplement : http://data.bnf.fr ;-)
 
 ### Exemples
 
