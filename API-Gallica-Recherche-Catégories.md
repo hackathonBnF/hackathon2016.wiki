@@ -67,7 +67,7 @@ Je reprends ma requête du service SRU : gallica all "toto"
 En appliquant le mapping critère Categories vers cql
 j'écrit dc.type adj "manuscrits"
 Je concatène les deux avec l'opérateur "and" et je fais une requête SRU
-[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto" and  dc.type adj "manuscrits"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22%20and%20dc.type%20adj%20%22manuscrits%22)
+[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica all "toto" and  dc.type adj "manuscrits"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=gallica%20all%20%22toto%22%20and%20dc.type%20any%20%22manuscrits%22)
 Je n'ai alors plus que les document de type manuscrits pour la requête initiale.
 
 
