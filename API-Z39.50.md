@@ -262,3 +262,33 @@ find @attr 1=4 "destin "
 show 1+1
 EOF
 </code></pre>
+
+### yaz4j + java
+On peut récupérer yaz4j ici:
+http://ftp.indexdata.dk/pub/yaz4j/
+
+<pre><code class="java">
+import org.yaz4j.exception.*;
+import org.yaz4j.*;
+...
+con = new Connection("z3950labs.bnf.fr:2211/TOUT-UTF8", 0);
+con.setUsername("Z3950");
+con.setPassword("Z3950_BNF");
+con.setSyntax(""Intermarc"); con.option("elementSetName","F");
+con.connect(); 
+getLogger().info("Connexion passee"); 
+...
+ResultSet s = con.search(new PrefixQuery("@attrset bib-1 @attr 1=7 \" 978-989-95416-2-7\"")); 
+s.option("elementSetName","F");
+
+long nbReponses = s.getHitCount();
+...
+Record rec;
+String txtData = txtHeader;
+for(int i=0; i< nbReponsesVoulues ; i++){
+   rec = s.getRecord(i);
+   txtData += "\n--------------------------\nEnregistrement: " + i + "\n" + rec.render();
+}
+
+
+</code></pre>
