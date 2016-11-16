@@ -8,7 +8,7 @@ http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=
 
 * version : la version de la norme SRU implémentée
 * operation : l'opération que nous désirons effectuer 
-* query : la requête pour laquelle j'aimerais que l'API me renvoie des résultats
+* query : la requête pour laquelle j'aimerais que l'API me renvoie des résultats. 
 La valeur du paramètre query est écrit en langage CQL (Contextual Query Language) dont la norme est décrite ici : [Norme CQL](https://www.loc.gov/standards/sru/cql/)
 
 En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionnels
