@@ -51,7 +51,7 @@ En plus de ces 3 paramètres obligatoires, il existe d'autre paramètres optionn
 
 * dc.date	: il s'agit d'un champ texte libre permettant la recherche dans l'index des dates d'édition (correspond à l’indexation de la balise dc:date, qui peut comporter différents types de formats d’années)
 
-* dc.type : il s'agit d'un champ texte libre permettant la recherche dans l'index des type de documents de la bibliothèque numérique. Les valeurs possibles sont monographies, cartes, images, périodiques, manuscrits, partitions, audio. Cela correspond au type de document proposé dans la recherche avancée. exemple : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any periodiques](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type%20any%20periodiques).
+* dc.type : il s'agit d'un champ texte libre permettant la recherche dans l'index des type de documents de la bibliothèque numérique. Les valeurs possibles sont monographie, carte, image, fascicule(pour les publication en série), manuscrit, partition, sonore (pour les documents avec du son). Cela correspond au type de document proposé dans la recherche avancée. exemple : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type any fascicule](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.type%20any%20fascicule).
 
 * ocrquality	: il s'agit d'un champ texte libre permettant la recherche dans l'index de qualité de la numérisation. La valeur est comprise entre 0 et 100. exemple  ocrquality any "099.99". Les guillements sont important et le fomat xxx.xx aussi
 				Ceci permet de récupérer une valeur de qualité de numérisation, 100.00 étant un ocr sans faute. Une fois traduit en nombre, cela nous permet cette règle métier, 
@@ -231,13 +231,13 @@ Voici les possibilités :
 
 * des recherche combinant des indexes de recherche
     *	Recherche des 10 premières images  dans l’ensemble des images de Gallica contenant le mot « Hugo »
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20gallica%20any%20"Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any image and gallica any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20image%20and%20gallica%20any%20"Hugo")
 
     *	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un titre contenant le mot « Hugo » 
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20dc.title%20any%20"Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20image%20and%20dc.title%20any%20"Hugo")
 
     *	Recherche des 10 premières images  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » 
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20images%20and%20dc.creator%20any%20"Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type any image and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=10&startRecord=1&query=dc.type%20any%20image%20and%20dc.creator%20any%20"Hugo")
 
 * des recherches permettant la pagination 
     *	Recherche des  images de 11 à 20 dans l’ensemble des images de Gallica contenant le mot « Hugo »
@@ -247,7 +247,7 @@ Voici les possibilités :
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type any image and dc.title any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20any%20image%20and%20dc.title%20any%20"Hugo")
 
     *	Recherche des images  11 à 20  dans l’ensemble des images de Gallica avec un auteur contenant le mot « Hugo » .
-			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type any images and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20any%20images%20and%20dc.creator%20any%20"Hugo")
+			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type any image and dc.creator any "Hugo"](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&maximumRecords=11&startRecord=1&query=dc.type%20any%20image%20and%20dc.creator%20any%20"Hugo")
 	
 * exemple de tri 
 
