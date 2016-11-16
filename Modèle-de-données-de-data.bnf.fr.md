@@ -1,6 +1,6 @@
 # Contexte d'utilisation
 
-http://data.bnf.fr/semanticweb
+http://data.bnf.fr/semanticweb : vocabulaires et ontologies utilisés, modes de récupération, modèle de données simple et mappings entre Intermarc et RDF
 
 # Documentation
 
