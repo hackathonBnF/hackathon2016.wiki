@@ -1,6 +1,11 @@
 # Contexte d'utilisation
 
-http://data.bnf.fr/semanticweb : vocabulaires et ontologies utilisés, modes de récupération, modèle de données simple et mappings entre Intermarc et RDF
+Le projet data.bnf.fr utilise des données produites dans des formats divers, notamment Intermarc pour les catalogues de livres, XML-EAD pour les inventaires d'archives, et Dublin Core pour la bibliothèque numérique.
+Ces données sont modélisées, regroupées, enrichies par des traitements automatiques et publiées selon le langage du web sémantique, RDF. Le résultat est disponible selon plusieurs syntaxes de RDF : RDF-XML, RDF-N3, et RDF-NT. 
+
+Les vocabulaires et ontologies utilisés, les modalités de récupération et un mapping entre Intermarc et RDF sont décrits ici : http://data.bnf.fr/semanticweb 
+
+Les données peuvent être interrogées en SPARQL : http://data.bnf.fr/sparql/
 
 # Documentation
 
