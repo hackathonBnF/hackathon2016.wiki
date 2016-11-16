@@ -10,8 +10,6 @@ Pour comprendre la structure et l'utilisation des ARK à la BnF : http://www.bnf
 
 [Spécification ARK] (https://tools.ietf.org/id/draft-kunze-ark-15.txt)
 
-## Exemples
-
 # ISSN
 
 ## Contexte d'utilisation
@@ -67,8 +65,6 @@ Le DOI qui permet d’identifier toute ressource numérique peut intégrer l’I
 
 [Manuel de l'ISSN](http://www.issn.org/wp-content/uploads/2015/01/ISSNManual_FRA2014_23-01-2015-21.pdf)
 
-## Exemples
-
 # ISNI
 
 ## Contexte d'utilisation
@@ -110,5 +106,3 @@ En plus de l’affichage public, les données peuvent être consultées en MARC 
 ## Documentation
 
 [Aide pour la recherche dans la base ISNI] (http://isni.oclc.nl:8080/isni/psi_help/?DB=1.2&LNG=EN&COOKIE=U51,KENDUSER,I28,B0028++++++,SY,NISNI,D1.2,E9e8ae8d3-20,A,H1,,3-28,,30-41,,43-59,,65-70,,74-75,R194.199.4.203,FY&MENUIKT=8006,1003,1016,3003,3004,3005,3006,7001,7002,3000,2004,4,3018,1018,21,63,6105,6106,6107,7,8,12,6102,7060,6277,54,6281,6282,55,31,6280,6200,6201,6210,6211,6212,6213,6214,6215,1007,2009,6141,1019,6129,6130,6122,6123,6124,8065,6127,6125)
-
-## Exemples
