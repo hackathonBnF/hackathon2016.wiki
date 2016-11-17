@@ -255,7 +255,7 @@ nextResultSetPosition = 5
 ### yaz + bash
 
 <pre><code class="php">
-yaz-client z3950labs.bnf.hr:2211/TOUT-ANA1 -u Z3950/Z3950_BNF  > ${fichierSortie} << EOF
+yaz-client z3950labs.bnf.fr:2211/TOUT-ANA1 -u Z3950/Z3950_BNF  > ${fichierSortie} << EOF
 elements F
 format Unimarc
 find @attr 1=4 "destin " 
