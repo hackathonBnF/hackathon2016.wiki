@@ -23,7 +23,8 @@ La BnF offre deux entrepôts OAI exposant deux ensembles de notices bien  diffé
 	
  * Adresse de l’entrepôt OAICAT (requête à compléter): http://catoai.bnf.fr/oai2/OAIHandler?verb=...
 
-Les deux entrepôts proposés fournissent au minimum des notices au format OAI_DC, Dublin Core non qualifié (15 types d’attribut différents) (http://dublincore.org/documents/dces/)
+Les deux entrepôts proposés fournissent au minimum des notices au format OAI_DC, Dublin Core non qualifié (15 types d’attribut différents) (http://dublincore.org/documents/dces/), et au format TEL_AP (The European Library Application Profile). La page http://www.bnf.fr/fr/professionnels/donnees_bnf_recuperables/a.notices_gallica.html#SHDC__Attribute_BlocArticle1BnF décrit succinctement ces formats.
+
 Les notices Dublin Core de l’OAICAT et celles de l’OAINUM, bien que toutes conformes au Dublin Core, contiennent des informations différentes : plus riches pour ce qui concernent OAICAT. Par ailleurs l’ensemble des sets proposés sont bien différents.
 
 
@@ -36,9 +37,13 @@ http://catoai.bnf.fr/oai2/OAIHandler?verb=ListIdentifiers&metadataPrefix=oai_dc
 
 ## Documentation
 Présentation générale : http://www.bnf.fr/fr/professionnels/protocoles_echange_donnees/a.proto_oai.html
+
 Présentation BnF de l’OAI : http://www.bnf.fr/documents/oai_presentation.pdf 
+
 Site comportant la présentation complète du protocole OAI :  http://www.openarchives.org/
+
 Site présentant le Dublin Core, en particulier les différents attributs :  http://dublincore.org/documents/dces/  
+
 Présentation BnF du Dublin Core : http://www.bnf.fr/documents/oai_dublincore.pdf  et http://www.bnf.fr/documents/oai_traitement_donnees.pdf
 
 ### Principales notions
