@@ -16,3 +16,15 @@ Pour en savoir plus : http://www.bnf.fr/fr/professionnels/formats_catalogage/a.f
 [Schéma MarcXML](http://www.loc.gov/standards/marcxml/)
 
 [MarcXchange](https://www.loc.gov/standards/iso25577/)
+
+# Unimarc
+
+## Contexte
+UNIMARC (acronyme pour UNIversal MARC) est le format développé par l’IFLA pour permettre l’échange de l’information bibliographique informatisée et servir d’interface entre les formats MARC nationaux.
+
+En France, c’est le format officiel d’échange de l’information bibliographique et le format de travail du Sudoc (Système universitaire de documentation) et de la plupart des bibliothèques publiques.
+
+Pour en savoir plus : http://www.bnf.fr/fr/professionnels/f_um/s.format_unimarc_notices_bibliographie.html
+
+## Documentation
+[Manuel UNIMARC](http://www.bnf.fr/fr/professionnels/anx_formats/a.unimarc_manuel_format_bibliographique.html)
