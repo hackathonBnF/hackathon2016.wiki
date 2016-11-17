@@ -5,6 +5,10 @@ Le format INTERMARC est le format de travail de la Bibliothèque nationale de Fr
 
 ## Documentation
 
+[Format Intermarc Autorités de diffusion](http://www.bnf.fr/fr/professionnels/format_intermarc/s.intermarc_a_diffusion.html)
+
+[Format Intermarc Bibliographique de diffusion](http://www.bnf.fr/fr/professionnels/format_intermarc/s.intermarc_b_diffusion.html?first_Art=non)
+
 # Marc en XML
 
 ## Contexte
