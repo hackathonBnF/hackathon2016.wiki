@@ -1,6 +1,9 @@
 # Intermarc
 
-# Documentation
+## Contexte
+Le format INTERMARC est le format de travail de la Bibliothèque nationale de France. C'est dans ce format que sont stockées, gérées et créées les données bibliographiques et d’autorité disponibles dans son catalogue.
+
+## Documentation
 
 # Marc en XML
 
