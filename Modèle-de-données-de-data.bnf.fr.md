@@ -7,7 +7,7 @@ Les vocabulaires et ontologies utilisés, les modalités de récupération et un
 
 Les données peuvent être interrogées en SPARQL : http://data.bnf.fr/sparql/
 
-[Pour utiliser les APIS de data.bnf.fr](https://github.com/hackathonBnF/hackathon2016/wiki/API-Data)
+[Pour utiliser les API de data.bnf.fr](https://github.com/hackathonBnF/hackathon2016/wiki/API-Data)
 
 # Documentation
 
