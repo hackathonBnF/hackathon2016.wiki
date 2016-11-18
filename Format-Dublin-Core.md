@@ -28,9 +28,9 @@ Le Dublin Core simple propose 15 attributs, facultatifs et répétables :
  * Identifiant dc:identifier (voir ici l'utilisation des [identifiants](https://github.com/hackathonBnF/hackathon2016/wiki/Identifiants-%3A-ark%2C-ISSN%2C-ISNI) à la BnF)
 
 # Documentation
-Site présentant le Dublin Core, en particulier les différents attributs :  http://dublincore.org/documents/dces/  
+[Site officiel du Dublin Core] (http://dublincore.org/documents/dces/), présentation des [15 éléments] (http://dublincore.org/documents/dces/)
 
-Présentation BnF du Dublin Core : http://www.bnf.fr/documents/oai_dublincore.pdf  et http://www.bnf.fr/documents/oai_traitement_donnees.pdf
+[Guide d'utilisation du Dublin Core à la BnF] (http://www.bnf.fr/documents/guide_dublin_core_bnf_2008.pdf), décrivant notamment les choix d'implémentation spécifiques à l'établissement 
 
-# Exemples
+# Exemple
 
