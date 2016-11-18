@@ -122,11 +122,13 @@ http://oai.bnf.fr/oai2//OAIHandler?verb=GetRecord&identifier=oai:bnf.fr:gallica/
 
 http://catoai.bnf.fr/oai2//OAIHandler?verb=GetRecord&identifier=oai:bnf.fr:catalogue/ark:/12148/cb40500064k&metadataPrefix=oai_dc
 
+Liste des enregistrements créés ou modifiés depuis le 15/10/2016
 http://catoai.bnf.fr/oai2//OAIHandler?verb=ListRecords&from=2016-10-15&metadataPrefix=oai_dc
 
+Liste des enregistrements créés ou modifiés depuis le 15/01/2016 appartenant au set thématique "gallica:theme:9:94"
 http://oai.bnf.fr/oai2//OAIHandler?verb=ListRecords&from=2016-01-15&set=gallica:theme:9:94&metadataPrefix=oai_dc
 
- * Page de test OAI avec exemples complémentaires
+ * Page de test OAINUM avec exemples complémentaires
 
 http://oai.bnf.fr/oai2/test.html
 
