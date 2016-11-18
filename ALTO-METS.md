@@ -31,8 +31,10 @@ _Pour chercher des images dans l’OCR :_
 
 _Pour extraire une image décrite dans l’OCR :_
 * Les éléments XML illustrations décrivent les dimensions de l’image grâce aux attributs  : `VPOS`, `HPOS`, `WIDTH`, `HEIGHT `.
-* Exemple : document ark:/12148/bpt6k62530371, page 12, illustration n° 1 :
 
+* Exemple : 
+
+document ark:/12148/bpt6k62530371, page 12, illustration n° 1 :
 `<Illustration ID="PAG_00000012_IL000001" HPOS="349" VPOS="272" HEIGHT="1346" WIDTH="923">`
 
 L’URL IIIF s’en déduit immédiatement :
