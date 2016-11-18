@@ -1,3 +1,5 @@
+
+***
 # ALTO
 ## Contexte d'utilisation
 Le texte des documents imprimés numérisés pour Gallica est extrait grâce à une étape d’océrisation. 
@@ -79,11 +81,7 @@ Exemple :
 * Dans le fichier ALTO de la page 1 (000001.xml) :
 
 `<TextBlock ID="P1_TB00014" HPOS="1328" VPOS="2571" WIDTH="1460" HEIGHT="94" STYLEREFS="TXT_16 PAR_LEFT">`
-
-   `<TextLine ID="P1_TL00124" HPOS="1328" VPOS="2572" WIDTH="1385" HEIGHT="24">`
-
-      `<String ID="P1_ST00875" HPOS="1328" VPOS="2574" WIDTH="85" HEIGHT="21" CONTENT="DANS" WC="0.94" CC="7775"/>`
-
-      `<SP ID="P1_SP00752" HPOS="1413" VPOS="2595" WIDTH="20"/>`
-
-      `<String ID="P1_ST00876" HPOS="1433" VPOS="2574" WIDTH="40" HEIGHT="21" CONTENT="LA" WC="0.33" CC="76"/>`
+    `<TextLine ID="P1_TL00124" HPOS="1328" VPOS="2572" WIDTH="1385" HEIGHT="24">`
+         `<String ID="P1_ST00875" HPOS="1328" VPOS="2574" WIDTH="85" HEIGHT="21" CONTENT="DANS" WC="0.94" CC="7775"/>`
+         `<SP ID="P1_SP00752" HPOS="1413" VPOS="2595" WIDTH="20"/>`
+         `<String ID="P1_ST00876" HPOS="1433" VPOS="2574" WIDTH="40" HEIGHT="21" CONTENT="LA" WC="0.33" CC="76"/>`
