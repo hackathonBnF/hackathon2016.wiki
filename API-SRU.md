@@ -63,7 +63,14 @@ Format du flux xml
     * srw\:query : la requête en CQL
     * srw\:numberOfRecords est le nombre total de résultat pour cette requête
 
-* les résultats
+* les résultats de la requête
+    * srw\:records est l'enveloppe srw des résultats du flux xml
+    * srw\:record est l'enveloppe d'un résultat
+    * srw\:recordSchema décrit le format utilisé pour les données du résultat
+    * srw\:recordPacking décrit le type du format du résultat
+    * srw\:recordData contient le résultat dans le format et le type décrit dans recordSchema et recordPacking 
+
+Ensuite on trouve le résultat au format [[dublin core | Format-Dublin-Core-(Gallica)]]
 
 
 En ce qui concerne le paramètre query en CQL, voici les spécificités de notre implémentation.
