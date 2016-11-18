@@ -1,6 +1,6 @@
 # API COUVERTURE SERVICE
 ## Contexte
-L'API couverture service permet d'afficher la première et la quatrième page de couverture des documents édités ou diffusés en France, et reçus par la BnF au titre du Dépôt Légal.
+L'API couverture service permet d'afficher la première et la quatrième page de couverture des documents édités ou diffusés en France, et reçus par la BnF au titre du Dépôt Légal (depuis 2010)
 
 ## Documentation
 L'API couverture service est une API "URL" en mode GET qui donne l'image (de la première ou de la quatrième de couverture) du document au format jpeg ou png.
