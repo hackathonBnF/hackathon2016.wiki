@@ -23,7 +23,7 @@ Les métadonnées descriptives de l'ensemble de ces documents sont disponibles a
 * [[API SRU|API-SRU]]
 
 **Documentation des formats de données**
-* [[Dublin Core|Format-Dublin-Core-(Gallica)]] (Gallica)
+* [[Dublin Core|Format-Dublin-Core-(Gallica)]]
 * [[ALTO METS]] (OCR)
 
 ## data.bnf.fr
