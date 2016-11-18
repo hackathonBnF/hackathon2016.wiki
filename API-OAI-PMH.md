@@ -98,6 +98,8 @@ Toutes les notice d’OAICAT  appartiennent au moins à un set « type de docume
 
 ## Exemples de requêtes
 
+#### Remarque : les suppressions de notices dans un set ou dans l'entrepôt 
+
 http://oai.bnf.fr/oai2//OAIHandler?verb=Identify
 
 http://catoai.bnf.fr/oai2//OAIHandler?verb=Identify
