@@ -121,6 +121,17 @@ est contenu dans une boîte dont le coin haut/gauche se situe a 514 pixel du bor
 
 On renvoie systématiquement une version réduite de l’image (png ou jpeg) par rapport au master original (généralement tif), les valeurs de positions affichées doivent donc être calculées par rapport à des coordonnées correspondant aux dimensions du fichier original.
 
+##TIPS
+Pour obtenir le texte brut d'un document on peut utiliser le qualifier texteBrut
+Soit le document suivant sur gallica : 
+[http://gallica.bnf.fr/ark:/12148/bpt6k5619759j](http://gallica.bnf.fr/ark:/12148/bpt6k5619759j)
+J'ajoute à la fin de l'url ".textBrut"
+[http://gallica.bnf.fr/ark:/12148/bpt6k5619759j.texteBrut](http://gallica.bnf.fr/ark:/12148/bpt6k5619759j.texteBrut)
+J'obtient alors tout le texte du document
+
+Si je veux une partie du tocument, j'utilise le qualifer f\Xn\y, en plus du qualifier texteBrut, où X est le numéro de la page à partie de laquelle je veux le texte, et n le nombre de page suivante exemple:
+[http://gallica.bnf.fr/ark:/12148/bpt6k5619759j/f5n2.texteBrut](http://gallica.bnf.fr/ark:/12148/bpt6k5619759j/f5n2.texteBrut)
+
 
 
 ## Difficulté
