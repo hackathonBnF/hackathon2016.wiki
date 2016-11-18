@@ -54,7 +54,7 @@ _Chercher des images dans les manifestes METS des fascicules de presse :_
 à l’aide d’éléments XML `<div>` de `TYPE="ILLUSTRATION"`. Elles sont également décrites dans l’OCR (voir plus haut).
 
 Exemple :
-`<mets:structMap LABEL="Logical Structure" TYPE="LOGICAL">`
+<pre>`<mets:structMap LABEL="Logical Structure" TYPE="LOGICAL">`
 ...
 
 `<mets:div ID="DIVL30" TYPE="ILLUSTRATION" ORDER="1" DMDID="MODSMD_PICT1" LABEL="DANS LA COUR DES INVALIDES, PENDANT LE DISCOURS DE L'AMIKAL DAKIAN (Transmis par bellno, n* 74.779.) (LIRE NOS INFORMATIONS EN DEUXIEME PAGE)">`
@@ -82,4 +82,4 @@ Exemple :
          `<TextLine ID="P1_TL00124" HPOS="1328" VPOS="2572" WIDTH="1385" HEIGHT="24">`
              `<String ID="P1_ST00875" HPOS="1328" VPOS="2574" WIDTH="85" HEIGHT="21" CONTENT="DANS" WC="0.94" CC="7775"/>`
              `<SP ID="P1_SP00752" HPOS="1413" VPOS="2595" WIDTH="20"/>`
-             `<String ID="P1_ST00876" HPOS="1433" VPOS="2574" WIDTH="40" HEIGHT="21" CONTENT="LA" WC="0.33" CC="76"/>` </pre>
+             `<String ID="P1_ST00876" HPOS="1433" VPOS="2574" WIDTH="40" HEIGHT="21" CONTENT="LA" WC="0.33" CC="76"/>`
