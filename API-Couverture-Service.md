@@ -12,7 +12,7 @@ L'API couverture service est une API "URL" en mode GET qui donne l'image (de la 
 | Paramètre  | Obligatoire | Format |Valeur | Libellé  |
 | ---------  | ------------| ------ | ------| -------- |
 | appName    | Oui | String | NE | L'application appelante. La valeur à utiliser est "NE" |
-| idArk      | Oui | String | - | L' identifiant ARK du document (requis si idImage non utilisé) |
+| idArk      | Oui | String | - | L' identifiant ARK de la notice du document (requis si idImage non utilisé) |
 | couverture | Oui | Numérique | 1 ou 4 |1 pour la première de couverture , 4 pour la quatrième de couverture |
 | largeur    | Non |  Numérique | - | La largeur de l'image |
 | hauteur    | Non |  Numérique | - | La hauteur de l'image |
