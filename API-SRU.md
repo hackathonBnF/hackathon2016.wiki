@@ -70,7 +70,7 @@ Format du flux xml
     * srw\:recordPacking décrit le type du format du résultat
     * srw\:recordData contient le résultat dans le format et le type décrit dans recordSchema et recordPacking 
 
-Ensuite on trouve le résultat au format [[dublin core | Format-Dublin-Core-(Gallica)]]
+Ensuite on trouve le résultat au format [[dublin core | Format-Dublin-Core]]
 
 
 En ce qui concerne le paramètre query en CQL, voici les spécificités de notre implémentation.
