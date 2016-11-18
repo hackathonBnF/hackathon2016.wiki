@@ -14,7 +14,7 @@ Les images de Gallica sont utilisables pour un usage non commercial (voir les [c
 ## La bibliothèque numérique Gallica
 [Gallica] (http://gallica.bnf.fr/), bibliothèque numérique de la BnF, donne accès à près de 3 millions de documents de toutes natures (livres, presse, manuscrits, images, objets, partitions, documents sonores, etc.). Tous sont accessibles en mode image et certains le sont également en mode texte, avec une qualité d'OCR variable. 
 Un ensemble d'API exploitant le protocole IIIF permet de récupérer les images en haute définition.
-Les métadonnées descriptives de l'ensemble de ces documents sont également disponibles au format Dublin Core via les protocoles OAI-PMH et SRU.
+Les métadonnées descriptives de l'ensemble de ces documents sont disponibles au format Dublin Core via les protocoles OAI-PMH et SRU.
 
 **Documentation des API**
 * [[IIIF|API-IIIF]]
