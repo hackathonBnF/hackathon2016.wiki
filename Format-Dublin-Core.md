@@ -32,5 +32,3 @@ Le Dublin Core simple propose 15 attributs, facultatifs et répétables :
 
 [Guide d'utilisation du Dublin Core à la BnF] (http://www.bnf.fr/documents/guide_dublin_core_bnf_2008.pdf), décrivant notamment les choix d'implémentation spécifiques à l'établissement 
 
-# Exemple
-
