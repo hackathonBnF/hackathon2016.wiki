@@ -25,7 +25,7 @@ La BnF offre deux entrepôts OAI exposant deux ensembles de notices bien  diffé
 
 Les deux entrepôts proposés fournissent au minimum des notices au format OAI_DC, Dublin Core non qualifié (15 types d’attribut différents) (http://dublincore.org/documents/dces/), et au format TEL_AP (The European Library Application Profile). La page http://www.bnf.fr/fr/professionnels/donnees_bnf_recuperables/a.notices_gallica.html#SHDC__Attribute_BlocArticle1BnF décrit succinctement ces formats.
 
-Les notices Dublin Core de l’OAICAT et celles de l’OAINUM, bien que toutes conformes au Dublin Core, contiennent des informations différentes : plus riches pour ce qui concernent OAICAT. Par ailleurs l’ensemble des sets proposés sont bien différents.
+Les notices [[Dublin Core|Format-Dublin-Core]] de l’OAICAT et celles de l’OAINUM, bien que toutes conformes au Dublin Core, contiennent des informations différentes : plus riches pour ce qui concernent OAICAT. Par ailleurs l’ensemble des sets proposés sont bien différents.
 
 
 Le contenu des entrepôts :
