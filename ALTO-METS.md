@@ -78,10 +78,11 @@ Exemple :
 
 _Extraire les contenus OCR décrits dans la structure logique d’un manifeste METS de fascicule de presse :_
 * Les contenus OCR sont pointés à l’aide de `<mets:fptr>` et  `<mets:area>`. L’attribut `FILEID` porte le numéro de la page ALTO concernée et l’attribut `FILEID` porte l’identifiant de l’élément XML  ALTO concerné.
-Exemple :
+
+* Exemple :
 `<mets:area BETYPE="IDREF" FILEID="ALTO00001" BEGIN="P1_TB00014"/>`
 
-* Dans le fichier ALTO de la page 1 (000001.xml) :
+Dans le fichier ALTO de la page 1 (000001.xml) :
 
 ```xml
 <TextBlock ID="P1_TB00014" HPOS="1328" VPOS="2571" WIDTH="1460" HEIGHT="94" STYLEREFS="TXT_16 PAR_LEFT">
