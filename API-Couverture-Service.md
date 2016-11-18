@@ -31,7 +31,7 @@ http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couv
 Récupération de la première page de couverture en mode vignette avec idArk:<BR>
 http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb450989938&couverture=1&largeur=100&hauteur=250
 
-Si l'image de couverture n'existe pas, un livre blanc est affiché
+Si l'image de couverture n'existe pas, un livre blanc est affiché:<BR>
 http://catalogue.bnf.fr/couverture?&appName=NE&idArk=ark:/12148/cb41456601s&couverture=1
 
 
