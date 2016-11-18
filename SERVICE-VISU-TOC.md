@@ -35,7 +35,7 @@ exemple :http://gallica.bnf.fr/ark:/12148/bpt6k83037p/f143
 143 étant le numéro d'ordre et 111 la pagination dans le document original.
 
 
-* Soit le document a été numérisé plus récemment, et dans ce cas un flux xml au format TEI
+* Soit le document a été numérisé plus récemment, et dans ce cas un flux xml au format [TEI](http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.num_conversion_mode_texte.html#SHDC__Attribute_BlocArticle11BnF)
 exemple : http://gallica.bnf.fr/services/Toc?ark=ark:/12148/bpt6k97540464
 
 ```xml
