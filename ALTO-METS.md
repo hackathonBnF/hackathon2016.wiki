@@ -16,6 +16,7 @@ _Pour extraire le texte contenu dans un fichier OCR :_
 * Les césures sont décrites par les attributs `SUBS_TYPE` et `SUBS_CONTENT` :
 
 `<String CONTENT="va" HEIGHT="26" WIDTH="51" VPOS="2701" HPOS="1240" SUBS_TYPE="HypPart1" SUBS_CONTENT="variées" ID="PAG_0_ST000150"/>`
+
 `<HYP CONTENT="­"/>`
 
 `<String CONTENT="riées" HEIGHT="37" WIDTH="100" VPOS="2746" HPOS="324" SUBS_TYPE="HypPart2" SUBS_CONTENT="variées" ID="PAG_0_ST000151"/>`
@@ -46,9 +47,9 @@ Le format METS est géré par la Library of Congress : https://www.loc.gov/stand
 Charte technique utilisée par la BNF : « Référentiel d’enrichissement des métadonnées METS version 3 »,  http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.numerisation_referentiels_bnf.html#SHDC__Attribute_BlocArticle1BnF
 
 _Chercher des images dans les manifestes METS des fascicules de presse :_
-* Les illustrations sont décrites dans la structure logique du fascicule (élément XML structMap):
-_<mets:structMap LABEL="Logical Structure" TYPE="LOGICAL">_
-à l’aide d’éléments XML _<div>_ de `TYPE="ILLUSTRATION"`. Elles sont également décrites dans l’OCR (voir plus haut).
+* Les illustrations sont décrites dans la structure logique du fascicule (élément XML `structMap`):
+`<mets:structMap LABEL="Logical Structure" TYPE="LOGICAL">`
+à l’aide d’éléments XML `<div>` de `TYPE="ILLUSTRATION"`. Elles sont également décrites dans l’OCR (voir plus haut).
 
 Exemple :
 `<mets:structMap LABEL="Logical Structure" TYPE="LOGICAL">`
@@ -67,16 +68,20 @@ Exemple :
 		`</mets:div>`
 `</mets:div>`
 ...
-* Les légendes sont décrites dans la structMap logique à l’aide de <div> de TYPE="CAPTION". Le texte est porté par l’attribut LABEL au niveau de la <div> de niveau illustration.
+* Les légendes sont décrites dans la structMap logique à l’aide de `<div>` de `TYPE="CAPTION"`. Le texte est porté par l’attribut `LABEL `au niveau de la `<div>` de niveau illustration.
 Extraire les contenus OCR décrits dans la structure logique d’un manifeste METS de fascicule de presse 
-* Les contenus OCR sont pointés à l’aide de <mets:fptr> et  <mets:area> . L’attribut FILEID porte le numéro de la page ALTO concernée et l’attribut FILEID porte l’identifiant de l’élément XML  ALTO concerné.
+* Les contenus OCR sont pointés à l’aide de `<mets:fptr>` et  `<mets:area>`. L’attribut `FILEID` porte le numéro de la page ALTO concernée et l’attribut `FILEID` porte l’identifiant de l’élément XML  ALTO concerné.
 Exemple :
-<mets:area BETYPE="IDREF" FILEID="ALTO00001" BEGIN="P1_TB00014"/>
+`<mets:area BETYPE="IDREF" FILEID="ALTO00001" BEGIN="P1_TB00014"/>`
 
 * Dans le fichier ALTO de la page 1 (000001.xml) :
 
 `<TextBlock ID="P1_TB00014" HPOS="1328" VPOS="2571" WIDTH="1460" HEIGHT="94" STYLEREFS="TXT_16 PAR_LEFT">`
-`<TextLine ID="P1_TL00124" HPOS="1328" VPOS="2572" WIDTH="1385" HEIGHT="24">`
-`<String ID="P1_ST00875" HPOS="1328" VPOS="2574" WIDTH="85" HEIGHT="21" CONTENT="DANS" WC="0.94" CC="7775"/>`
-`<SP ID="P1_SP00752" HPOS="1413" VPOS="2595" WIDTH="20"/>`
-`<String ID="P1_ST00876" HPOS="1433" VPOS="2574" WIDTH="40" HEIGHT="21" CONTENT="LA" WC="0.33" CC="76"/>`
+
+   `<TextLine ID="P1_TL00124" HPOS="1328" VPOS="2572" WIDTH="1385" HEIGHT="24">`
+
+      `<String ID="P1_ST00875" HPOS="1328" VPOS="2574" WIDTH="85" HEIGHT="21" CONTENT="DANS" WC="0.94" CC="7775"/>`
+
+      `<SP ID="P1_SP00752" HPOS="1413" VPOS="2595" WIDTH="20"/>`
+
+      `<String ID="P1_ST00876" HPOS="1433" VPOS="2574" WIDTH="40" HEIGHT="21" CONTENT="LA" WC="0.33" CC="76"/>`
