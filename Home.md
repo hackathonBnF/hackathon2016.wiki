@@ -9,7 +9,7 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 **Conditions d'utilisation**
 
 L'ensemble des métadonnées descriptives est disponible sous [Licence Ouverte] (https://www.etalab.gouv.fr/licence-ouverte-open-licence).
-Les images de Gallica sont utilisables pour un usage non commercial (voir les [conditions complètes d'utilisation] (http://gallica.bnf.fr/html/und/conditions-dutilisation-des-contenus-de-gallica) de Gallica) .
+Les images de Gallica sont utilisables pour un usage non commercial (voir les [conditions complètes d'utilisation] (http://gallica.bnf.fr/html/und/conditions-dutilisation-des-contenus-de-gallica) de Gallica).
 
 ## La bibliothèque numérique Gallica
 [Gallica] (http://gallica.bnf.fr/), bibliothèque numérique de la BnF, donne accès à près de 3 millions de documents de toutes natures (livres, presse, manuscrits, estampes, objets, partitions, etc.). Tous sont accessibles en mode image et certains le sont également en mode texte, avec une qualité d'OCR variable. La grande majorité des ouvrages sont libres de droit mais certains sont encore sous droits (bien vérifier ce qui est mentionné dans les métadonnées). Pour les documents libres de droits, la récupération des images se fait de manière libre et gratuite pour un usage non commercial (pour les usages commerciaux une licence s'applique). Divers modes de récupération des images sont accessibles (téléchargement de toute ou partie des ouvrages) et un ensemble d'API exploitant le protocole IIIF (documentation sur http://iiif.io/7) permet de récupérer les images en haut définition avec un certain nombre de paramètres.
