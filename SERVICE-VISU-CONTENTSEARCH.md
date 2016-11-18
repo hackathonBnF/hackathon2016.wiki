@@ -100,7 +100,6 @@ Je récupère la partie numérique du contenu et j'interroge comme suis : `http:
 ```
 
 
-* `<alto_id>` : identifiant ALTO (~ fichier XML contenant l'OCR et les positions des mots). 
 
 * `<altoid>` contient des informations détaillées de chaque mot trouvé sur l'image. L'attribut `countResults` renseigne sur le nombre de mots trouvés :
 
@@ -111,9 +110,14 @@ Je récupère la partie numérique du contenu et j'interroge comme suis : `http:
  * `<vpos>` :   détermine la position Y du rectangle sur la page en pixels.
 Ces informations ont été générées par le logiciel de reconnaissance de caractères, et se basent sur la taille physique du fichier master numérisé:
 
-* `<p_height>` : hauteur en pixels du fichier master
+* `<p_id>` : numéro de page du document numérique contenant un extrait 
 
 * `<p_width>` :   largeur en pixels du fichier master.
+
+* `<p_height>` : hauteur en pixels du fichier master
+
+Ainsi on sait que le mot hugo sur la page 173 (dont l'image mesure 1153 pixel de large et 2138 de haut) 
+est contenu dans une boîte dont le coin haut/gauche se situe a 514 pixel du bord gauche  et 915 pixel du haut. Cette boîte mesure 47 pixels de haut et 101 pixels de large. Je rappelle ces dimension sont donnée par rapport à la taille donnée dans p_width et p_height.
 
 On renvoie systématiquement une version réduite de l’image (png ou jpeg) par rapport au master original (généralement tif), les valeurs de positions affichées doivent donc être calculées par rapport à des coordonnées correspondant aux dimensions du fichier original.
 
