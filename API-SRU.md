@@ -55,10 +55,15 @@ Format du flux xml
                     <dc:date>1867</dc:date> etc...
 ```
 
-srw\:searchRetrieveResponse
+*srw\:searchRetrieveResponse  est la racine du document xml conenant les espace de nom spécifique au srw (Search/Retrieve Web service) qui est le format xml de réponse à une requête sru
 
+* description de l'entête de la réponse qui rappelle des éléments généraux de la réponse à la requête
+    * srw\:version est la version du protocole SRU de la requête initiale
+    * srw\:echoedSearchRetrieveRequest est le rappel de la requête qui a donné cette réponse
+    * srw\:query : la requête en CQL
+    * srw\:numberOfRecords est le nombre total de résultat pour cette requête
 
-
+* les résultats
 
 
 En ce qui concerne le paramètre query en CQL, voici les spécificités de notre implémentation.
