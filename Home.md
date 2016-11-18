@@ -7,6 +7,7 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 # Jeux de données, API et formats
 
 **Conditions d'utilisation**
+
 L'ensemble des métadonnées descriptives est disponible sous [Licence Ouverte] (https://www.etalab.gouv.fr/licence-ouverte-open-licence).
 Les images de Gallica sont utilisables pour un usage non commercial (voir les [conditions complètes d'utilisation] (http://gallica.bnf.fr/html/und/conditions-dutilisation-des-contenus-de-gallica) de Gallica) .
 
