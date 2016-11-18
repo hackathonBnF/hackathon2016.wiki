@@ -15,6 +15,7 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 
 **Documentation des formats de données**
 * [[Dublin Core|Format-Dublin-Core-(Gallica)]] (Gallica)
+* [[ALTO METS]] (OCR)
 * [[Formats bibliographiques|Formats-bibliographiques-(Intermarc,-Unimarc)]] : Intermarc, Unimarc
 * [[Modèle de données de data.bnf.fr|Modèle-de-données-de-data.bnf.fr]]
 * [[Identifiants|Identifiants-:-ark,-ISSN,-ISNI]] : ark, ISSN, ISNI
