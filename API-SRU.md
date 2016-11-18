@@ -55,7 +55,7 @@ Format du flux xml
                     <dc:date>1867</dc:date> etc...
 ```
 
-*srw\:searchRetrieveResponse  est la racine du document xml conenant les espace de nom spécifique au srw (Search/Retrieve Web service) qui est le format xml de réponse à une requête sru
+* srw\:searchRetrieveResponse  est la racine du document xml conenant les espace de nom spécifique au srw (Search/Retrieve Web service) qui est le format xml de réponse à une requête sru
 
 * description de l'entête de la réponse qui rappelle des éléments généraux de la réponse à la requête
     * srw\:version est la version du protocole SRU de la requête initiale
