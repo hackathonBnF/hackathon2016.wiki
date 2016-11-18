@@ -121,11 +121,7 @@ est contenu dans une boîte dont le coin haut/gauche se situe a 514 pixel du bor
 
 On renvoie systématiquement une version réduite de l’image (png ou jpeg) par rapport au master original (généralement tif), les valeurs de positions affichées doivent donc être calculées par rapport à des coordonnées correspondant aux dimensions du fichier original.
 
-* `<indexation_date>` : date d'indexation du fichier ALTO.
 
-* `<events>` : information redondante avec l'attribut `countResults` de la balise `<altoid>`.
-
-* 
 
 ## Difficulté
 
