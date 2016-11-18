@@ -73,7 +73,8 @@ Exemple :
 ...
 ```
 * Les légendes sont décrites dans la structMap logique à l’aide de `<div>` de `TYPE="CAPTION"`. Le texte est porté par l’attribut `LABEL `au niveau de la `<div>` de niveau illustration.
-Extraire les contenus OCR décrits dans la structure logique d’un manifeste METS de fascicule de presse 
+
+_Extraire les contenus OCR décrits dans la structure logique d’un manifeste METS de fascicule de presse :_
 * Les contenus OCR sont pointés à l’aide de `<mets:fptr>` et  `<mets:area>`. L’attribut `FILEID` porte le numéro de la page ALTO concernée et l’attribut `FILEID` porte l’identifiant de l’élément XML  ALTO concerné.
 Exemple :
 `<mets:area BETYPE="IDREF" FILEID="ALTO00001" BEGIN="P1_TB00014"/>`
