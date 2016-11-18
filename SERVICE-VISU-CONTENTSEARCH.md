@@ -11,9 +11,10 @@ Ce service renvoie une liste d’occurrences d’un mot donné au sein d’un do
 Paramètres:
 * `ark` : (paramètre obligatoire) identifiant ARK du document numérique, de la forme bpt6kxxxxx ou btv1bxxxxx.
 * `query` : (paramètre obligatoire) termes de la recherche à trouver dans ce document
-* `page` : (paramètre optionnel) numéro d'ordre de page sur laquelle effectuer la recherche. Il s'agit du numéro de la balise `<ordre>` du verbe [[Pagination|SERVICE-VISU-PAGINATION]].
+* `page` : (paramètre optionnel) numéro d'ordre de page sur laquelle effectuer la recherche. Il s'agit du numéro de la balise `<ordre>` du verbe [[Pagination|SERVICE-VISU-PAGINATION]]. à n'utiliser que pour récupérer la position sur l'image où se situe le mot
 * `startResult` : (paramètre optionnel) il est utiliser pour paginer l'intégralité des résultat sachant que nous bloquons à 10 le nombre d'éléments retourné par le service.
 
+Pour obtenir les pages avec un extrait on 'utilise pas le paramètre page 
 
 * Exemple :
 
@@ -70,6 +71,35 @@ Chaque occurrence trouvée est placée dans une balise `<item>`, elles mêmes co
 
 L'attribut `score` est le score donné par le moteur de recherche, et n'est pas exploité dans l'interface.
 
+* `<p_id>` : numéro de page du document numérique contenant un extrait 
+
+* `<content>` : flux HTML contenant un extrait pour cette page avec un taggage de la partie qui correspond à la recherche (contenu de la balise `<span class="highlight">`). Le visualiseur image/mosaïque pour les documents de type image, cartes, manuscrits exploite cette donnée pour afficher la légende surlignée.
+
+* les autres balises sont vides mais présentes pour des raisons de compatibilité historique
+
+Si je veux savoir où se situe le mot dans l'image je vais utiliser le paramètre page
+Ci-dessus j'avais par exemple `<p_id>PAG_173</p_id>`
+
+Je récupère la partie numérique du contenu et j'interroge comme suis : `http://gallica.bnf.fr/services/ContentSearch?ark=bpt6k5460422k&query=hugo&page=173`
+```xml
+<?xml version="1.0" encoding="UTF-8"?><results ResultsGenerationSearchTime="0:00:00.044" countResults="1" searchTime="44">
+<query>hugo</query>
+<items>
+<item>
+<altoid countResults="1">
+<altoidstring height="47" hpos="514" vpos="915" width="101">PAG_00000173_ST000061</altoidstring>
+</altoid>
+<p_id>PAG_173</p_id>
+<p_width>1153</p_width>
+<p_height>2138</p_height>
+<content/>
+<events/>
+</item>
+</items>
+</results>
+```
+
+
 * `<alto_id>` : identifiant ALTO (~ fichier XML contenant l'OCR et les positions des mots). 
 
 * `<altoid>` contient des informations détaillées de chaque mot trouvé sur l'image. L'attribut `countResults` renseigne sur le nombre de mots trouvés :
@@ -91,7 +121,7 @@ On renvoie systématiquement une version réduite de l’image (png ou jpeg) par
 
 * `<events>` : information redondante avec l'attribut `countResults` de la balise `<altoid>`.
 
-* `<content>` : flux HTML contenant un extrait pour cette page avec un taggage de la partie qui correspond à la recherche (contenu de la balise `<span class="highlight">`). Le visualiseur image/mosaïque pour les documents de type image, cartes, manuscrits exploite cette donnée pour afficher la légende surlignée.
+* 
 
 ## Difficulté
 
