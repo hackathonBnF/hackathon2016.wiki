@@ -6,26 +6,48 @@ La diffusion et la réutilisation des données publiques sont au cœur des enjeu
 
 # Jeux de données, API et formats
 
+**Conditions d'utilisation**
+L'ensemble des métadonnées descriptives est disponible sous [Licence Ouverte] (https://www.etalab.gouv.fr/licence-ouverte-open-licence).
+Les images de Gallica sont utilisables pour un usage non commercial (voir les [conditions complètes d'utilisation] (http://gallica.bnf.fr/html/und/conditions-dutilisation-des-contenus-de-gallica) de Gallica) .
+
 ## La bibliothèque numérique Gallica
-[Gallica] (http://gallica.bnf.fr/) héberge près de 3 millions de documents de toutes natures (livres, presse, manuscrits, estampes, objets, partitions...). Tous sont accessibles en mode image et certains le sont également en mode texte, avec une qualité d'OCR variable. La grande majorité des ouvrages sont libres de droit mais certains sont encore sous droits (bien vérifier ce qui est mentionné dans les métadonnées). Pour les documents libres de droits, la récupération des images se fait de manière libre et gratuite pour un usage non commercial (pour les usages commerciaux une licence s'applique). Divers modes de récupération des images sont accessibles (téléchargement de toute ou partie des ouvrages) et un ensemble d'API exploitant le protocole IIIF (documentation sur http://iiif.io/7) permet de récupérer les images en haut définition avec un certain nombre de paramètres.
+[Gallica] (http://gallica.bnf.fr/), bibliothèque numérique de la BnF, donne accès à près de 3 millions de documents de toutes natures (livres, presse, manuscrits, estampes, objets, partitions, etc.). Tous sont accessibles en mode image et certains le sont également en mode texte, avec une qualité d'OCR variable. La grande majorité des ouvrages sont libres de droit mais certains sont encore sous droits (bien vérifier ce qui est mentionné dans les métadonnées). Pour les documents libres de droits, la récupération des images se fait de manière libre et gratuite pour un usage non commercial (pour les usages commerciaux une licence s'applique). Divers modes de récupération des images sont accessibles (téléchargement de toute ou partie des ouvrages) et un ensemble d'API exploitant le protocole IIIF (documentation sur http://iiif.io/7) permet de récupérer les images en haut définition avec un certain nombre de paramètres.
 Les métadonnées descriptives de l'ensemble de ces documents sont également disponibles au format Dublin Core via les protocoles OAI-PMH et SRU.
-
-data.bnf.fr
-
-Le catalogue général
 
 **Documentation des API**
 * [[IIIF|API-IIIF]]
 * [[Gallica|API-GALLICA]]
 * [[OAI-PMH|API-OAI-PMH]]
 * [[API SRU|API-SRU]]
-* [[Z39.50|API-Z39.50]]
-* [[Data.bnf.fr|API-DATA]]
-* [[Couverture Service|API-COUVERTURE-SERVICE]]
 
 **Documentation des formats de données**
 * [[Dublin Core|Format-Dublin-Core-(Gallica)]] (Gallica)
 * [[ALTO METS]] (OCR)
-* [[Formats bibliographiques|Formats-bibliographiques-(Intermarc,-Unimarc)]] : Intermarc, Unimarc
+
+## data.bnf.fr
+[data.bnf.fr] (http://data.bnf.fr/) est une plate-forme rassemblant l'ensemble des données issues de différentes bases et catalogues de la BnF pour y donner un accès fédéré par auteur et par œuvre. Un module de recherche permet de faire des requêtes manuelles et un SPARQL Endpoint permet de construire des requêtes complexes. L'ensemble des données est récupérables au format RDF (XML, NT, N3) et JSON ou JSON-LD. Un DUMP complet des données est récupérable par FTP ou HTTP.
+
+**Documentation des API**
+* [[Data.bnf.fr|API-DATA]]
+
+**Documentation des formats de données**
 * [[Modèle de données de data.bnf.fr|Modèle-de-données-de-data.bnf.fr]]
+
+## Le catalogue général
+Plus important catalogue de la BnF, le [catalogue général] (http://catalogue.bnf.fr/) regroupe 14 millions de notices bibliographiques (livres et périodiques imprimés, images fixes et animées, collections sonores, cartes et plans, manuscrits musicaux, etc.) et près de 5 millions de notices d'auteurs (noms de personnes, collectivités), de titres d’œuvres, de sujets, de lieux géographiques, au format MARC.
+Les notices sont récupérables selon divers formats et protocoles :
+* en Dublin Core via un entrepôt OAI (notices descriptives seulement, à l'exclusion des notices d'entités).
+* au format MARC via un serveur Z 39.50.
+* les images de couverture des ouvrages peuvent être récupérées via un protocole spécifique
+
+**Documentation des API**
+* [[OAI-PMH|API-OAI-PMH]]
+* [[Z39.50|API-Z39.50]]
+* [[Couverture Service|API-COUVERTURE-SERVICE]]
+
+**Documentation des formats de données**
+* [[Formats bibliographiques|Formats-bibliographiques-(Intermarc,-Unimarc)]] : Intermarc, Unimarc
+
+Identifiants
+
 * [[Identifiants|Identifiants-:-ark,-ISSN,-ISNI]] : ark, ISSN, ISNI
