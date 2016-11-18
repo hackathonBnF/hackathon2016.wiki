@@ -25,7 +25,7 @@ Le Dublin Core simple propose 15 attributs, facultatifs et répétables :
  * Date dc:date
  * Type de document (texte, image, son, etc.) dc:type 
  * Format dc:format
- * Identifiant dc:identifier (voir ici l'utilisation des [[identifiants|Identifiants-%3A-ark%2C-ISSN%2C-ISNI]] à la BnF)
+ * Identifiant dc:identifier (voir ici l'utilisation des [identifiants](https://github.com/hackathonBnF/hackathon2016/wiki/Identifiants-%3A-ark%2C-ISSN%2C-ISNI) à la BnF)
 
 # Documentation
 Site présentant le Dublin Core, en particulier les différents attributs :  http://dublincore.org/documents/dces/  
