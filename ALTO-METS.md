@@ -1,4 +1,4 @@
-# OCR
+# ALTO
 ## Contexte d'utilisation
 Le texte des documents imprimés numérisés pour Gallica est extrait grâce à une étape d’océrisation.  Ce processus et ses résultats sont décrits ici :
 http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.num_conversion_mode_texte.html
@@ -10,7 +10,7 @@ L’OCR produit est au format XML ALTO (https://www.loc.gov/standards/alto/). Le
 
 La charte technique utilisée par la BNF pour la production OCR est : http://www.bnf.fr/documents/ref_num_ocr_v2.pdf
 
-Pour extraire le texte contenu dans un fichier OCR 
+_Pour extraire le texte contenu dans un fichier OCR :_
 * Le contenu textuel principal est dans l’élément XML <PrintSpace>. Le contenu éventuellement présent dans les marges étant décrit dans les éléments <xxxMargin>
 * Le texte est décrit par des éléments XML <TextBlock> et <TextLine>. Le texte lui-même est porté par l’attribut CONTENT, au niveau de chaque mot <String>.
 * Les césures sont décrites par les attributs SUBS_TYPE et SUBS_CONTENT :
@@ -28,10 +28,11 @@ Pour extraire une image décrite dans l’OCR
 L’URL IIIF s’en déduit immédiatement :
 http://gallica.bnf.fr/iiif/ark:/12148/bpt6k62530371/f12/349,272,923,1346/full/0/native.jpg
 
-METS
-Contexte d'utilisation
+# METS
+## Contexte d'utilisation
 Les documents numériques de la BnF sont décrits à l’aide des formats XML refNum (obsolète) et METS. http://www.bnf.fr/fr/professionnels/formats_catalogage/a.f_mets.html
-Documentation
+
+## Documentation
 Le format METS est géré par la Library of Congress : https://www.loc.gov/standards/mets/
 Charte technique utilisée par la BNF : « Référentiel d’enrichissement des métadonnées METS version 3 »,  http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.numerisation_referentiels_bnf.html#SHDC__Attribute_BlocArticle1BnF
 Chercher des images dans les manifestes METS des fascicules de presse 
