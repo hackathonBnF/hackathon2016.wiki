@@ -1,21 +1,23 @@
-#Service de recherche dans le texte
-##Contexte
+# Service de recherche dans le texte
+## Contexte
 
-J'ai un document pour lequel la recherche plein texte est possible (ie, nqamoyen > 060.00, cf exemple dans [service OAIRecord](https://github.com/hackathonBnF/hackathon2016/wiki/SERVICE-VISU-OAIRECORD)
+J'ai un document pour lequel la recherche plein texte est possible (ie, nqamoyen > 060.00, cf exemple dans [[service OAIRecord|SERVICE-VISU-OAIRECORD]])
+
 Ce service renvoie une liste d’occurrences d’un mot donné au sein d’un document.
 
 
-* Verbe ContentSearch : http://gallica.bnf.fr/services/ContentSearch
+* Verbe `ContentSearch` : http://gallica.bnf.fr/services/ContentSearch
 Paramètres:
-* ark: Il est obligatoire. Identifiant ARK du document numérique, de la forme bpt6kxxxxx ou btv1bxxxxx.
-* query: Il est obligatoire. Il s'agit des termes de la recherche à trouver dans ce document
-* page: Il est optionnel. Il s'agit du numéro de page sur laquelle effectuer la recherche. Il s'agit du numéro de la balise <ordre> du verbe [Pagination](https://github.com/hackathonBnF/hackathon2016/wiki/SERVICE-VISU-PAGINATION).
-* startResult : Il est optionnel. il est utliser pour paginer l'intégralité des résultat sachant que nous bloquons à 10 le nombre d'éléments retourné par le service.
+* `ark` : (paramètre obligatoire) identifiant ARK du document numérique, de la forme bpt6kxxxxx ou btv1bxxxxx.
+* `query` : (paramètre obligatoire) termes de la recherche à trouver dans ce document
+* `page` : (paramètre optionnel) numéro d'ordre de page sur laquelle effectuer la recherche. Il s'agit du numéro de la balise `<ordre>` du verbe [[Pagination|SERVICE-VISU-PAGINATION]].
+* `startResult` : (paramètre optionnel) il est utiliser pour paginer l'intégralité des résultat sachant que nous bloquons à 10 le nombre d'éléments retourné par le service.
 
 
 * Exemple :
- http://gallica.bnf.fr/services/ContentSearch?ark=bpt6k5460422k&query=hugo
+ `http://gallica.bnf.fr/services/ContentSearch?ark=bpt6k5460422k&query=hugo`
 
+```xml
        <?xml version="1.0" encoding="UTF-8" ?> 
        <results countResults="4" searchTime="0:00:00.090">
        <items>
@@ -73,27 +75,27 @@ Paramètres:
        </item>
        </items>
        </results>
+```
 
-
-Ici 4 pages on répondu pour le documents
+Ici 4 pages ont répondu pour le document
 
 ## Les éléments du flux xml
 
-La réponse est contenue dans la balise <results>. L'attribut countResults permet de connaître le nombre de pages ayants au moins une occurrence.
+La réponse est contenue dans la balise `<results>`. L'attribut `countResults` permet de connaître le nombre de pages ayant au moins une occurrence.
 
-Chaque occurrence trouvée est placée dans une balise <item>, elles mêmes contenues dans une balise <items>. 
+Chaque occurrence trouvée est placée dans une balise `<item>`, elles mêmes contenues dans une balise `<items>`. 
 
-L'attribut score est le score donné par le moteur de recherche, et n'est pas exploité dans l'interface.
+L'attribut `score` est le score donné par le moteur de recherche, et n'est pas exploité dans l'interface.
 
-* <alto_id>: Identifiant ALTO (~ fichier XML contenant l'OCR et les positions des mots). 
+* `<alto_id>` : identifiant ALTO (~ fichier XML contenant l'OCR et les positions des mots). 
 
-* <altoid> contient des informations détaillées de chaque mot trouvé sur l'image. L'attribut countResults renseigne sur le nombre de mots trouvés:
+* `<altoid>` contient des informations détaillées de chaque mot trouvé sur l'image. L'attribut `countResults` renseigne sur le nombre de mots trouvés :
 
-* <altoidstring>: Il s'agit d'un rectangle représentant le mot. Les attributs:
-**<height>: détermine la hauteur du rectangle en pixels.
-**<width>:   détermine la largeur du rectangle en pixels.
-**<hpos>:    détermine la position X du rectangle sur la page en pixels
-**<vpos>:   détermine la position Y du rectangle sur la page en pixels.
+* `<altoidstring>` : il s'agit d'un rectangle représentant le mot. Les attributs:
+ * `<height>` : détermine la hauteur du rectangle en pixels.
+ * `<width>` :   détermine la largeur du rectangle en pixels.
+ * `<hpos>` :    détermine la position X du rectangle sur la page en pixels
+ * `<vpos>` :   détermine la position Y du rectangle sur la page en pixels.
 Ces informations ont été générées par le logiciel de reconnaissance de caractères, et se basent sur la taille physique du fichier master numérisé:
 
 * <p_height>: Hauteur en pixels du fichier master
