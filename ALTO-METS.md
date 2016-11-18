@@ -1,6 +1,8 @@
 # ALTO
 ## Contexte d'utilisation
-Le texte des documents imprimés numérisés pour Gallica est extrait grâce à une étape d’océrisation.  Ce processus et ses résultats sont décrits ici :
+Le texte des documents imprimés numérisés pour Gallica est extrait grâce à une étape d’océrisation. 
+
+Ce processus et ses résultats sont décrits ici :
 http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.num_conversion_mode_texte.html
  
 ## Documentation
@@ -17,12 +19,12 @@ _Pour extraire le texte contenu dans un fichier OCR :_
 
 `<String CONTENT="va" HEIGHT="26" WIDTH="51" VPOS="2701" HPOS="1240" SUBS_TYPE="HypPart1" SUBS_CONTENT="variées" ID="PAG_0_ST000150"/>`
 
-`<HYP CONTENT="­"/>`
+`<HYP CONTENT="-­"/>`
 
 `<String CONTENT="riées" HEIGHT="37" WIDTH="100" VPOS="2746" HPOS="324" SUBS_TYPE="HypPart2" SUBS_CONTENT="variées" ID="PAG_0_ST000151"/>`
 
 _Pour chercher des images dans l’OCR :_
-* Les illustrations sont décrites dans l’élément XML `<illustration>`. L’attribut `TYPE `(optionnel) décrit le type de l’illustration. On trouvera notamment comme valeurs : `musicScore`, `musicalScore `(partition musicale), `map `(carte et plan). 
+* Les illustrations sont décrites dans l’élément XML `<illustration>`. L’attribut `TYPE `(optionnel) décrit le type de l’illustration. On trouvera notamment comme valeurs : `musicScore`, `musicalScore` (partition musicale), `map` (carte et plan). 
 * Les légendes d’illustration sont parfois groupées avec l’illustration à l’aide d’un élément `<ComposedBlock>`
 * Le texte présent avant ou après une illustration contient potentiellement du texte décrivant l’illustration. Ce texte est stockés dans des éléments XML `<TextBlock>`. Le texte lui-même est porté par l’attribut `CONTENT`, au niveau de chaque mot `<String>`.
 
@@ -44,7 +46,7 @@ Pour en savoir plus : http://www.bnf.fr/fr/professionnels/formats_catalogage/a.f
 ## Documentation
 Le format METS est géré par la Library of Congress : https://www.loc.gov/standards/mets/
 
-Charte technique utilisée par la BNF : « Référentiel d’enrichissement des métadonnées METS version 3 »,  http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.numerisation_referentiels_bnf.html#SHDC__Attribute_BlocArticle1BnF
+Charte technique utilisée par la BNF : [Référentiel d’enrichissement des métadonnées METS version 3](http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.numerisation_referentiels_bnf.html#SHDC__Attribute_BlocArticle1BnF)
 
 _Chercher des images dans les manifestes METS des fascicules de presse :_
 * Les illustrations sont décrites dans la structure logique du fascicule (élément XML `structMap`):
