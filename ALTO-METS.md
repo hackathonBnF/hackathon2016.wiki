@@ -17,11 +17,10 @@ _Pour extraire le texte contenu dans un fichier OCR :_
 * Le texte est décrit par des éléments XML `<TextBlock>` et `<TextLine>`. Le texte lui-même est porté par l’attribut `CONTENT`, au niveau de chaque mot `<String>`.
 * Les césures sont décrites par les attributs `SUBS_TYPE` et `SUBS_CONTENT` :
 
-`<String CONTENT="va" HEIGHT="26" WIDTH="51" VPOS="2701" HPOS="1240" SUBS_TYPE="HypPart1" SUBS_CONTENT="variées" ID="PAG_0_ST000150"/>`
-
+<pre>`<String CONTENT="va" HEIGHT="26" WIDTH="51" VPOS="2701" HPOS="1240" SUBS_TYPE="HypPart1" SUBS_CONTENT="variées" ID="PAG_0_ST000150"/>`
 `<HYP CONTENT="-­"/>`
-
 `<String CONTENT="riées" HEIGHT="37" WIDTH="100" VPOS="2746" HPOS="324" SUBS_TYPE="HypPart2" SUBS_CONTENT="variées" ID="PAG_0_ST000151"/>`
+
 
 _Pour chercher des images dans l’OCR :_
 * Les illustrations sont décrites dans l’élément XML `<illustration>`. L’attribut `TYPE `(optionnel) décrit le type de l’illustration. On trouvera notamment comme valeurs : `musicScore`, `musicalScore` (partition musicale), `map` (carte et plan). 
