@@ -9,26 +9,7 @@ Nous avons décidé d'implémenter la partie recherche, ce qui se traduit par l'
 
 http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=
 
-Format du flux xml
-```xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<srw:searchRetrieveResponse xmlns="http://gallica.bnf.fr/namespaces/gallica/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:onix="http://www.editeur.org/onix/2.1/reference/" xmlns:srw="http://www.loc.gov/zing/srw/" xmlns:onix_dc="http://bibnum.bnf.fr/NS/onix_dc/">
-    <srw:version>1.2</srw:version>
-    <srw:echoedSearchRetrieveRequest>
-        <srw:query>(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")</srw:query>
-        <srw:version>1.2</srw:version>
-    </srw:echoedSearchRetrieveRequest>
-    <srw:numberOfRecords>257</srw:numberOfRecords>
-    <srw:records>
-        <srw:record>
-            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
-            <srw:recordPacking>xml</srw:recordPacking>
-            <srw:recordData>
-                <oai_dc:dc>
-                    <dc:contributor>Lemaistre, Félix. Éditeur scientifique</dc:contributor>
-                    <dc:creator>Molière (1622-1673)</dc:creator>
-                    <dc:date>1867</dc:date> etc...
-```
+
 
 * version : la version de la norme SRU implémentée (ici, 1.2)
 * operation : l'opération à effectuer (ici, searchRetrieve)
@@ -53,6 +34,28 @@ puis
 
 etc...
  
+Format du flux xml
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<srw:searchRetrieveResponse xmlns="http://gallica.bnf.fr/namespaces/gallica/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:onix="http://www.editeur.org/onix/2.1/reference/" xmlns:srw="http://www.loc.gov/zing/srw/" xmlns:onix_dc="http://bibnum.bnf.fr/NS/onix_dc/">
+    <srw:version>1.2</srw:version>
+    <srw:echoedSearchRetrieveRequest>
+        <srw:query>(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")</srw:query>
+        <srw:version>1.2</srw:version>
+    </srw:echoedSearchRetrieveRequest>
+    <srw:numberOfRecords>257</srw:numberOfRecords>
+    <srw:records>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:contributor>Lemaistre, Félix. Éditeur scientifique</dc:contributor>
+                    <dc:creator>Molière (1622-1673)</dc:creator>
+                    <dc:date>1867</dc:date> etc...
+```
+
+
 En ce qui concerne le paramètre query en CQL, voici les spécificités de notre implémentation.
  
 ## Les mots clés implémentés en CQL
