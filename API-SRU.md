@@ -55,6 +55,11 @@ Format du flux xml
                     <dc:date>1867</dc:date> etc...
 ```
 
+srw\:searchRetrieveResponse
+
+
+
+
 
 En ce qui concerne le paramètre query en CQL, voici les spécificités de notre implémentation.
  
