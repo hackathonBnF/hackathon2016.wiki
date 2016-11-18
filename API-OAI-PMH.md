@@ -126,4 +126,8 @@ http://catoai.bnf.fr/oai2//OAIHandler?verb=ListRecords&from=2016-10-15&metadataP
 
 http://oai.bnf.fr/oai2//OAIHandler?verb=ListRecords&from=2016-01-15&set=gallica:theme:9:94&metadataPrefix=oai_dc
 
+ * Page de test OAI avec exemples complémentaires
+
+http://oai.bnf.fr/oai2/test.html
+
 
