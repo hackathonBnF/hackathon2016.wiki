@@ -47,7 +47,16 @@ La liste est triée par ordre croissant sur les années de parution.
 Récupération des identifiants ark des documents numériques de tous les fascicules parus pour le périodique ‘Le Figaro’ (ark : cb34355551z/date) à une date donnée (1854) : [http://gallica.bnf.fr/services/Issues?ark=cb34355551z/date&date=1854](http://gallica.bnf.fr/services/Issues?ark=cb34355551z/date&date=1854)
 
 ```xml
-<issues compile_time="0:00:01.540" date="1854" list_type="issue" parent_ark="cb34355551z/date"><issue ark="bpt6k269339p" dayOfYear="92">1854/04/02 (Numéro 1s).</issue><issue ark="bpt6k269340m" dayOfYear="92">1854/04/02 (Numéro 1).</issue><issue ark="bpt6k2693410" dayOfYear="99">1854/04/09 (Numéro 2).</issue><issue ark="bpt6k269342c" dayOfYear="106">1854/04/16 (Numéro 3).</issue><issue ark="bpt6k269343r" dayOfYear="113">1854/04/23 (Numéro 4).</issue><issue ark="bpt6k2693444" dayOfYear="120">1854/04/30 (Numéro 5).</issue><issue ark="bpt6k269345h" dayOfYear="127">1854/05/07 (Numéro 6).</issue><issue ark="bpt6k269346w" dayOfYear="134">1854/05/14 (Numéro 7).</issue><issue ark="bpt6k2693478" dayOfYear="141">1854/05/21 (Numéro 8).</issue>
+<issues compile_time="0:00:01.540" date="1854" list_type="issue" parent_ark="cb34355551z/date">
+<issue ark="bpt6k269339p" dayOfYear="92">1854/04/02 (Numéro 1s).</issue>
+<issue ark="bpt6k269340m" dayOfYear="92">1854/04/02 (Numéro 1).</issue>
+<issue ark="bpt6k2693410" dayOfYear="99">1854/04/09 (Numéro 2).</issue>
+<issue ark="bpt6k269342c" dayOfYear="106">1854/04/16 (Numéro 3).</issue>
+<issue ark="bpt6k269343r" dayOfYear="113">1854/04/23 (Numéro 4).</issue>
+<issue ark="bpt6k2693444" dayOfYear="120">1854/04/30 (Numéro 5).</issue>
+<issue ark="bpt6k269345h" dayOfYear="127">1854/05/07 (Numéro 6).</issue>
+<issue ark="bpt6k269346w" dayOfYear="134">1854/05/14 (Numéro 7).</issue>
+<issue ark="bpt6k2693478" dayOfYear="141">1854/05/21 (Numéro 8).</issue>
 </issues>
 ```
 
