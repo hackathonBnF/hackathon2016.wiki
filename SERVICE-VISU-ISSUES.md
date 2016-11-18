@@ -44,7 +44,7 @@ La liste est triée par ordre croissant sur les années de parution.
 
 **Exemple 2 :**
 
-Récupération des identifiants ark des documents numériques de tous les fascicules parus pour le périodique ‘Le Figaro’ (ark : cb34355551z/date) à une date donnée (1828) : [http://gallica.bnf.fr/services/Issues?ark=cb34355551z/date&date=1828](http://gallica.bnf.fr/services/Issues?ark=cb34355551z/date&date=1828)
+Récupération des identifiants ark des documents numériques de tous les fascicules parus pour le périodique ‘Le Figaro’ (ark : cb34355551z/date) à une date donnée (1854) : [http://gallica.bnf.fr/services/Issues?ark=cb34355551z/date&date=1854](http://gallica.bnf.fr/services/Issues?ark=cb34355551z/date&date=1854)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
