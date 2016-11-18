@@ -3,34 +3,34 @@ Le format Dublin Core est utilisé :
 * dans les entrepôts [[OAI-PMH|API-OAI-PMH]] de la BnF : OAI-NUM qui décrit les documents numérisés disponibles dans la bibliothèque numérique Gallica, et OAI-CAT qui contient les notices descriptives du catalogue général.
 * pour interroger les collections de Gallica via le protocole [[SRU|API-SRU]]
 
+# Présentation
+Le Dublin Core simple propose 15 attributs, facultatifs et répétables :
+
+* Contenu :
+ * Titre dc:title
+ * Sujet dc:subject
+ * Description dc:description
+ * Source, origine de l'information dc:source 
+ * Langue dc:language 
+ * Relation avec d'autres ressources dc:relation
+ * Couverture chronologique et géographique dc:coverage
+
+* Propriété intellectuelle :
+ * Auteur cd:creator
+ * Contributeur dc:contributor
+ * Editeur dc:publisher
+ * Droits, conditions d'utilisation dc:rights
+
+* Instanciation :
+ * Date dc:date
+ * Type de document (texte, image, son, etc.) dc:type 
+ * Format dc:format
+ * Identifiant dc:identifier (voir ici l'utilisation des [[identifiants|Identifiants-%3A-ark%2C-ISSN%2C-ISNI]] à la BnF)
+
 # Documentation
 Site présentant le Dublin Core, en particulier les différents attributs :  http://dublincore.org/documents/dces/  
 
 Présentation BnF du Dublin Core : http://www.bnf.fr/documents/oai_dublincore.pdf  et http://www.bnf.fr/documents/oai_traitement_donnees.pdf
-
-# Présentation
-Le Dublin Core simple : 15 attributs, facultatifs et répétables, que l’on peut regrouper suivant la famille d’information qu’ils contiennent :
-
-* Contenu :
- * Title
- * Subject
- * Description
- * Source 
- * Language 
- * Relation
- * Coverage
-
-* Propriété intellectuelle :
- * Creator
- * Contributor
- * Publisher
- * Rights
-
-* Instanciation :
- * Date
- * Type 
- * Format
- * Identifier 
 
 # Exemples
 
