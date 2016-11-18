@@ -129,7 +129,7 @@ J'ajoute à la fin de l'url ".textBrut"
 [http://gallica.bnf.fr/ark:/12148/bpt6k5619759j.texteBrut](http://gallica.bnf.fr/ark:/12148/bpt6k5619759j.texteBrut)
 J'obtient alors tout le texte du document (avec en entête les informations bibliographiques)
 
-Si je veux une partie du tocument, j'utilise le qualifer f\Xn\y, en plus du qualifier texteBrut, où X est le numéro de la page à partie de laquelle je veux le texte, et n le nombre de page suivante exemple:
+Si je veux une partie du tocument, j'utilise le qualifer f\[X\]n\[y\], en plus du qualifier texteBrut, où X est le numéro de la page à partie de laquelle je veux le texte, et n le nombre de page suivante exemple:
 [http://gallica.bnf.fr/ark:/12148/bpt6k5619759j/f5n2.texteBrut](http://gallica.bnf.fr/ark:/12148/bpt6k5619759j/f5n2.texteBrut)
 
 
