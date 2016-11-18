@@ -7,6 +7,7 @@ Ce service renvoie une liste d’occurrences d’un mot donné au sein d’un do
 
 
 * Verbe `ContentSearch` : http://gallica.bnf.fr/services/ContentSearch
+
 Paramètres:
 * `ark` : (paramètre obligatoire) identifiant ARK du document numérique, de la forme bpt6kxxxxx ou btv1bxxxxx.
 * `query` : (paramètre obligatoire) termes de la recherche à trouver dans ce document
@@ -15,10 +16,11 @@ Paramètres:
 
 
 * Exemple :
+
  `http://gallica.bnf.fr/services/ContentSearch?ark=bpt6k5460422k&query=hugo`
 
 ```xml
-       <?xml version="1.0" encoding="UTF-8" ?> 
+<?xml version="1.0" encoding="UTF-8" ?> 
 <results countResults="4" searchTime="0:00:00.090">
   <items>
     <item score="11.103291">
@@ -111,4 +113,5 @@ On renvoie systématiquement une version réduite de l’image (png ou jpeg) par
 * `<content>` : flux HTML contenant un extrait pour cette page avec un taggage de la partie qui correspond à la recherche (contenu de la balise `<span class="highlight">`). Le visualiseur image/mosaïque pour les documents de type image, cartes, manuscrits exploite cette donnée pour afficher la légende surlignée.
 
 ## Difficulté
+
 Parsing classique d'un flux xml, pas de difficultés
