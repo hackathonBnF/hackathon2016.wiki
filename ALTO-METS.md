@@ -56,7 +56,6 @@ _Chercher des images dans les manifestes METS des fascicules de presse :_
 Exemple :
 <pre>`<mets:structMap LABEL="Logical Structure" TYPE="LOGICAL">`
 ...
-
 `<mets:div ID="DIVL30" TYPE="ILLUSTRATION" ORDER="1" DMDID="MODSMD_PICT1" LABEL="DANS LA COUR DES INVALIDES, PENDANT LE DISCOURS DE L'AMIKAL DAKIAN (Transmis par bellno, n* 74.779.) (LIRE NOS INFORMATIONS EN DEUXIEME PAGE)">`
 		`<mets:div ID="DIVL31" TYPE="IMAGE">`
 				`<mets:fptr>`
