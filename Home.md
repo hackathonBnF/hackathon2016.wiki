@@ -18,9 +18,9 @@ Les métadonnées descriptives de l'ensemble de ces documents sont disponibles a
 
 **Documentation des API**
 * [[IIIF|API-IIIF]]
-* [[Gallica|API-GALLICA]]
 * [[OAI-PMH|API-OAI-PMH]]
 * [[API SRU|API-SRU]]
+* [[API Gallica complémentaires|API-GALLICA]]
 
 **Documentation des formats de données**
 * [[Dublin Core|Format-Dublin-Core]]
