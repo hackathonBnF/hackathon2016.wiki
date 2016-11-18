@@ -3,7 +3,9 @@
 ## Contexte
 
 L'api Z3950 est un protocole défini dans les années 80, permettant de chercher des informations dans une base de données.
-A la Bnf, il permet d'interroger le [catalogue général](http://catalogue.bnf.fr) qui regroupe la description bibliographique des documents conservés à la bibliothèque. 
+
+À la Bnf, il permet d'interroger le [catalogue général](http://catalogue.bnf.fr) qui regroupe la description bibliographique des documents conservés à la bibliothèque. 
+
 Il permet de faire des requêtes sur certains champs des notices (ISBN, titre) et de récupérer la description bibliographique des documents répondant à ces critères.
 
 ## Documentation
@@ -18,12 +20,13 @@ Il permet de faire des requêtes sur certains champs des notices (ISBN, titre) e
 
 Pour la nouvelle version (bascule le 21 novembre)
 
-**z3950labs.bnf.fr:2211 Z3950/Z3950_BNF** : Version nouvelle, plus stable, avec la recherche par numéro de notice
+**z3950labs.bnf.fr:2211 Z3950/Z3950_BNF** : version nouvelle, plus stable, avec la recherche par numéro de notice
 
 ### Exemple d'utilisation
 
 Recherche titre en Intermarc
-<pre>
+
+```
 C:\Program Files (x86)\YAZ\bin>yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z39
 50/Z3950_BNF
 Authentication set to Open (Z3950/Z3950_BNF)
@@ -68,12 +71,12 @@ c - Rez de Jardin - Litt+®rature et art - Magasin $d O
 
 nextResultSetPosition = 2
 
-</pre>
+```
 
 ## Difficultés
 
 Ce n'est pas une interface interrogeable en HTTP, mais à plus bas niveau, en TCP.
-Il existe des clients, comme yaz qui implémentent le protocole d'interrogation.
+Il existe des clients, comme [yaz](http://www.indexdata.com/yaz), qui implémentent le protocole d'interrogation.
 Par ailleurs, le langage d'interrogation est peu intuitif
 
 ## Clients de l'API à la BnF
@@ -87,21 +90,24 @@ Il existe des versions pour différents langages [java](http://www.indexdata.com
 
 ### Les clauses de recherche
 
-#### Recherche simple:
+#### Recherche simple
+
 * **find @attr 1=4 "toto"**
 * **@attr 1 **veut dire "recherche usage" (c'est celle là qu'on interroge en général.)
 * **= 4** champ interrogé. Ici le 4 signifie un titre
 * et puis on met la valeur recherchée.
 La liste des attributs possible est [là](http://www.bnf.fr/documents/profilZ3950_attributs.pdf)
 
-####  Autres champs:
+####  Autres champs
 
 Recherche ISBN:
 * **find @attr 1=7 "2-267-00326-0"**
 
-Mieux, recherche par numéro de notice<br/>
+Mieux, recherche par numéro de notice
+
 mais **UNIQUEMENT ** sur z3950labs
-<pre>
+
+```
 Z> find @attr 1=12 "44409265"
 Sent searchRequest.
 Received SearchResponse.
@@ -114,14 +120,15 @@ Records: 1
 [TOUT-UTF8]Record type: Intermarc
 01774n0 m 22003251  450
 001 FRBNF444092650000009
-</pre>
+```
 
 #### Recherche sur plusieurs champs
 
 Pour les nostalgiques de la notation polonaise inversée
 
 Recherche titre Feroe, uniquement les documents de type cartographique : 
-<pre>
+
+```
 C:\Program Files (x86)\YAZ\bin>yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z39
 50/Z3950_BNF
 Authentication set to Open (Z3950/Z3950_BNF)
@@ -154,30 +161,30 @@ Records: 1
 217    $o S├®rie cartographique $a F├®ro├® (├Äles) $b Topographie $e 1:20
  1941
 ...
-</pre>
+```
 
 ### Autres paramètres
 
 #### Jeux de caractères
 On peut demander différents jeux de caractères. 
-Pour faire simple demander UTF-8
+Pour faire simple, demander UTF-8
 
 #### formats
-* Unimarc: Format d'échanges
-* Intermarc: Format natif de la BnF
+* Unimarc : Format d'échanges
+* Intermarc : Format natif de la BnF
 
 Plus d'info sur [[Formats-bibliographiques-(Intermarc,-Unimarc)]]
 
 #### Avec ou sans analytiques
-Là ça dépend du corpus auquel vous vous intéressez. Demandez à votre référent format.
 
+Là ça dépend du corpus auquel vous vous intéressez. Demandez à votre référent format.
 
 ##  En résumé
 
 **yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z350/Z3950_BNF**
 
 Une fois dans la console yaz:
-**elements F**   Ca c'est indspensable.
+**elements F**   Ça c'est indispensable.
 
 **format Intermarc** pour choisir le format
 
@@ -185,9 +192,9 @@ Une fois dans la console yaz:
 
 **show 3+2** Je montre 2 résultats à partir du 3ème
 
-Et ça doit donnner ça:
+Et ça doit donner ça:
 
-<pre>
+```
 C:\Program Files (x86)\YAZ\bin>yaz-client z3950labs.bnf.fr:2211/TOUT-UTF8 -u Z39
 50/Z3950_BNF
 Authentication set to Open (Z3950/Z3950_BNF)
@@ -248,26 +255,27 @@ CE $1 |DL 8900010 (04/01/1989) $4 0 $5 O $m A $s 97
 938 1  $a 40800492001001 $d 20070312 $e MIGV3 $h 97
 
 nextResultSetPosition = 5
-</pre>
+```
 
 ## Interrogation programmatique
 
 ### yaz + bash
 
-<pre><code class="php">
+```
 yaz-client z3950labs.bnf.fr:2211/TOUT-ANA1 -u Z3950/Z3950_BNF  > ${fichierSortie} << EOF
 elements F
 format Unimarc
 find @attr 1=4 "destin " 
 show 1+1
 EOF
-</code></pre>
+```
 
 ### yaz4j + java
-On peut récupérer yaz4j ici:
+
+On peut récupérer yaz4j ici :
 http://ftp.indexdata.dk/pub/yaz4j/
 
-<pre><code class="java">
+```java
 import org.yaz4j.exception.*;
 import org.yaz4j.*;
 ...
@@ -289,6 +297,4 @@ for(int i=0; i< nbReponsesVoulues ; i++){
    rec = s.getRecord(i);
    txtData += "\n--------------------------\nEnregistrement: " + i + "\n" + rec.render();
 }
-
-
-</code></pre>
+```
