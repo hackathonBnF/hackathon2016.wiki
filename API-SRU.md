@@ -7,7 +7,28 @@ Nous avons implémenté le protocole de recherche SRU dans sa version 1.2 et don
 
 Nous avons décidé d'implémenter la partie recherche, ce qui se traduit par l'appel à un web service dont la syntaxe minimale est la suivante.
 
-`http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=`
+http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=
+
+Format du flux xml
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<srw:searchRetrieveResponse xmlns="http://gallica.bnf.fr/namespaces/gallica/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:onix="http://www.editeur.org/onix/2.1/reference/" xmlns:srw="http://www.loc.gov/zing/srw/" xmlns:onix_dc="http://bibnum.bnf.fr/NS/onix_dc/">
+    <srw:version>1.2</srw:version>
+    <srw:echoedSearchRetrieveRequest>
+        <srw:query>(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")</srw:query>
+        <srw:version>1.2</srw:version>
+    </srw:echoedSearchRetrieveRequest>
+    <srw:numberOfRecords>257</srw:numberOfRecords>
+    <srw:records>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:contributor>Lemaistre, Félix. Éditeur scientifique</dc:contributor>
+                    <dc:creator>Molière (1622-1673)</dc:creator>
+                    <dc:date>1867</dc:date> etc...
+```
 
 * version : la version de la norme SRU implémentée (ici, 1.2)
 * operation : l'opération à effectuer (ici, searchRetrieve)
@@ -270,7 +291,7 @@ Voici les possibilités :
 			[http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query= dc.title any  "balzac hugo" and dc.description adj "sorbonne" sortby dc.title/sort.ascending](http://gallica.bnf.fr/SRU?operation=searchRetrieve&version=1.2&query=dc.title%20any%20"balzac%20hugo"%20and%20dc.description%20adj%20"sorbonne"%20sortby%20dc.title/sort.ascending)
 	
 ##TIPS
-si vous souhaitez écrire des requête SRU non programmatiquement, nous vous conseillons de passer par [Gallica](http://gallica.bnf.fr), vous effectuez une recherche exemple : [http://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")&suggest=10](http://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=%28dc.creator%20all%20%22moli%C3%A8re%22%20or%20dc.contributor%20all%20%22moli%C3%A8re%22%20%29%20%20and%20%28dc.type%20all%20%22monographie%22%29%20and%20%28provenance%20adj%20%22bnf.fr%22%29&suggest=10)  dans ce cas on récupère le contenu du paramètre query, ici : (dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr") et on l'utilise pour le paramètre query du service SRU comme suis : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=%28dc.creator%20all%20%22moli%C3%A8re%22%20or%20dc.contributor%20all%20%22moli%C3%A8re%22%20%29%20%20and%20%28dc.type%20all%20%22monographie%22%29%20and%20%28provenance%20adj%20%22bnf.fr%22%29)
+Si vous souhaitez écrire des requêtes SRU non programmatiquement, nous vous conseillons de passer par [Gallica](http://gallica.bnf.fr), vous effectuez une recherche exemple : [http://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")&suggest=10](http://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=%28dc.creator%20all%20%22moli%C3%A8re%22%20or%20dc.contributor%20all%20%22moli%C3%A8re%22%20%29%20%20and%20%28dc.type%20all%20%22monographie%22%29%20and%20%28provenance%20adj%20%22bnf.fr%22%29&suggest=10)  dans ce cas on récupère le contenu du paramètre query, ici : (dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr") et on l'utilise pour le paramètre query du service SRU comme suis : [http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=(dc.creator all "molière" or dc.contributor all "molière" )  and (dc.type all "monographie") and (provenance adj "bnf.fr")](http://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=%28dc.creator%20all%20%22moli%C3%A8re%22%20or%20dc.contributor%20all%20%22moli%C3%A8re%22%20%29%20%20and%20%28dc.type%20all%20%22monographie%22%29%20and%20%28provenance%20adj%20%22bnf.fr%22%29)
 
 ## Difficulté
 Parsing classique d'un flux xml. La difficulté tiens à l'écriture de la requête en CQL et à la connaissance du format [[dublin core|Format-Dublin-Core-(Gallica)]] pour savoir quel index interroger en fonction de ce que l'on souhaite rechercher.
