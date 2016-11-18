@@ -50,6 +50,8 @@ Les notices sont récupérables selon divers formats et protocoles :
 **Documentation des formats de données**
 * [[Formats bibliographiques|Formats-bibliographiques-(Intermarc,-Unimarc)]] : Intermarc, Unimarc
 
-Identifiants
+## Identifiants
+Pour identifier les objets de manière pérenne (documents numériques, notices descriptives et notices d'entités), la BnF utilise le système d'identifiants ARK.
+Par ailleurs, des identifiants normalisés internationaux permettent d'identifier de manière univoque certains documents ou entités : l’ISSN pour les publication en série (notamment presse, revues), l’ISNI pour les personnes et les organismes.
 
 * [[Identifiants|Identifiants-:-ark,-ISSN,-ISNI]] : ark, ISSN, ISNI
