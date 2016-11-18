@@ -7,7 +7,7 @@ Ce service permet de récupérer les années de parution d’un périodique tran
 Ce service permet de récupérer les années de parution d’un périodique transmis en paramètre.
 
 Paramètres :
-* ark : identifiant ARK du périodique, de la forme « cb34355551z/date ».
+* ark : identifiant ARK du périodique, de la forme « ark:/12148/cb32798952c/date ».
 * date : date pour laquelle on souhaite récupérer les fascicules.
 
 Renvoie :
@@ -17,18 +17,18 @@ Renvoie :
 
 **Exemple 1 :**
 
-Récupération de toutes les dates de parution pour le périodique ‘Le Figaro’ (ark : cb34355551z/date) : [http://gallica.bnf.fr/services/Issues?ark=cb32798952c/date](http://gallica.bnf.fr/services/Issues?ark=cb32798952c/date)
+Récupération de toutes les dates de parution pour le périodique ‘Le Journal de Toto’ (ark : ark:/12148/cb32798952c/date) : [http://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb32798952c/date](http://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb32798952c/date)
 
 ```xml
-<issues compile_time="0:00:00.327" list_type="years" parent_ark="cb32798952c/date" total_issues="62" uc3="no">
+<issues compile_time="0:00:00.327" list_type="years" parent_ark="ark:/12148/cb32798952c/date" total_issues="62" uc3="no">
     <year>1937</year>
     <year>1938</year>
 </issues>
 ```
 
 Parmi les attributs de la balise `issues` :
-* total_issues : nombre total de fascicules de ce titre de périodique.
-* uc3 : signale si ce périodique est de type UC3 ou NUM : si un calendrier peut être construit. Valeurs possibles : yes / no. La grande majorité des périodiques sont de type UC3.
+* `total_issues` : nombre total de fascicules de ce titre de périodique.
+* `uc3` : signale si ce périodique est de type UC3 ou NUM : si un calendrier peut être construit. Valeurs possibles : yes / no. La grande majorité des périodiques sont de type UC3.
 
 Chaque balise `year` contient une année d'édition. 
 
@@ -36,7 +36,7 @@ La liste est triée par ordre croissant sur les années de parution.
 
 **Exemple 2 :**
 
-Récupération des identifiants ark des documents numériques de tous les fascicules parus pour le périodique ‘Le Figaro’ (ark : cb34355551z/date) à une date donnée (1854) : [http://gallica.bnf.fr/services/Issues?ark=cb32798952c/date&date=1937](http://gallica.bnf.fr/services/Issues?ark=cb32798952c/date&date=1937)
+Récupération des identifiants ark des documents numériques de tous les fascicules parus pour le périodique ‘Le Journal de Toto’ (ark : ark:/12148/cb32798952c/date) à une date donnée (1937) : [http://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb32798952c/date&date=1937](http://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb32798952c/date&date=1937)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?><issues compile_time="0:00:01.483" date="1937" list_type="issue" parent_ark="cb32798952c/date">
@@ -88,8 +88,8 @@ Récupération des identifiants ark des documents numériques de tous les fascic
 La liste est triée par ordre croissant sur les jours de parution des fascicules.
 
 Chaque fascicule de périodique est identifié par une balise `issue`. Parmi les attributs :
-* ark : identifiant ARK du fascicule.
-* dayOfYear : date de parution du fascicule. Il s’agit du jour de l’année de parution.
+* `ark` : identifiant ARK du fascicule.
+* `dayOfYear` : date de parution du fascicule. Il s’agit du jour de l’année de parution.
 
 Le contenu texte de la balise est ce que l’on appelle la ‘précision’ du fascicule. Il s’agit de contenu textuel contenant en général le jour de parution (sous la forme année/mois/jour), mais il peut contenir d’autres informations textuelles complémentaires. Il ne faut pas se baser sur le texte pour en déduire année/mois/jour, on peut avoir n’importe quoi (juste le caractère ‘.’ par ex).
 
