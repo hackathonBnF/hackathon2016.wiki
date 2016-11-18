@@ -1,4 +1,4 @@
-# ALTO
+# OCR
 ## Contexte d'utilisation
 Le texte des documents imprimés numérisés pour Gallica est extrait grâce à une étape d’océrisation. 
 
