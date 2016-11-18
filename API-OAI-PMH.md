@@ -128,6 +128,9 @@ http://catoai.bnf.fr/oai2//OAIHandler?verb=ListRecords&from=2016-10-15&metadataP
 Liste des enregistrements créés ou modifiés depuis le 15/01/2016 appartenant au set thématique "gallica:theme:9:94" au format oai_dc      
 http://oai.bnf.fr/oai2//OAIHandler?verb=ListRecords&from=2016-01-15&set=gallica:theme:9:94&metadataPrefix=oai_dc
 
+Recherche avec clé de reprise (Resumption token) : les longues listes sont récupérées par paquets avec Resumption token
+http://oai.bnf.fr/oai2/OAIHandler?resumptionToken=1%2168816%2124557098%212767325%21100%212826328%21oai_dc&verb=ListIdentifiers
+
  * Page de test OAINUM avec exemples complémentaires
 
 http://oai.bnf.fr/oai2/test.html
