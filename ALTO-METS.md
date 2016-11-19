@@ -4,7 +4,18 @@ Le texte des documents imprimés numérisés pour Gallica est extrait grâce à 
 
 Ce processus et ses résultats sont décrits ici :
 http://www.bnf.fr/fr/professionnels/numerisation_boite_outils/a.num_conversion_mode_texte.html
+
+## API
+L'API suivante permet d'extraire une page OCR de la bibliothèque numérique :
+
+`http://gallica.bnf.fr/RequestDigitalElement?O=bpt6k5773155v&E=ALTO&Deb=3 
+où :
+* ID est l'identifiant du document numérique
+* Deb est le numéro de page à extraire
  
+Exemple :
+`http://gallica.bnf.fr/RequestDigitalElement?O=bpt6k5773155v&E=ALTO&Deb=3
+
 ## Documentation
 L’OCR produit est au format XML ALTO (https://www.loc.gov/standards/alto/). Le format ALTO utilisé par la BnF diffère légèrement du standard, mais le cœur du format est identique. Le format ALTO de la BnF existe en deux versions :
 * http://bibnum.bnf.fr/alto_prod/
