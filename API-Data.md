@@ -75,3 +75,23 @@ rdarelationships:expressionManifested ?exp.
 OFFSET 3
 LIMIT 100
 ```
+
+
+```
+SELECT ?auteur ?jour ?date1  ?nom
+WHERE {
+  ?auteur  foaf:birthday ?jour.
+  ?auteur bio:birth ?date1.
+  {
+  ?auteur bio:death "1456"
+  }
+  UNION {
+  ?auteur bio:death "1987"
+}
+  OPTIONAL {
+    ?auteur foaf:name ?nom.
+  }
+} 	
+ORDER BY (?jour)
+LIMIT 10
+```
