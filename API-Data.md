@@ -72,6 +72,6 @@ rdarelationships:expressionManifested ?exp.
 ?edition rdarelationships:electronicReproduction ?docnum .
 
 }
-
+OFFSET 3
 LIMIT 100
 ```
