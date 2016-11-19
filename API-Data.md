@@ -47,7 +47,31 @@ http://data.bnf.fr/sparql
 
 * Le lien dans Gallica du _Médecin malgré lui_ de Molière (réponse en json) : http://data.bnf.fr/sparql?default-graph-uri=&query=SELECT+DISTINCT+%3Ftitle+%3FURLGallica%0D%0AWHERE+{%0D%0A++%3Chttp%3A%2F%2Fdata.bnf.fr%2Fark%3A%2F12148%2Fcb30958738h%3E+rdarelationships%3AelectronicReproduction+%3FURLGallica%3B%0D%0A++++dcterms%3Atitle+%3Ftitle.%0D%0A}&format=application%2Fjson&timeout=0&should-sponge=&debug=on
 
-
+* Les notices des documents numérisés dans Gallica au sujet d'un lieu, le lieu et sa ou ses latitude / longitude
 ```
+PREFIX geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX rdarelationships: <http://rdvocab.info/RDARelationshipsWEMI/>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX marcrel: <http://id.loc.gov/vocabulary/relators/>
+PREFIX bnfroles: <http://data.bnf.fr/vocabulary/roles/>
+SELECT DISTINCT ?edition ?lieu ?lat ?long ?label
+WHERE
+{
+  ?conceptLieu foaf:focus ?lieu ;
+    skos:prefLabel ?label .
+?lieu a geo:SpatialThing;
+    geo:lat ?lat ;
+    geo:long ?long .
+?conceptLieu  skos:closeMatch ?sujet.
+?edition dcterms:subject ?sujet ;
+rdarelationships:expressionManifested ?exp.
+?exp ?s ?p .
+?edition rdarelationships:electronicReproduction ?docnum .
 
+}
+
+LIMIT 100
 ```
